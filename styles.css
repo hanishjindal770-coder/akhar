@@ -416,3 +416,16 @@ body.exam-lock{overflow:hidden}
   .c-qarea{padding:12px 14px}
 }
 .ex-time #c-clock{color:#e00000;margin-left:10px;font-variant-numeric:tabular-nums}
+/* Gurmukhi question banks */
+.c-guru .c-qtext,.c-guru .c-opt,.c-guru .c-revq,.c-guru .c-rev ul,.c-guru .c-exp{font-family:var(--guru)}
+.c-guru .c-qtext{font-size:1.3rem}
+/* Question and answer study pages */
+.article .qa-toc{display:flex;flex-direction:row;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.qa-toc a{display:inline-block;padding:6px 12px;border-radius:99px;background:var(--surface-2);text-decoration:none;color:var(--ink);font-size:.92rem}
+.qa-list{margin:0;padding-left:26px;display:flex;flex-direction:column;gap:12px}
+.qa-list li::marker{color:var(--muted);font-weight:600}
+.qa-q{font-weight:600}
+.qa-a{margin-top:2px}
+.qa-a b{color:var(--good)}
+.qa-e{color:var(--muted);font-size:.92rem;margin-top:2px}
+.qa-pa .qa-q,.qa-pa .qa-a,.qa-pa .qa-e{font-family:var(--guru)}

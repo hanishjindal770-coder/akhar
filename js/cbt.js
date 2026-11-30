@@ -10,6 +10,9 @@
   const LETTERS = ['A', 'B', 'C', 'D'];
 
   let T = null; // the running test
+  const topicSel = $('#c-topic'); // optional: practise one topic
+  const pool = () => (topicSel && topicSel.value) ? BANK.questions.filter(q => q.t === topicSel.value) : BANK.questions;
+  function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
   function show(name) {
     ['setup', 'result'].forEach(n => { $('#c-' + n).hidden = n !== name; });
@@ -29,9 +32,11 @@
     if (!name) { $('#c-name').focus(); $('#c-name-err').hidden = false; return; }
     $('#c-name-err').hidden = true;
     DBC.name = name; save();
-    const n = Math.min(+$('#c-count').value, BANK.questions.length);
+    const all = pool();
+    const n = Math.min(+$('#c-count').value, all.length);
     const neg = $('#c-neg').checked ? 0.25 : 0;
-    const qs = BANK.questions.map((q, i) => i).sort(() => Math.random() - 0.5).slice(0, n).map(i => BANK.questions[i]);
+    // shuffle the options too, so the answer is not always in the same place
+    const qs = shuffle(all).slice(0, n).map(q => { const ord = shuffle(q.o.map((_, k) => k)); return Object.assign({}, q, {o: ord.map(k => q.o[k]), a: ord.indexOf(q.a)}); });
     T = {name, qs, n, neg, min: n, cur: 0, ans: Array(n).fill(null), sel: Array(n).fill(null), mark: Array(n).fill(false), seen: Array(n).fill(false),
       start: Date.now(), timer: 0, running: true};
     $('#c-cand').textContent = name;
@@ -130,8 +135,24 @@
 
   /* ---------- wiring ---------- */
   $('#c-name').value = DBC.name || '';
-  $('#c-count').innerHTML = [10, 25, 50].filter(n => n <= BANK.questions.length).map(n => `<option value="${n}"${n === 25 ? ' selected' : ''}>${n} questions, ${n} minutes</option>`).join('');
-  $('#c-total').textContent = BANK.questions.length;
+  if (BANK.lang) { $('#c-shell').lang = BANK.lang; $('#cr-review').lang = BANK.lang; $('#c-shell').classList.add('c-guru'); $('#cr-review').classList.add('c-guru'); }
+  function lengths() {
+    const max = pool().length, prev = +$('#c-count').value || 25;
+    const ns = [10, 25, 50].filter(n => n < max);
+    if (ns.length < 3) ns.push(max); // the whole pool, when it is short
+    const pick = ns.includes(prev) ? prev : ns.filter(n => n <= 25).pop() || ns[0];
+    $('#c-count').innerHTML = ns.map(n => `<option value="${n}"${n === pick ? ' selected' : ''}>${n === max && max !== 10 && max !== 25 && max !== 50 ? `All ${n}` : n} questions, ${n} minutes</option>`).join('');
+    $('#c-total').textContent = max;
+  }
+  if (topicSel) {
+    const counts = {};
+    BANK.questions.forEach(q => { counts[q.t] = (counts[q.t] || 0) + 1; });
+    topicSel.innerHTML = `<option value="">All topics (${BANK.questions.length})</option>` + Object.keys(counts).map(t => `<option value="${esc(t)}">${esc(t)} (${counts[t]})</option>`).join('');
+    const want = new URLSearchParams(location.search).get('topic');
+    if (want && counts[want]) topicSel.value = want;
+    topicSel.addEventListener('change', lengths);
+  }
+  lengths();
   $('#c-setup').addEventListener('submit', start);
   $('#c-opts').addEventListener('change', e => { if (e.target.name === 'c-opt') T.sel[T.cur] = +e.target.value; });
   $('#c-save').addEventListener('click', saveNext);
