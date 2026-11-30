@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Punjab Daily Quiz: 10 Questions a Day on Punjab GK, Punjabi and Computer · Akhar</title>
+<meta name="description" content="A free daily quiz for PSSSB Clerk and Punjab Police Constable: 10 new questions every day on Punjab GK, Punjabi grammar (ਪੰਜਾਬੀ) and computer, with instant answers, explanations and a daily streak. No login.">
+<link rel="canonical" href="https://punjabexamprep.in/daily-quiz.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R6NYJXQGZ3"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-R6NYJXQGZ3")</script>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#A61E57">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Paaji+2:wght@500;600;700;800&family=Mukta+Mahee:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<style>[hidden]{display:none!important}body{margin:0}</style>
+<script>try{var t=(JSON.parse(localStorage.getItem('akhar.v1'))||{}).settings;t=t&&t.theme;if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><b>ਅੱਖਰ</b><span>Akhar</span></a>
+  <nav class="nav" aria-label="Main"><a href="daily-quiz.html" class="on">Daily quiz</a><a href="index.html#learn">Lessons</a><a href="index.html#practice">Practice</a><a href="psssb-typing-test.html">PSSSB test</a><a href="punjab-gk-mock-test.html">GK mock test</a><a href="punjabi-grammar-mock-test.html">Punjabi grammar</a><a href="raavi-typing-guide.html">Raavi guide</a><a href="punjab-typing-test-tips.html">Exam tips</a></nav>
+</div></header>
+<main class="wrap article">
+  <div class="eyebrow">Daily quiz · ਰੋਜ਼ਾਨਾ ਕੁਇਜ਼</div>
+  <h1>Punjab daily quiz <span class="g">(ਅੱਜ ਦਾ ਕੁਇਜ਼)</span></h1>
+
+  <p class="lede">Ten new questions every day: 4 on Punjab GK, 3 on Punjabi grammar in Gurmukhi and 3 on computers, the three areas every PSSSB Clerk and Punjab Police Constable paper tests. You see the answer and the reason straight after each question. It takes about five minutes, and everyone gets the same quiz on the same day, so you can compare scores with friends.</p>
+
+  <div id="d-app">
+    <section id="d-home" class="panel ex-card">
+      <div class="ex-cardhead"><span class="guru">ਅੱਜ ਦਾ ਕੁਇਜ਼</span><b id="d-today"></b></div>
+      <div class="row"><button type="button" class="btn" id="d-start">Start today's quiz</button></div>
+      <div class="cells" id="d-stats"></div>
+      <p class="muted" id="d-streaknote" style="margin:0"></p>
+      <div><b>Past week</b><p class="muted" style="margin:2px 0 8px">Missed a day? Catch up here. Past quizzes do not count towards your streak.</p><div class="d-past" id="d-past"></div></div>
+    </section>
+
+    <section id="d-run" class="panel ex-card" hidden>
+      <div class="ex-cardhead" style="justify-content:space-between;flex-wrap:wrap"><b id="d-qtitle"></b><span class="muted" id="d-step"></span></div>
+      <div class="bar d-bar"><i id="d-bar"></i></div>
+      <div id="d-card">
+        <span class="pill acc" id="d-tag"></span>
+        <p class="d-q" id="d-q"></p>
+        <div class="d-opts" id="d-opts" role="group" aria-labelledby="d-q"></div>
+        <div class="d-fb" id="d-fb" hidden aria-live="polite"></div>
+      </div>
+      <div class="row"><button type="button" class="btn" id="d-next" hidden>Next question</button><span class="muted d-keys">Tip: press A, B, C or D to answer.</span></div>
+    </section>
+
+    <section id="d-result" class="ex-sheet" hidden>
+      <div class="panel ex-card">
+        <div class="ex-cardhead"><span class="guru">ਨਤੀਜਾ</span><b>Your score</b></div>
+        <div class="verdict" id="d-score"></div>
+        <div id="d-split"></div>
+        <p class="muted" id="d-line" style="margin:0"></p>
+        <div class="row"><button type="button" class="btn" id="d-share">Share on WhatsApp</button><button type="button" class="btn alt" id="d-copy">Copy result</button><button type="button" class="btn alt" id="d-back">Back to daily quiz</button></div>
+      </div>
+      <div class="panel ex-card">
+        <h3>Answers and explanations</h3>
+        <ol class="c-review" id="d-review"></ol>
+        <p class="muted">Want a longer paper? Try the <a href="punjabi-qualifying-test.html">Punjabi qualifying test</a>, the <a href="punjab-gk-mock-test.html">Punjab GK mock test</a> or the <a href="computer-digital-literacy-mock-test.html">computer mock test</a>.</p>
+      </div>
+    </section>
+  </div>
+
+  <h2>How the daily quiz works</h2>
+  <ul>
+    <li>A new quiz opens at midnight India time. Questions come from our Punjab GK, Punjabi grammar and computer banks, and a question does not come back until the whole bank has been used.</li>
+    <li>Answer each question to see at once whether you were right, the correct option and a short explanation.</li>
+    <li>Take the quiz on consecutive days to build a streak. Your scores, streak and history are saved in this browser only. There is no login and nothing is sent to us.</li>
+    <li>Share your score as a row of green and red squares on WhatsApp. It does not give away the answers, so your friends can still take the same quiz.</li>
+  </ul>
+  <h2>Why five minutes a day helps</h2>
+  <p>The Punjabi paper is qualifying, so a weak Punjabi score can rule you out however well you do in the main paper. Computer and Punjab GK questions appear in both the PSSSB Clerk and the Punjab Police Constable papers. A short quiz every day keeps all three fresh and shows you which one needs more time, at less effort than a full mock. When a topic keeps going wrong, drill it on the full mock test pages, where you can pick one topic at a time.</p>
+  <p class="note">This is a practice tool. The questions are written for practice and are not taken from any official paper.</p>
+
+<div class="ad-slot" hidden></div>
+
+</main>
+<footer><div class="wrap foot">
+  <nav class="foot-links" aria-label="Site"><a href="about.html">About</a> · <a href="daily-quiz.html">Daily quiz</a> · <a href="psssb-typing-test.html">PSSSB typing test</a> · <a href="punjab-gk-mock-test.html">Punjab GK mock test</a> · <a href="punjab-gk-questions-answers.html">Punjab GK questions</a> · <a href="punjabi-grammar-mock-test.html">Punjabi grammar test</a> · <a href="punjabi-qualifying-test.html">Punjabi qualifying test</a> · <a href="computer-digital-literacy-mock-test.html">Computer mock test</a> · <a href="punjabi-typing-test-online.html">Punjabi typing test</a> · <a href="raavi-font-typing-test.html">Raavi font typing test</a> · <a href="raavi-typing-guide.html">Raavi typing guide</a> · <a href="punjab-typing-test-tips.html">Typing test tips</a> · <a href="punjabi-keyboard-layout.html">Keyboard layout chart</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a></nav>
+  <p>Akhar is an independent practice tool and is not affiliated with PSSSB or any recruitment board. Scoring follows the method published in Punjab typing-test notices; always check your own notice.</p>
+</div></footer>
+<script src="js/qbank-punjab-gk.js"></script>
+<script src="js/qbank-punjabi-grammar.js"></script>
+<script src="js/qbank-computer.js"></script>
+<script src="js/daily.js"></script>
+<script src="js/ads.js"></script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 // Punjabi grammar question bank. a = index of the correct option (options are shuffled when a test starts); e = explanation; t = topic.
-const QBANK = {
+var QBANK = {
   id: 'punjabi-grammar',
   title: 'Punjabi Grammar',
   lang: 'pa',
@@ -139,3 +139,4 @@ const QBANK = {
     {"t": "Parts of speech (ਸ਼ਬਦ-ਸ਼੍ਰੇਣੀਆਂ)", "q": "'ਪੜ੍ਹਨਾ', 'ਲਿਖਣਾ', 'ਖੇਡਣਾ' ਕਿਹੜੀ ਸ਼ਬਦ-ਸ਼੍ਰੇਣੀ ਦੇ ਸ਼ਬਦ ਹਨ?", "o": ["ਕਿਰਿਆ", "ਨਾਂਵ", "ਵਿਸ਼ੇਸ਼ਣ", "ਯੋਜਕ"], "a": 0, "e": "ਕੰਮ ਦਾ ਕਰਨਾ ਜਾਂ ਹੋਣਾ ਦੱਸਣ ਵਾਲੇ ਸ਼ਬਦ ਕਿਰਿਆ ਹਨ। (Words for actions are verbs.)"}
   ]
 };
+if (typeof window !== 'undefined') (window.QBANKS = window.QBANKS || {})[QBANK.id] = QBANK; // lets one page load several banks

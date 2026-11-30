@@ -1,5 +1,5 @@
 // Punjab GK question bank. a = index of the correct option; e = short explanation; t = topic.
-const QBANK = {
+var QBANK = {
   id: 'punjab-gk',
   title: 'Punjab GK',
   questions: [
@@ -136,3 +136,4 @@ const QBANK = {
     {t: 'Sports', q: 'The state sports award of Punjab is named after:', o: ['Milkha Singh', 'Maharaja Ranjit Singh', 'Balbir Singh Sr.', 'Bhagat Singh'], a: 1, e: 'The Maharaja Ranjit Singh Award is Punjab\'s top state sports honour.'}
   ]
 };
+if (typeof window !== 'undefined') (window.QBANKS = window.QBANKS || {})[QBANK.id] = QBANK; // lets one page load several banks

@@ -11,6 +11,7 @@ A free Punjabi typing tutor for the **Raavi font** and the **Gurmukhi INSCRIPT k
 - **Punjabi grammar mock test** at `punjabi-grammar-mock-test.html`: 133 Gurmukhi questions on the script, opposites, synonyms, gender, number, idioms, proverbs, one-word substitution, parts of speech, tense, punctuation, and spelling and usage.
 - **Punjabi qualifying test** at `punjabi-qualifying-test.html`: a full qualifying paper drawn from the grammar bank (50 questions, 60 minutes, 25 to pass) that shows Qualified or Not qualified. The page sets `window.CBT_MODE` to fix the format.
 - **Computer and digital literacy mock test** at `computer-digital-literacy-mock-test.html`: 88 questions on computer basics, MS Office, internet, shortcuts, cyber safety, UPI and e-governance.
+- **Daily quiz** at `daily-quiz.html`: 10 questions a day (4 Punjab GK, 3 Punjabi grammar, 3 computer), the same for everyone on a date in India time. It gives instant answers and explanations, keeps a streak and a 7-day catch-up list in `localStorage`, and shares the score to WhatsApp as green and red squares. `js/daily.js` walks each bank in a fixed shuffled order, so no question repeats until the bank is used up.
 - **Questions and answers pages** (`punjab-gk-questions-answers.html`, `punjabi-grammar-questions-answers.html`, `computer-questions-answers.html`): every question with its answer and explanation, as static HTML for search engines.
 - **Practice mode.** It has 12 exam-style passages, common words, sentences, and a drill built from the keys you miss most.
 - **Timed exam test** (2, 5, 10 or 15 minutes). It is scored the way the board's typing-test notices describe:
@@ -43,4 +44,5 @@ To host it for free, turn on GitHub Pages: go to Settings → Pages, choose Depl
 - `js/app.js`: the lesson generator, drill runner, quick exam test and progress tracking
 - `js/exam.js` and `psssb-typing-test.html`: the PSSSB mock test with candidate login, instructions, a fixed timer per part (Punjabi, then English), auto submit and a printable result sheet
 - `js/cbt.js`, `js/qbank-punjab-gk.js`, `js/qbank-punjabi-grammar.js` and `js/qbank-computer.js`: the CBT mock test and its question banks. Options are shuffled when a test starts.
+- `js/daily.js` and `daily-quiz.html`: the daily quiz. Each bank registers itself in `window.QBANKS` so one page can load all three.
 - `tools/build-qa.js`: rebuilds the two questions and answers pages from the banks. Run `node tools/build-qa.js` after editing a bank.

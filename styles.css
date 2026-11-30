@@ -429,3 +429,28 @@ body.exam-lock{overflow:hidden}
 .qa-a b{color:var(--good)}
 .qa-e{color:var(--muted);font-size:.92rem;margin-top:2px}
 .qa-pa .qa-q,.qa-pa .qa-a,.qa-pa .qa-e{font-family:var(--guru)}
+
+/* Daily quiz */
+.d-bar{height:6px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.d-q{font-size:1.2rem;font-weight:600;margin:10px 0 14px;line-height:1.5}
+.c-guru .d-q,.c-guru .d-opt,.c-guru .d-fb{font-family:var(--guru)}
+.c-guru .d-q{font-size:1.35rem}
+.d-opts{display:flex;flex-direction:column;gap:10px}
+.d-opt{display:flex;align-items:flex-start;gap:10px;text-align:left;font:inherit;font-size:1.05rem;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);cursor:pointer}
+.d-opt:hover:not(:disabled){border-color:var(--accent)}
+.d-opt:disabled{cursor:default}
+.d-opt .c-let{color:var(--muted)}
+.d-opt.right{border-color:var(--good);background:var(--good-soft);color:var(--good);font-weight:600}
+.d-opt.wrong{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.d-fb{margin-top:14px;padding:12px 14px;border-radius:10px;border-left:4px solid}
+.d-fb p{margin:4px 0 0;color:var(--ink)}
+.d-fb.ok{background:var(--good-soft);border-color:var(--good)} .d-fb.ok b{color:var(--good)}
+.d-fb.no{background:var(--bad-soft);border-color:var(--bad)} .d-fb.no b{color:var(--bad)}
+.d-past{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.d-day{display:flex;flex-direction:column;gap:2px;align-items:flex-start;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);cursor:pointer}
+.d-day:hover{border-color:var(--accent)}
+.d-day span{font-size:.85rem;color:var(--muted)}
+.d-day small{font-size:.8rem;color:var(--muted)}
+.d-day.done small{color:var(--good);font-weight:700}
+#d-split{display:flex;flex-wrap:wrap;gap:6px}
+@media (hover:none){.d-keys{display:none}}
