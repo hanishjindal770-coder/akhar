@@ -1,5 +1,5 @@
 // Computer, ICT and digital literacy question bank. a = index of the correct option (options are shuffled when a test starts); e = explanation; t = topic.
-const QBANK = {
+var QBANK = {
   id: 'computer-digital-literacy',
   title: 'Computer & Digital Literacy',
   questions: [
@@ -93,3 +93,4 @@ const QBANK = {
     {"t": "Abbreviations", "q": "IP in 'IP address' stands for:", "o": ["Internet Protocol", "Internal Program", "Internet Provider", "Input Port"], "a": 0, "e": "Every device on a network has an IP address that identifies it."}
   ]
 };
+if (typeof window !== 'undefined') (window.QBANKS = window.QBANKS || {})[QBANK.id] = QBANK; // lets one page load several banks
