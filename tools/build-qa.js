@@ -57,3 +57,11 @@ page({
   lede: 'Every question from our Punjabi grammar mock test, with the answer and a short explanation in Punjabi and English, grouped by topic. Useful for the Punjabi language paper in PSSSB and other Punjab government exams.',
   note: 'Grammar terms and some spellings vary slightly between textbooks. These follow the forms most commonly taught in Punjab School Education Board books.'
 });
+page({
+  bank: 'js/qbank-computer.js', file: 'computer-questions-answers.html', test: 'computer-digital-literacy-mock-test.html', ans: 'Answer',
+  title: 'Computer Knowledge Questions and Answers for Punjab Police and PSSSB · Akhar',
+  desc: 'Computer knowledge and digital literacy questions with answers and explanations: computer basics, memory, MS Word, Excel, internet, shortcuts, cyber safety, UPI and e-governance. Free revision for Punjab Police, PSSSB and other Punjab exams.',
+  eyebrow: 'Study notes · Computer knowledge', h1: 'Computer knowledge questions and answers',
+  lede: 'Every question from our computer and digital literacy mock test, with the answer and a one-line explanation, grouped by topic. Useful for the digital literacy section in Punjab Police and the ICT section in PSSSB exams.',
+  note: 'App names, helpline numbers and software versions change over time. Confirm current details before your exam.'
+});

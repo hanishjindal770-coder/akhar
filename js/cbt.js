@@ -7,6 +7,9 @@
   const DBC = Object.assign({name: '', attempts: []}, load());
   const save = () => { try { localStorage.setItem(STORE, JSON.stringify(DBC)); } catch (e) {} };
   const BANK = QBANK; // from the question bank script loaded before this one
+  // optional fixed exam format set by the page, e.g. {id, title, n: 50, min: 60, pass: 25}
+  const MODE = window.CBT_MODE || null;
+  const BID = MODE && MODE.id ? MODE.id : BANK.id;
   const LETTERS = ['A', 'B', 'C', 'D'];
 
   let T = null; // the running test
@@ -22,7 +25,7 @@
 
   /* ---------- setup ---------- */
   function renderHistory() {
-    const a = DBC.attempts.filter(x => x.bank === BANK.id).slice(-5).reverse();
+    const a = DBC.attempts.filter(x => x.bank === BID).slice(-5).reverse();
     $('#c-history').hidden = !a.length;
     $('#c-histlist').innerHTML = a.map(x => `<li>${new Date(x.d).toLocaleDateString('en-IN', {day: 'numeric', month: 'short'})}: ${x.score} / ${x.n} (${x.c} right, ${x.w} wrong)</li>`).join('');
   }
@@ -37,10 +40,10 @@
     const neg = $('#c-neg').checked ? 0.25 : 0;
     // shuffle the options too, so the answer is not always in the same place
     const qs = shuffle(all).slice(0, n).map(q => { const ord = shuffle(q.o.map((_, k) => k)); return Object.assign({}, q, {o: ord.map(k => q.o[k]), a: ord.indexOf(q.a)}); });
-    T = {name, qs, n, neg, min: n, cur: 0, ans: Array(n).fill(null), sel: Array(n).fill(null), mark: Array(n).fill(false), seen: Array(n).fill(false),
+    T = {name, qs, n, neg, min: MODE && MODE.min ? MODE.min : n, cur: 0, ans: Array(n).fill(null), sel: Array(n).fill(null), mark: Array(n).fill(false), seen: Array(n).fill(false),
       start: Date.now(), timer: 0, running: true};
     $('#c-cand').textContent = name;
-    $('#c-title').textContent = `${BANK.title} Mock Test`;
+    $('#c-title').textContent = MODE && MODE.title ? MODE.title : `${BANK.title} Mock Test`;
     const el = document.documentElement;
     if (el.requestFullscreen && !document.fullscreenElement) el.requestFullscreen().catch(() => {});
     show('run');
@@ -102,7 +105,7 @@
       if (T.ans[i] === q.a) { c++; tp.c++; } else { w++; tp.w++; }
     });
     const score = +(c - w * T.neg).toFixed(2);
-    DBC.attempts.push({d: Date.now(), bank: BANK.id, n: T.n, c, w, score});
+    DBC.attempts.push({d: Date.now(), bank: BID, n: T.n, c, w, score});
     if (DBC.attempts.length > 100) DBC.attempts.shift();
     save();
     renderResult({c, w, s: T.n - c - w, score, took, timeUp, topics});
@@ -116,6 +119,11 @@
     $('#cr-score').innerHTML = `${r.score} <small>/ ${T.n}</small>`;
     $('#cr-line').textContent = `${pct}% · ${r.timeUp ? 'time ran out' : `submitted in ${Math.floor(r.took / 60)} min ${Math.round(r.took % 60)} s`}${T.neg ? ` · ${T.neg} mark deducted per wrong answer` : ' · no negative marking'}`;
     const cells = [['Correct', r.c], ['Wrong', r.w], ['Not answered', r.s], ['Accuracy', (r.c + r.w ? Math.round(100 * r.c / (r.c + r.w)) : 0) + '%']];
+    if (MODE && MODE.pass) {
+      const ok = r.score >= MODE.pass;
+      $('#cr-line').textContent += ` · ${ok ? 'Qualified' : 'Not qualified'}: you need ${MODE.pass} of ${T.n}`;
+      $('#cr-score').classList.toggle('good', ok); $('#cr-score').classList.toggle('bad', !ok);
+    }
     $('#cr-cells').innerHTML = cells.map(([a, b]) => `<div class="cell"><span class="c-l">${a}</span><span class="c-v">${b}</span></div>`).join('');
     $('#cr-topics').innerHTML = `<thead><tr><th>Topic</th><th class="num">Questions</th><th class="num">Correct</th><th class="num">Wrong</th></tr></thead><tbody>${Object.entries(r.topics).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${v.n}</td><td class="num">${v.c}</td><td class="num">${v.w}</td></tr>`).join('')}</tbody>`;
     renderReview();
@@ -138,6 +146,7 @@
   if (BANK.lang) { $('#c-shell').lang = BANK.lang; $('#cr-review').lang = BANK.lang; $('#c-shell').classList.add('c-guru'); $('#cr-review').classList.add('c-guru'); }
   function lengths() {
     const max = pool().length, prev = +$('#c-count').value || 25;
+    if (MODE && MODE.n) { const n = Math.min(MODE.n, max); $('#c-count').innerHTML = `<option value="${n}">${n} questions, ${MODE.min || n} minutes</option>`; $('#c-total').textContent = max; return; }
     const ns = [10, 25, 50].filter(n => n < max);
     if (ns.length < 3) ns.push(max); // the whole pool, when it is short
     const pick = ns.includes(prev) ? prev : ns.filter(n => n <= 25).pop() || ns[0];
