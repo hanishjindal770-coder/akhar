@@ -1,5 +1,5 @@
 /* Offline support: site files come from the network first and fall back to the cache, so a new deploy is never mixed with old files; fonts are served from the cache. */
-const CACHE = 'pep-v6';
+const CACHE = 'pep-v7';
 const CORE = ['/', '/index.html', '/styles.css', '/js/data.js', '/js/core.js', '/js/app.js', '/js/exam.js', '/psssb-typing-test.html', '/punjab-gk-mock-test.html', '/js/qbank-punjab-gk.js', '/js/cbt.js', '/punjabi-grammar-mock-test.html', '/js/qbank-punjabi-grammar.js', '/punjabi-qualifying-test.html', '/computer-digital-literacy-mock-test.html', '/js/qbank-computer.js', '/daily-quiz.html', '/js/daily.js', '/icon-192.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
