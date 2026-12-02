@@ -1,19 +1,22 @@
 /*
   Google AdSense. Ads stay switched off until both values below are filled in.
-  1. After AdSense approves the site, paste your publisher ID, e.g. 'ca-pub-1234567890123456'.
+  1. Publisher ID (already set).
   2. In AdSense, create a "Display ad" unit and paste its slot number, e.g. '1234567890'.
   Ads appear only in the .ad-slot boxes, which are never on the lesson or exam screens.
 */
-const ADSENSE_CLIENT = '';
+const ADSENSE_CLIENT = 'ca-pub-8838962447426224';
 const ADSENSE_SLOT = '';
 
 (function () {
   if (!ADSENSE_CLIENT) return;
-  const s = document.createElement('script');
-  s.async = true;
-  s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_CLIENT;
-  s.crossOrigin = 'anonymous';
-  document.head.appendChild(s);
+  // The AdSense script tag is already in every page's <head>; only add it if a page is missing it.
+  if (!document.querySelector('script[src*="adsbygoogle.js"]')) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_CLIENT;
+    s.crossOrigin = 'anonymous';
+    document.head.appendChild(s);
+  }
   if (!ADSENSE_SLOT) return;
   document.querySelectorAll('.ad-slot').forEach(el => {
     el.hidden = false;
