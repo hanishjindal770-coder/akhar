@@ -46,3 +46,7 @@ To host it for free, turn on GitHub Pages: go to Settings → Pages, choose Depl
 - `js/cbt.js`, `js/qbank-punjab-gk.js`, `js/qbank-punjabi-grammar.js` and `js/qbank-computer.js`: the CBT mock test and its question banks. Options are shuffled when a test starts.
 - `js/daily.js` and `daily-quiz.html`: the daily quiz. Each bank registers itself in `window.QBANKS` so one page can load all three.
 - `tools/build-qa.js`: rebuilds the two questions and answers pages from the banks. Run `node tools/build-qa.js` after editing a bank.
+
+## Punjabi news section (`/news/`)
+
+Articles live as plain-text sources in `tools/news-src/*.txt` (one article per block, separated by `=====`). Run `python3 tools/build-news.py` to regenerate `news/*.html`, `news/index.html` and the `/news/` entries in `sitemap.xml`. Each article needs an official source link and a checked date; mark anything not confirmed from an official notice with `class="unv"`.
