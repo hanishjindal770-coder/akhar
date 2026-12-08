@@ -454,3 +454,15 @@ body.exam-lock{overflow:hidden}
 .d-day.done small{color:var(--good);font-weight:700}
 #d-split{display:flex;flex-wrap:wrap;gap:6px}
 @media (hover:none){.d-keys{display:none}}
+
+/* Home page: Punjab news block (filled by tools/build-news.py) */
+.home-news{margin:18px 0;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.home-news-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.home-news-head h2{margin:0;font-size:1.25rem}
+.home-news-head h2 .muted{font-size:.85rem;font-weight:500}
+.home-top{display:flex;flex-direction:column;gap:4px;margin:12px 0;padding:14px 16px;border-radius:12px;background:var(--accent-soft);color:var(--ink);text-decoration:none;border-left:4px solid var(--accent)}
+.home-top b{font-size:1.08rem}
+.home-top span:last-child{color:var(--muted);font-size:.93rem}
+.home-top:hover{box-shadow:inset 0 0 0 1px var(--accent)}
+.home-news ul{margin:0;padding-left:20px}
+.home-news li{margin:4px 0}
