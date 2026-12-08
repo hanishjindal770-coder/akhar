@@ -112,37 +112,41 @@ def link_body(body, known):
     return body
 
 
-HEAD_STYLE = """<style>[hidden]{display:none!important}body{margin:0}
-.article .tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
-.article .tbl table{min-width:420px}
-.article .tbl td,.article .tbl th{vertical-align:top}
-.article .updated{color:var(--muted);font-size:.9rem;margin:0}
-.article .crumbs{font-size:.88rem;color:var(--muted)}
-.article .crumbs a{color:inherit}
-.article .status{display:inline-block;font-size:.85rem;font-weight:700;border-radius:999px;padding:3px 12px;background:var(--surface-2);border:1px solid var(--line)}
-.article .status.hot{background:var(--accent);color:var(--accent-ink);border-color:transparent}
-.article .unv{font-size:.88em;color:var(--muted)}
-.article .job-list{list-style:none;padding:0;gap:12px}
-.article .job-list li{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--surface)}
-.article .job-list b a{color:inherit}
-.article .job-list p{margin:6px 0 0;color:var(--muted);font-size:.95rem}
-.article .practice{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--surface)}
-.article .practice h2{margin-top:0}
-.article .faq h3{margin-top:12px}
-.article .faq p{margin:4px 0 0}
-.article .top-story{border:2px solid var(--accent);border-radius:14px;padding:14px 16px;background:var(--accent-soft);margin:18px 0}
-.article .top-story h2{margin:6px 0}
-.article .top-story h2 a{color:inherit}
-</style>"""
+DAYS = ['ਸੋਮਵਾਰ', 'ਮੰਗਲਵਾਰ', 'ਬੁੱਧਵਾਰ', 'ਵੀਰਵਾਰ', 'ਸ਼ੁੱਕਰਵਾਰ', 'ਸ਼ਨੀਵਾਰ', 'ਐਤਵਾਰ']
+DESK = 'ਅੱਖਰ ਨਿਊਜ਼ ਡੈਸਕ'
 
-HEADER = """<header class="top"><div class="wrap">
-  <a class="brand" href="../index.html"><b>ਅੱਖਰ</b><span>Akhar</span></a>
-  <nav class="nav" aria-label="Main"><a href="../index.html#learn">Lessons</a><a href="../psssb-typing-test.html">PSSSB test</a><a href="../punjab-gk-mock-test.html">GK mock test</a><a href="../punjabi-qualifying-test.html">Punjabi test</a><a href="../govt-jobs-punjab.html">Govt jobs</a><a href="index.html" class="on">ਖ਼ਬਰਾਂ</a></nav>
+
+def pa_day(iso):
+    import datetime
+    return DAYS[datetime.date.fromisoformat(iso).weekday()]
+
+
+def strip_html():
+    return """<div class="n-strip"><div class="n-wrap">
+  <a class="n-home" href="../index.html">ਅੱਖਰ · Akhar</a><a href="../index.html#learn">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ</a><a href="../psssb-typing-test.html">PSSSB ਟੈਸਟ</a><a href="../punjab-gk-mock-test.html">GK ਮੌਕ ਟੈਸਟ</a><a href="../daily-quiz.html">ਰੋਜ਼ਾਨਾ ਕੁਇਜ਼</a><a href="../govt-jobs-punjab.html">ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ</a>
+</div></div>"""
+
+
+def masthead(newest, compact=False):
+    cls = 'n-mast compact' if compact else 'n-mast'
+    tag = 'h1' if not compact else 'div'
+    return f"""<header class="{cls}"><div class="n-wrap">
+  <div class="n-date"><b>{pa_day(newest)}</b>{pa_date(newest)}</div>
+  <{tag} style="margin:0"><a class="n-logo" href="index.html"><b>ਅੱਖਰ ਖ਼ਬਰਾਂ</b><span>ਪੰਜਾਬ ਦੀਆਂ ਖ਼ਬਰਾਂ, ਪੰਜਾਬੀ ਵਿੱਚ</span></a></{tag}>
+  <div class="n-mast-r"><a href="../daily-quiz.html">ਅੱਜ ਦਾ ਕੁਇਜ਼</a></div>
 </div></header>"""
 
-FOOTER = """<footer><div class="wrap foot">
-  <nav class="foot-links" aria-label="Site"><a href="../about.html">About</a> · <a href="index.html">ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ</a> · <a href="../govt-jobs-punjab.html">Punjab govt jobs</a> · <a href="../index.html">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਿੱਖੋ</a> · <a href="../psssb-typing-test.html">PSSSB typing test</a> · <a href="../punjabi-typing-test-online.html">Punjabi typing test</a> · <a href="../punjab-gk-mock-test.html">Punjab GK mock test</a> · <a href="../punjabi-grammar-mock-test.html">Punjabi grammar test</a> · <a href="../punjabi-qualifying-test.html">Punjabi qualifying test</a> · <a href="../computer-digital-literacy-mock-test.html">Computer mock test</a> · <a href="../daily-quiz.html">Daily quiz</a> · <a href="../contact.html">Contact</a> · <a href="../privacy.html">Privacy policy</a> · <a href="../terms.html">Terms of use</a> · <a href="../disclaimer.html">Disclaimer</a></nav>
-  <p>ਅੱਖਰ (Akhar) ਇੱਕ ਸੁਤੰਤਰ ਅਭਿਆਸ ਵੈੱਬਸਾਈਟ ਹੈ। ਇਸ ਦਾ PSEB, PSSSB, PPSC, ਸਿੱਖਿਆ ਵਿਭਾਗ, ਪੰਜਾਬ ਪੁਲਿਸ ਜਾਂ ਕਿਸੇ ਵੀ ਭਰਤੀ ਬੋਰਡ ਨਾਲ ਕੋਈ ਸਬੰਧ ਨਹੀਂ। ਹਰ ਖ਼ਬਰ ਉਸ ਦੇ ਸਰੋਤ (ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਜਾਂ ਖ਼ਬਰ ਰਿਪੋਰਟਾਂ) ਪੜ੍ਹ ਕੇ ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਲਿਖੀ ਗਈ ਹੈ; ਅੰਤਮ ਜਾਣਕਾਰੀ ਲਈ ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਹੀ ਮੰਨੋ। ਅਸੀਂ ਕਿਸੇ ਸਿਆਸੀ ਦਲ ਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦੇ।</p>
+
+def sections(on=None):
+    ON = ' class="on"'
+    links = ''.join(f'<a href="index.html#{c}"{ON if c == on else ""}>{esc(CATS[c][0])}</a>' for c in CAT_ORDER)
+    return f'<nav class="n-sections" aria-label="ਖ਼ਬਰਾਂ ਦੇ ਭਾਗ"><div class="n-wrap"><a href="index.html"{ON if on == "home" else ""}>ਮੁੱਖ ਪੰਨਾ</a>{links}</div></nav>'
+
+
+FOOTER = """<footer class="n-foot"><div class="n-wrap">
+  <a class="n-logo-s" href="index.html">ਅੱਖਰ ਖ਼ਬਰਾਂ</a>
+  <nav aria-label="Site"><a href="../index.html">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਿੱਖੋ</a><a href="../govt-jobs-punjab.html">Punjab govt jobs</a><a href="../psssb-typing-test.html">PSSSB typing test</a><a href="../punjab-gk-mock-test.html">Punjab GK mock test</a><a href="../punjabi-qualifying-test.html">Punjabi qualifying test</a><a href="../daily-quiz.html">Daily quiz</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of use</a><a href="../disclaimer.html">Disclaimer</a></nav>
+  <p>ਅੱਖਰ (Akhar) ਇੱਕ ਸੁਤੰਤਰ ਵੈੱਬਸਾਈਟ ਹੈ। ਇਸ ਦਾ PSEB, PSSSB, PPSC, ਸਿੱਖਿਆ ਵਿਭਾਗ, ਪੰਜਾਬ ਪੁਲਿਸ ਜਾਂ ਕਿਸੇ ਵੀ ਭਰਤੀ ਬੋਰਡ ਨਾਲ ਕੋਈ ਸਬੰਧ ਨਹੀਂ। ਹਰ ਖ਼ਬਰ ਉਸ ਦੇ ਸਰੋਤ (ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਜਾਂ ਖ਼ਬਰ ਰਿਪੋਰਟਾਂ) ਪੜ੍ਹ ਕੇ ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਲਿਖੀ ਗਈ ਹੈ; ਅੰਤਮ ਜਾਣਕਾਰੀ ਲਈ ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਹੀ ਮੰਨੋ। ਅਸੀਂ ਕਿਸੇ ਸਿਆਸੀ ਦਲ ਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦੇ।</p>
 </div></footer>"""
 
 
@@ -166,21 +170,19 @@ def head(title, desc, url, ld, og_type='article'):
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-R6NYJXQGZ3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","G-R6NYJXQGZ3")</script>
 <link rel="manifest" href="../manifest.json">
-<meta name="theme-color" content="#A61E57">
+<meta name="theme-color" content="#121212">
 <link rel="icon" href="../icon-192.png">
 <link rel="apple-touch-icon" href="../icon-192.png">
 <script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("../sw.js").catch(()=>{{}}))</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Paaji+2:wght@500;600;700;800&family=Mukta+Mahee:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="../styles.css">
-{HEAD_STYLE}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Gurmukhi:wght@400;700;800&family=Noto+Serif:wght@400;700;800&family=Noto+Sans+Gurmukhi:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="news.css">
 <script>try{{var t=(JSON.parse(localStorage.getItem('akhar.v1'))||{{}}).settings;t=t&&t.theme;if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}}catch(e){{}}</script>
 {''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' + chr(10) for x in ld)}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8838962447426224"
      crossorigin="anonymous"></script>
 </head>
 <body>
-{HEADER}
 """
 
 
@@ -190,6 +192,18 @@ PUBLISHER = {"@type": "Organization", "name": "ਅੱਖਰ Akhar", "url": SITE 
 
 def strip_tags(s):
     return re.sub(r'<[^>]+>', '', s)
+
+
+def newest_date(arts):
+    return max(x.get('modified', x['date']) for x in arts)
+
+
+def by_recent(arts):
+    return sorted(arts, key=lambda x: (x.get('modified', x['date']), x['type'] == 'news'), reverse=True)
+
+
+def story_meta(x):
+    return f'<span class="kicker">{esc(CATS[x["category"]][0])}</span> · <time datetime="{x["date"]}">{pa_date(x.get("modified", x["date"]))}</time>'
 
 
 def build_article(a, arts):
@@ -222,40 +236,53 @@ def build_article(a, arts):
             for q, ans in a['faq']]})
     known = {x['slug'] for x in arts}
     out = [head(f"{a['title']} | ਅੱਖਰ", a['description'], url, ld)]
-    out.append('<main class="wrap article">')
-    out.append(f'  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">ਅੱਖਰ</a> › <a href="index.html">ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ</a> › <a href="index.html#{a["category"]}">{esc(cat_name)}</a></nav>')
-    out.append(f'  <div class="eyebrow">{esc(cat_name)}</div>')
+    out += [strip_html(), masthead(newest_date(arts), compact=True), sections(a['category'])]
+    out.append('<main class="n-wrap"><div class="art"><article>')
+    out.append(f'  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">ਅੱਖਰ</a> › <a href="index.html">ਖ਼ਬਰਾਂ</a> › <a href="index.html#{a["category"]}">{esc(cat_name)}</a></nav>')
+    flag = f'<span class="flag">{esc(a["status"])}</span>' if a.get('status') else ''
+    out.append(f'  <div>{flag}<a class="kicker" href="index.html#{a["category"]}">{esc(cat_name)}</a></div>')
     out.append(f'  <h1>{esc(a["h1"])}</h1>')
+    out.append(f'  <p class="standfirst">{esc(a["description"])}</p>')
     mod = a.get('modified', a['date'])
-    out.append(f'  <p class="updated">ਪ੍ਰਕਾਸ਼ਿਤ: <time datetime="{a["date"]}">{pa_date(a["date"])}</time>'
-               + (f' · ਅੱਪਡੇਟ: <time datetime="{mod}">{pa_date(mod)}</time>' if mod != a['date'] else '')
-               + ('. ਹੇਠਾਂ ਦਿੱਤੀਆਂ ਖ਼ਬਰ ਰਿਪੋਰਟਾਂ ਨੂੰ ਆਪਸ ਵਿੱਚ ਮਿਲਾ ਕੇ ਲਿਖਿਆ ਗਿਆ।</p>' if a.get('sourced') == 'media'
-                  else '. ਹੇਠਾਂ ਦਿੱਤੇ ਅਧਿਕਾਰਤ ਲਿੰਕਾਂ ਨਾਲ ਮਿਲਾ ਕੇ ਲਿਖਿਆ ਗਿਆ।</p>'))
-    if a.get('status'):
-        out.append(f'  <p><span class="status hot">{esc(a["status"])}</span></p>')
-    out.append(f'  <p class="lede">{a["lede"]}</p>')
+    src = 'ਖ਼ਬਰ ਰਿਪੋਰਟਾਂ ਦੇ ਆਧਾਰ ਉੱਤੇ' if a.get('sourced') == 'media' else 'ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਦੇ ਆਧਾਰ ਉੱਤੇ'
+    place = f'{esc(a["place"])} · ' if a.get('place') else ''
+    when = (f'<time datetime="{a["date"]}">{pa_date(a["date"])}</time>'
+            + (f' · ਅੱਪਡੇਟ <time datetime="{mod}">{pa_date(mod)}</time>' if mod != a['date'] else ''))
+    share = 'https://wa.me/?text=' + __import__('urllib.parse').parse.quote(f"{a['h1']} {url}")
+    out.append(f'  <div class="byline"><span><b>{DESK}</b> · {place}{when} · {src}</span>'
+               f'<span class="share"><a href="{share}" rel="noopener" target="_blank">WhatsApp</a></span></div>')
+    out.append('  <div class="body">')
+    out.append(f'  <p class="drop">{a["lede"]}</p>')
     out.append(link_body(a['body'], known))
     if a['faq']:
         out.append('  <section class="faq"><h2>ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ</h2>')
         for q, ans in a['faq']:
             out.append(f'    <h3>{esc(q)}</h3><p>{link_body(ans, known)}</p>')
         out.append('  </section>')
+    out.append('  </div>')
     out.append('  <section class="practice"><h2>ਮੁਫ਼ਤ ਅਭਿਆਸ ਕਰੋ</h2><ul>')
     for t in a['tools']:
         href, name, sub = TOOLS[t]
         out.append(f'    <li><a href="../{href}"><b>{name}</b></a>: {sub}</li>')
-    out.append('  </ul>')
-    first = TOOLS[a['tools'][0]]
-    out.append(f'  <p class="cta-row"><a class="btn" href="../{first[0]}">{first[1]}</a> <a class="btn alt" href="index.html">ਸਾਰੀਆਂ ਖ਼ਬਰਾਂ</a></p></section>')
+    out.append('  </ul></section>')
+    out.append('  <p class="note">ਤਰੀਕਾਂ ਅਤੇ ਸ਼ਰਤਾਂ ਬਦਲ ਸਕਦੀਆਂ ਹਨ। ਅਰਜ਼ੀ ਭਰਨ, ਫ਼ੀਸ ਦੇਣ ਜਾਂ ਪ੍ਰੀਖਿਆ ਲਈ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਜ਼ਰੂਰ ਖੋਲ੍ਹ ਕੇ ਵੇਖੋ। ਕੋਈ ਗਲਤੀ ਦਿਸੇ ਤਾਂ <a href="../contact.html">ਸਾਨੂੰ ਦੱਸੋ</a>।</p>')
+    out.append('<div class="ad-slot" hidden></div>')
+    out.append('</article>')
+    # sidebar: latest + related
+    latest = [x for x in by_recent(arts) if x['type'] == 'news' and x['slug'] != a['slug']][:5]
     rel = [x for x in arts if x['category'] == a['category'] and x['slug'] != a['slug']]
     rel += [x for x in arts if x['category'] != a['category'] and x['type'] != a['type'] and x not in rel]
-    rel = rel[:5]
-    out.append('  <h2>ਇਹ ਵੀ ਪੜ੍ਹੋ</h2><ul>')
-    for x in rel:
-        out.append(f'    <li><a href="{x["slug"]}.html">{esc(x["h1"])}</a></li>')
-    out.append('  </ul>')
-    out.append('  <p class="note">ਤਰੀਕਾਂ ਅਤੇ ਸ਼ਰਤਾਂ ਬਦਲ ਸਕਦੀਆਂ ਹਨ। ਅਰਜ਼ੀ ਭਰਨ, ਫ਼ੀਸ ਦੇਣ ਜਾਂ ਪ੍ਰੀਖਿਆ ਲਈ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਉੱਪਰ ਦਿੱਤਾ ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਜ਼ਰੂਰ ਖੋਲ੍ਹ ਕੇ ਵੇਖੋ। ਕੋਈ ਗਲਤੀ ਦਿਸੇ ਤਾਂ <a href="../contact.html">ਸਾਨੂੰ ਦੱਸੋ</a>।</p>')
-    out.append('<div class="ad-slot" hidden></div>\n</main>')
+    rel = [x for x in rel if x not in latest][:5]
+    out.append('<aside class="side"><div class="sticky">')
+    for title, items in (('ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ', latest), ('ਇਹ ਵੀ ਪੜ੍ਹੋ', rel)):
+        if not items:
+            continue
+        out.append(f'  <section><h2>{title}</h2><ol>')
+        for x in items:
+            out.append(f'    <li><div><h3 class="hl"><a href="{x["slug"]}.html">{esc(x["h1"])}</a></h3><div class="meta">{pa_date(x.get("modified", x["date"]))}</div></div></li>')
+        out.append('  </ol></section>')
+    out.append('</div></aside>')
+    out.append('</div></main>')
     out.append(FOOTER)
     out.append('<script src="../js/ads.js"></script>\n</body>\n</html>\n')
     return '\n'.join(out)
@@ -265,40 +292,41 @@ def build_index(arts):
     url = f"{SITE}/news/"
     title = 'ਪੰਜਾਬ ਖ਼ਬਰਾਂ ਪੰਜਾਬੀ ਵਿੱਚ: ਅੱਜ ਦੀ ਮੁੱਖ ਖ਼ਬਰ, ਸਿੱਖਿਆ ਅਤੇ ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ | ਅੱਖਰ'
     desc = 'ਪੰਜਾਬ ਦੀ ਅੱਜ ਦੀ ਮੁੱਖ ਖ਼ਬਰ, PSEB ਡੇਟਸ਼ੀਟ 2027, PSSSB ਨਤੀਜੇ ਅਤੇ ਕਾਊਂਸਲਿੰਗ, ਲੈਕਚਰਾਰ ਭਰਤੀ, PSTET, ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ ਸਕੂਲ ਦਾਖ਼ਲਿਆਂ ਦੀਆਂ ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ ਪੰਜਾਬੀ ਵਿੱਚ, ਅਧਿਕਾਰਤ ਲਿੰਕਾਂ ਸਮੇਤ।'
-    srt = sorted(arts, key=lambda x: (x.get('modified', x['date']), x['type'] == 'news'), reverse=True)
+    srt = by_recent(arts)
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": 'ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ', "inLanguage": "pa",
            "url": url, "description": desc, "publisher": PUBLISHER,
            "mainEntity": {"@type": "ItemList", "itemListElement": [
                {"@type": "ListItem", "position": i + 1, "url": f"{SITE}/news/{x['slug']}.html", "name": x['h1']}
                for i, x in enumerate(srt)]}}]
     out = [head(title, desc, url, ld, og_type='website')]
-    out.append('<main class="wrap article">')
-    out.append('  <div class="eyebrow">ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ</div>')
-    out.append('  <h1>ਪੰਜਾਬ ਖ਼ਬਰਾਂ: ਅੱਜ ਦੀ ਮੁੱਖ ਖ਼ਬਰ, ਸਿੱਖਿਆ ਅਤੇ ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ</h1>')
-    newest = max(x.get('modified', x['date']) for x in arts)
-    out.append(f'  <p class="updated">ਆਖਰੀ ਅੱਪਡੇਟ: <time datetime="{newest}">{pa_date(newest)}')
-    out.append('</time></p>')
-    out.append('  <p class="lede">ਪ੍ਰੀਖਿਆਵਾਂ, ਨਤੀਜੇ, ਭਰਤੀਆਂ ਅਤੇ ਦਾਖ਼ਲਿਆਂ ਦੀ ਜਾਣਕਾਰੀ ਸਿੱਧੀ ਪੰਜਾਬੀ ਵਿੱਚ। ਨਾਲ ਹੀ ਪੰਜਾਬ ਦੀ ਦਿਨ ਦੀ ਸਭ ਤੋਂ ਅਹਿਮ ਖ਼ਬਰ, ਪ੍ਰੀਖਿਆ ਲਈ ਮੁੱਖ ਤੱਥਾਂ ਸਮੇਤ। ਹਰ ਖ਼ਬਰ ਨਾਲ ਉਸ ਦੇ ਸਰੋਤ (ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਜਾਂ ਖ਼ਬਰ ਰਿਪੋਰਟਾਂ) ਦੇ ਲਿੰਕ ਦਿੱਤੇ ਗਏ ਹਨ।</p>')
-    out.append('  <p class="cta-row"><a class="btn" href="../index.html#learn">ਮੁਫ਼ਤ ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਿੱਖੋ</a> <a class="btn alt" href="../psssb-typing-test.html">PSSSB ਟਾਈਪਿੰਗ ਮੌਕ ਟੈਸਟ</a></p>')
-    top = featured(arts)
-    if top:
-        out.append(f'  <section class="top-story"><div class="eyebrow">ਅੱਜ ਦੀ ਮੁੱਖ ਖ਼ਬਰ · {pa_date(top["date"])}</div>'
-                   f'<h2><a href="{top["slug"]}.html">{esc(top["h1"])}</a></h2><p>{esc(top["description"])}</p>'
-                   f'<p><a class="btn" href="{top["slug"]}.html">ਪੂਰੀ ਖ਼ਬਰ ਪੜ੍ਹੋ</a></p></section>')
-    out.append('  <h2>ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ</h2><ul class="job-list">')
-    for x in [y for y in srt if y['type'] == 'news' and y is not top][:6]:
-        out.append(f'    <li><b><a href="{x["slug"]}.html">{esc(x["h1"])}</a></b><p>{esc(x["description"])}</p></li>')
-    out.append('  </ul>')
+    out += [strip_html(), masthead(newest_date(arts)), sections('home')]
+    out.append('<main class="n-wrap">')
+    top = featured(arts) or srt[0]
+    latest = [y for y in srt if y['type'] == 'news' and y is not top][:6]
+    flag = f'<span class="flag">{esc(top["status"])}</span>' if top.get('status') else ''
+    out.append('<div class="front">')
+    out.append(f'  <article class="lead"><div>{flag}{story_meta(top)}</div>'
+               f'<h2 class="hl"><a href="{top["slug"]}.html">{esc(top["h1"])}</a></h2>'
+               f'<p class="dek">{top["lede"]}</p>'
+               f'<p class="meta">{DESK} · {pa_date(top["date"])}</p>'
+               f'<a class="readmore" href="{top["slug"]}.html">ਪੂਰੀ ਖ਼ਬਰ ਪੜ੍ਹੋ →</a></article>')
+    out.append('  <section class="latest"><h2>ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ</h2><ol>')
+    for x in latest:
+        out.append(f'    <li><div><h3 class="hl"><a href="{x["slug"]}.html">{esc(x["h1"])}</a></h3><div class="meta">{story_meta(x)}</div></div></li>')
+    out.append('  </ol></section>\n</div>')
+    out.append('<div class="ad-slot" hidden></div>')
     for c in CAT_ORDER:
-        items = [x for x in srt if x['category'] == c]
+        items = [x for x in srt if x['category'] == c and x is not top]
         if not items:
             continue
         name, sub = CATS[c]
-        out.append(f'  <h2 id="{c}">{esc(name)}</h2><p class="unv">{esc(sub)}</p><ul class="job-list">')
-        for x in items:
-            out.append(f'    <li><b><a href="{x["slug"]}.html">{esc(x["h1"])}</a></b><p>{esc(x["description"])}</p></li>')
-        out.append('  </ul>')
-    out.append('<div class="ad-slot" hidden></div>\n</main>')
+        out.append(f'<section class="sec" id="{c}"><div class="sec-head"><h2>{esc(name)}</h2><p>{esc(sub)}</p></div><div class="grid">')
+        for i, x in enumerate(items):
+            big = ' big' if i == 0 and len(items) >= 4 else ''
+            out.append(f'  <article class="story{big}"><h3 class="hl"><a href="{x["slug"]}.html">{esc(x["h1"])}</a></h3>'
+                       f'<p class="dek">{esc(x["description"])}</p><div class="meta">{pa_date(x.get("modified", x["date"]))}</div></article>')
+        out.append('</div></section>')
+    out.append('</main>')
     out.append(FOOTER)
     out.append('<script src="../js/ads.js"></script>\n</body>\n</html>\n')
     return '\n'.join(out)
@@ -314,16 +342,18 @@ def update_home(arts):
     page = open(path, encoding='utf-8').read()
     top = featured(arts)
     srt = sorted([x for x in arts if x['type'] == 'news' and x is not top],
-                 key=lambda x: x.get('modified', x['date']), reverse=True)[:3]
+                 key=lambda x: x.get('modified', x['date']), reverse=True)[:4]
     out = ['<!-- news:start (written by tools/build-news.py) -->', '  <section class="home-news" aria-labelledby="home-news-h">',
-           '    <div class="home-news-head"><h2 id="home-news-h">ਪੰਜਾਬ ਖ਼ਬਰਾਂ <span class="muted">Punjab news</span></h2><a href="news/index.html">ਸਾਰੀਆਂ ਖ਼ਬਰਾਂ →</a></div>']
+           '    <div class="hn-head"><h2 id="home-news-h"><a href="news/index.html">ਅੱਖਰ ਖ਼ਬਰਾਂ</a></h2><span class="hn-date">' + pa_day(top['date'] if top else srt[0]['date']) + ', ' + pa_date(top['date'] if top else srt[0]['date']) + '</span><a class="hn-all" href="news/index.html">ਸਾਰੀਆਂ ਖ਼ਬਰਾਂ →</a></div>',
+           '    <div class="hn-body">']
     if top:
-        out.append(f'    <a class="home-top" href="news/{top["slug"]}.html"><span class="eyebrow">ਅੱਜ ਦੀ ਮੁੱਖ ਖ਼ਬਰ · {pa_date(top["date"])}</span>'
-                   f'<b>{esc(top["h1"])}</b><span>{esc(top["description"])}</span></a>')
-    out.append('    <ul>')
+        flag = f'<span class="hn-flag">{esc(top["status"])}</span>' if top.get('status') else ''
+        out.append(f'    <article class="hn-lead">{flag}<span class="hn-kicker">{esc(CATS[top["category"]][0])}</span>'
+                   f'<h3><a href="news/{top["slug"]}.html">{esc(top["h1"])}</a></h3><p>{esc(top["description"])}</p></article>')
+    out.append('    <ul class="hn-list">')
     for x in srt:
-        out.append(f'      <li><a href="news/{x["slug"]}.html">{esc(x["h1"])}</a></li>')
-    out.append('    </ul>\n  </section>\n  <!-- news:end -->')
+        out.append(f'      <li><span class="hn-kicker">{esc(CATS[x["category"]][0])}</span><a href="news/{x["slug"]}.html">{esc(x["h1"])}</a></li>')
+    out.append('    </ul>\n    </div>\n  </section>\n  <!-- news:end -->')
     new, n = re.subn(r'<!-- news:start.*?<!-- news:end -->', lambda m: '\n'.join(out), page, flags=re.S)
     if n != 1:
         sys.exit('index.html: news markers not found')
