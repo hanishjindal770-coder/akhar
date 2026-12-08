@@ -50,3 +50,5 @@ To host it for free, turn on GitHub Pages: go to Settings → Pages, choose Depl
 ## Punjabi news section (`/news/`)
 
 Articles live as plain-text sources in `tools/news-src/*.txt` (one article per block, separated by `=====`). Run `python3 tools/build-news.py` to regenerate `news/*.html`, `news/index.html` and the `/news/` entries in `sitemap.xml`. Each article needs an official source link and a checked date; mark anything not confirmed from an official notice with `class="unv"`.
+
+The `punjab` category holds the day's top Punjab story (politics, government, society), written from several news reports and tagged `sourced: media`. The newest `punjab` article is featured at the top of `news/index.html` and in the "ਪੰਜਾਬ ਖ਼ਬਰਾਂ" block on the home page, which the build script writes between the `<!-- news:start -->` and `<!-- news:end -->` markers in `index.html`. Every page's main menu links to the news section (ਖ਼ਬਰਾਂ).
