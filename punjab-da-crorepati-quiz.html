@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Punjab Da Crorepati Practice Quiz: 20 Mock Rounds, 20 Seconds a Question · Akhar</title>
+<meta name="description" content="Free Punjab Da Crorepati practice: 20 mock rounds of 20 questions with a 20-second timer, on Punjab history, culture, Punjabi language, government schemes and maths, following the pattern of earlier rounds. Answers and explanations after each round.">
+<link rel="canonical" href="https://punjabexamprep.in/punjab-da-crorepati-quiz.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R6NYJXQGZ3"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-R6NYJXQGZ3")</script>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#A61E57">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Paaji+2:wght@500;600;700;800&family=Mukta+Mahee:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<style>[hidden]{display:none!important}body{margin:0}</style>
+<script>try{var t=(JSON.parse(localStorage.getItem('akhar.v1'))||{}).settings;t=t&&t.theme;if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8838962447426224"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><b>ਅੱਖਰ</b><span>Akhar</span></a>
+  <nav class="nav" aria-label="Main"><a href="punjab-da-crorepati-quiz.html" class="on">Crorepati quiz</a><a href="daily-quiz.html">Daily quiz</a><a href="index.html#learn">Lessons</a><a href="index.html#practice">Practice</a><a href="psssb-typing-test.html">PSSSB test</a><a href="punjab-gk-mock-test.html">GK mock test</a><a href="punjabi-grammar-mock-test.html">Punjabi grammar</a><a href="raavi-typing-guide.html">Raavi guide</a><a href="punjab-typing-test-tips.html">Exam tips</a><a href="news/index.html">ਖ਼ਬਰਾਂ</a></nav>
+</div></header>
+<main class="wrap article">
+  <div class="eyebrow">Punjab Da Crorepati · ਪੰਜਾਬ ਦਾ ਕਰੋੜਪਤੀ</div>
+  <h1>Punjab Da Crorepati practice quiz <span class="g">(ਅਭਿਆਸ ਕੁਇਜ਼)</span></h1>
+
+  <p class="lede">Twenty practice rounds of 20 questions each, with 20 seconds for every question, just like the app. Each round follows the pattern of the earlier rounds: 5 questions on Punjab's history and geography, 5 on culture and the Punjabi language, 8 on Punjab government schemes and 2 on maths and reasoning. You see your score, time and every answer with an explanation at the end.</p>
+
+  <div id="p-app">
+    <section id="p-home" class="panel ex-card">
+      <div class="ex-cardhead"><span class="guru">ਰਾਊਂਡ ਚੁਣੋ</span><b>Pick a practice round</b></div>
+      <p class="muted" id="p-progress" style="margin:0"></p>
+      <div class="d-past" id="p-sets"></div>
+      <p class="muted" style="margin:0">Pick an option (you can change it), then press Next. When the 20 seconds run out, the option you picked last is saved and the next question opens. A question with no option picked scores zero, so always pick something.</p>
+    </section>
+
+    <section id="p-run" class="panel ex-card" hidden>
+      <div class="ex-cardhead" style="justify-content:space-between;flex-wrap:wrap"><b id="p-qtitle"></b><span class="muted" id="p-step"></span></div>
+      <div class="bar d-bar"><i id="d-bar"></i></div>
+      <div class="p-timer" id="p-timer" aria-hidden="true"><b id="p-time">20</b><div class="bar d-bar"><i id="p-timebar"></i></div></div>
+      <div id="p-card">
+        <span class="pill acc" id="p-tag"></span>
+        <p class="d-q" id="p-q"></p>
+        <div class="d-opts" id="p-opts" role="group" aria-labelledby="p-q"></div>
+      </div>
+      <div class="row"><button type="button" class="btn" id="p-next" disabled>Next</button><button type="button" class="btn alt" id="p-quit">Leave round</button><span class="muted d-keys">Tip: press A, B, C or D to pick.</span></div>
+    </section>
+
+    <section id="p-result" class="ex-sheet" hidden>
+      <div class="panel ex-card">
+        <div class="ex-cardhead"><span class="guru">ਨਤੀਜਾ</span><b>Your score</b></div>
+        <div class="verdict" id="p-score"></div>
+        <div id="p-split" style="display:flex;flex-wrap:wrap;gap:6px"></div>
+        <p class="muted" id="p-line" style="margin:0"></p>
+        <div class="row"><button type="button" class="btn" id="p-nextquiz">Next round</button><button type="button" class="btn alt" id="p-again">Try this round again</button><button type="button" class="btn alt" id="p-back">All rounds</button></div>
+      </div>
+      <div class="panel ex-card">
+        <h3>Answers and explanations</h3>
+        <ol class="c-review" id="p-review"></ol>
+      </div>
+    </section>
+  </div>
+
+  <h2>About the contest</h2>
+  <ul>
+    <li><b>Punjab Da Crorepati</b> is a free quiz run by the Government of Punjab for people aged 15 to 30 who live or study in Punjab. It was launched on 14 November 2026, and the grand winner gets ₹1 crore.</li>
+    <li>Rounds 1 to 9 are played on the mobile app, with up to 20 seconds per question and four options. Round 10 is the district finale (10 players from each of the 23 districts) and Round 11 is the state finale, ending in a hot-seat round for the 5 finalists.</li>
+    <li>Ties are broken by total time taken, so answering quickly matters as well as answering correctly. This page shows your time too.</li>
+    <li>The official syllabus (Annexure-I of the rules) has four parts: history and geography of Punjab; art, culture and heritage; governance and public awareness, including state schemes; and quantitative aptitude that can be solved in 20 seconds without a calculator.</li>
+  </ul>
+  <h2>What earlier rounds asked</h2>
+  <p>Questions seen in Rounds 1 to 7 lean heavily on Punjab government schemes, often as short stories ("Gurpreet's family uses 280 units, what is the bill?") rather than plain facts. The schemes that come up again and again are free electricity (300 units a month), Aam Aadmi Clinics, the Mukh Mantri Sehat Yojana (₹10 lakh cover), the Mawan Dheeyan Satkar Yojana, Meri Rasoi kits, the Ashirwad scheme, free bus travel for women, Farishtey, Schools of Eminence, Business Blasters, CM di Yogshala, the Tirth Yatra and the Yudh Nashian Virudh campaign. History questions go into detail on the Sikh Gurus, the misls, Maharaja Ranjit Singh and the freedom movement, and the culture questions include Punjabi idioms, folk rituals and qissas, sometimes written in Gurmukhi.</p>
+  <p class="note">These rounds are an independent practice tool and are not connected with the Government of Punjab or the official contest. The questions are our best guess at what is likely to be asked, written from the official syllabus and the pattern of earlier rounds. They are not leaked questions. Scheme amounts and dates were checked against news reports up to December 2026; always go by the official app if anything differs.</p>
+
+<div class="ad-slot" hidden></div>
+
+</main>
+<footer><div class="wrap foot">
+  <nav class="foot-links" aria-label="Site"><a href="about.html">About</a> · <a href="daily-quiz.html">Daily quiz</a> · <a href="punjab-da-crorepati-quiz.html">Punjab Da Crorepati quiz</a> · <a href="psssb-typing-test.html">PSSSB typing test</a> · <a href="punjab-gk-mock-test.html">Punjab GK mock test</a> · <a href="punjab-gk-questions-answers.html">Punjab GK questions</a> · <a href="punjabi-grammar-mock-test.html">Punjabi grammar test</a> · <a href="punjabi-qualifying-test.html">Punjabi qualifying test</a> · <a href="computer-digital-literacy-mock-test.html">Computer mock test</a> · <a href="punjabi-typing-test-online.html">Punjabi typing test</a> · <a href="raavi-font-typing-test.html">Raavi font typing test</a> · <a href="raavi-typing-guide.html">Raavi typing guide</a> · <a href="punjab-typing-test-tips.html">Typing test tips</a> · <a href="punjabi-keyboard-layout.html">Keyboard layout chart</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="govt-jobs-punjab.html">Govt jobs</a> · <a href="disclaimer.html">Disclaimer</a></nav>
+  <p>Akhar is an independent practice tool and is not affiliated with PSSSB or any recruitment board. Scoring follows the method published in Punjab typing-test notices; always check your own notice.</p>
+</div></footer>
+<script src="js/qbank-pdc.js"></script>
+<script src="js/pdc.js"></script>
+<script src="js/ads.js"></script>
+</body>
+</html>

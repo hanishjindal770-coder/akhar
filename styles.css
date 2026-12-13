@@ -455,6 +455,14 @@ body.exam-lock{overflow:hidden}
 #d-split{display:flex;flex-wrap:wrap;gap:6px}
 @media (hover:none){.d-keys{display:none}}
 
+/* Punjab Da Crorepati practice: option picked but not yet locked, and the 20-second timer */
+.d-opt.sel{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:600}
+.p-timer{display:flex;align-items:center;gap:10px}
+.p-timer b{font-family:var(--display);font-size:1.6rem;min-width:2ch;text-align:right;color:var(--accent)}
+.p-timer .d-bar{flex:1;height:8px}
+.p-timer .d-bar i{background:var(--accent);transition:width .1s linear}
+.p-timer.low b{color:var(--bad)} .p-timer.low .d-bar i{background:var(--bad)}
+
 /* Home page: Punjab news block (filled by tools/build-news.py). Newspaper look, not the tutor theme. */
 .home-news{--np-paper:#FFFFFF;--np-ink:#121212;--np-muted:#666;--np-rule:#E2E2E2;--np-red:#C8102E;
   margin:22px 0;padding:14px 22px 18px;background:var(--np-paper);color:var(--np-ink);border:1px solid var(--np-rule);border-radius:0;
