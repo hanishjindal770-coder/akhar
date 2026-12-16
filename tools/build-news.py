@@ -117,7 +117,7 @@ def link_body(body, known):
 
 
 DAYS = ['ਸੋਮਵਾਰ', 'ਮੰਗਲਵਾਰ', 'ਬੁੱਧਵਾਰ', 'ਵੀਰਵਾਰ', 'ਸ਼ੁੱਕਰਵਾਰ', 'ਸ਼ਨੀਵਾਰ', 'ਐਤਵਾਰ']
-DESK = 'ਅੱਖਰ ਟੀਮ'
+DESK = 'Hanish Kumar'
 DESK_LINK = '../editorial-policy.html'
 
 
@@ -198,6 +198,7 @@ def head(title, desc, url, ld, og_type='article', archived=False):
 
 PUBLISHER = {"@type": "Organization", "name": "ਅੱਖਰ Akhar", "url": SITE + "/",
              "logo": {"@type": "ImageObject", "url": SITE + "/icon-512.png"}}
+AUTHOR = {"@type": "Person", "name": "Hanish Kumar", "url": SITE + "/about.html"}
 
 
 def strip_tags(s):
@@ -234,7 +235,7 @@ def build_article(a, arts):
         "articleSection": cat_name,
         "image": [SITE + "/icon-512.png"],
         "mainEntityOfPage": url,
-        "author": PUBLISHER,
+        "author": AUTHOR,
         "publisher": PUBLISHER,
     }, {
         "@context": "https://schema.org",
