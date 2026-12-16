@@ -48,8 +48,18 @@ To host it for free, turn on GitHub Pages: go to Settings → Pages, choose Depl
 - `js/daily.js` and `daily-quiz.html`: the daily quiz. Each bank registers itself in `window.QBANKS` so one page can load all three.
 - `tools/build-qa.js`: rebuilds the two questions and answers pages from the banks. Run `node tools/build-qa.js` after editing a bank.
 
-## Punjabi news section (`/news/`)
+## Exam updates section (`/news/`)
 
-Articles live as plain-text sources in `tools/news-src/*.txt` (one article per block, separated by `=====`). Run `python3 tools/build-news.py` to regenerate `news/*.html`, `news/index.html` and the `/news/` entries in `sitemap.xml`. Each article needs an official source link and a checked date; mark anything not confirmed from an official notice with `class="unv"`.
+Articles live as plain-text sources in `tools/news-src/*.txt` (one article per block, separated by `=====`). Run `python3 tools/build-news.py` to regenerate `news/*.html`, `news/index.html`, the `/news/` entries in `sitemap.xml` and the "ਪ੍ਰੀਖਿਆ ਅੱਪਡੇਟ" block on the home page (between the `<!-- news:start -->` and `<!-- news:end -->` markers in `index.html`). Each article needs an official source link and a checked date; mark anything not confirmed from an official notice with `class="unv"`.
 
-The news pages use their own newspaper stylesheet, `news/news.css` (white paper, black ink, one red accent, Noto Serif Gurmukhi headlines), not the tutor's theme. The `punjab` category holds the day's top Punjab story (politics, government, society), written from several news reports and tagged `sourced: media`. The newest `punjab` article is featured at the top of `news/index.html` and in the "ਪੰਜਾਬ ਖ਼ਬਰਾਂ" block on the home page, which the build script writes between the `<!-- news:start -->` and `<!-- news:end -->` markers in `index.html`. Every page's main menu links to the news section (ਖ਼ਬਰਾਂ).
+The section covers Punjab exam and recruitment notices and preparation guides only, not general or political news (see `editorial-policy.html`). Quality matters more than volume for AdSense and search:
+
+- Publish an update only when it helps a candidate act, and write more than a rewrite of the notice: what it means, who it affects, what to do next.
+- When a notice goes out of date or another article covers it, add `archived: yes` to its header. The page stays online for old links but gets `noindex`, no ads, an "out of date" banner, and leaves every list and the sitemap.
+- Fold short follow-ups into the main article instead of making a new page.
+
+The pages use their own stylesheet, `news/news.css`, not the tutor's theme.
+
+## Ads
+
+The AdSense tag and `js/ads.js` load on reading pages only. The test, quiz and legal pages (`psssb-typing-test`, the mock tests, `punjabi-qualifying-test`, `daily-quiz`, `punjab-da-crorepati-quiz`, `contact`, `privacy`, `terms`, `disclaimer`, `editorial-policy`) and archived updates carry no ad code, so auto ads cannot appear there. Keep it that way for new interactive pages.
