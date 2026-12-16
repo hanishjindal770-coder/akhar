@@ -2,7 +2,8 @@
   Google AdSense. Ads stay switched off until both values below are filled in.
   1. Publisher ID (already set).
   2. In AdSense, create a "Display ad" unit and paste its slot number, e.g. '1234567890'.
-  Ads appear only in the .ad-slot boxes, which are never on the lesson or exam screens.
+  Ads appear only in the .ad-slot boxes. Test, quiz and legal pages do not load this file
+  or the AdSense tag, so no ads (auto ads included) show there.
 */
 const ADSENSE_CLIENT = 'ca-pub-8838962447426224';
 const ADSENSE_SLOT = '';

@@ -14,6 +14,9 @@ Header keys:
   status (optional badge text). The newest 'punjab' article is featured on news/index.html
   and on the home page (between the <!-- news:start --> and <!-- news:end --> markers).
   tools (comma list of tool keys, see TOOLS)
+  archived (optional: 'yes' for a notice that is out of date or covered by another
+    article). An archived page stays online for old links, but gets noindex, no ads,
+    an "out of date" banner, and is left out of every list and the sitemap.
 
 Run: python3 tools/build-news.py
 It writes news/<slug>.html, news/index.html and refreshes the news URLs in sitemap.xml.
@@ -34,7 +37,7 @@ CATS = {
     'police': ('ਪੰਜਾਬ ਪੁਲਿਸ ਭਰਤੀ', 'ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ ਭਰਤੀ ਦੇ ਪੜਾਅ ਅਤੇ ਤਿਆਰੀ।'),
     'guides': ('ਤਿਆਰੀ ਗਾਈਡ', 'ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ, ਪੰਜਾਬ GK, ਕੰਪਿਊਟਰ ਅਤੇ ਅਰਜ਼ੀ ਭਰਨ ਦੀਆਂ ਗਾਈਡਾਂ।'),
 }
-CAT_ORDER = ['punjab', 'psssb', 'pseb', 'teachers', 'admissions', 'police', 'guides']
+CAT_ORDER = ['psssb', 'pseb', 'teachers', 'admissions', 'police', 'guides']
 
 TOOLS = {
     'typing': ('index.html#learn', 'ਮੁਫ਼ਤ ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਿੱਖੋ (ਰਾਵੀ ਫੌਂਟ)', 'ਘਰ ਬੈਠੇ ਰਾਵੀ ਅਤੇ INSCRIPT ਕੀਬੋਰਡ ਦੇ 57 ਪਾਠ।'),
@@ -90,6 +93,7 @@ def parse():
                 sys.exit(f'bad slug {a["slug"]}')
             a['body'] = body.strip()
             a.setdefault('type', 'news')
+            a['archived'] = a.get('archived', '').lower() in ('yes', 'true', '1')
             a['tools'] = [t.strip() for t in a.get('tools', '').split(',') if t.strip()] or DEFAULT_TOOLS
             arts.append(a)
     slugs = [a['slug'] for a in arts]
@@ -113,7 +117,8 @@ def link_body(body, known):
 
 
 DAYS = ['ਸੋਮਵਾਰ', 'ਮੰਗਲਵਾਰ', 'ਬੁੱਧਵਾਰ', 'ਵੀਰਵਾਰ', 'ਸ਼ੁੱਕਰਵਾਰ', 'ਸ਼ਨੀਵਾਰ', 'ਐਤਵਾਰ']
-DESK = 'ਅੱਖਰ ਨਿਊਜ਼ ਡੈਸਕ'
+DESK = 'Hanish Kumar'
+DESK_LINK = '../editorial-policy.html'
 
 
 def pa_day(iso):
@@ -131,8 +136,8 @@ def masthead(newest, compact=False):
     cls = 'n-mast compact' if compact else 'n-mast'
     tag = 'h1' if not compact else 'div'
     return f"""<header class="{cls}"><div class="n-wrap">
-  <div class="n-date"><b>{pa_day(newest)}</b>{pa_date(newest)}</div>
-  <{tag} style="margin:0"><a class="n-logo" href="index.html"><b>ਅੱਖਰ ਖ਼ਬਰਾਂ</b><span>ਪੰਜਾਬ ਦੀਆਂ ਖ਼ਬਰਾਂ, ਪੰਜਾਬੀ ਵਿੱਚ</span></a></{tag}>
+  <div class="n-date"><b>ਆਖਰੀ ਅੱਪਡੇਟ</b>{pa_date(newest)}</div>
+  <{tag} style="margin:0"><a class="n-logo" href="index.html"><b>ਅੱਖਰ ਪ੍ਰੀਖਿਆ ਅੱਪਡੇਟ</b><span>ਪੰਜਾਬ ਦੀਆਂ ਭਰਤੀ ਅਤੇ ਬੋਰਡ ਪ੍ਰੀਖਿਆਵਾਂ, ਪੰਜਾਬੀ ਵਿੱਚ</span></a></{tag}>
   <div class="n-mast-r"><a href="../daily-quiz.html">ਅੱਜ ਦਾ ਕੁਇਜ਼</a></div>
 </div></header>"""
 
@@ -140,17 +145,24 @@ def masthead(newest, compact=False):
 def sections(on=None):
     ON = ' class="on"'
     links = ''.join(f'<a href="index.html#{c}"{ON if c == on else ""}>{esc(CATS[c][0])}</a>' for c in CAT_ORDER)
-    return f'<nav class="n-sections" aria-label="ਖ਼ਬਰਾਂ ਦੇ ਭਾਗ"><div class="n-wrap"><a href="index.html"{ON if on == "home" else ""}>ਮੁੱਖ ਪੰਨਾ</a>{links}</div></nav>'
+    return f'<nav class="n-sections" aria-label="ਪ੍ਰੀਖਿਆ ਅੱਪਡੇਟ ਦੇ ਭਾਗ"><div class="n-wrap"><a href="index.html"{ON if on == "home" else ""}>ਮੁੱਖ ਪੰਨਾ</a>{links}</div></nav>'
 
 
 FOOTER = """<footer class="n-foot"><div class="n-wrap">
-  <a class="n-logo-s" href="index.html">ਅੱਖਰ ਖ਼ਬਰਾਂ</a>
-  <nav aria-label="Site"><a href="../index.html">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਿੱਖੋ</a><a href="../govt-jobs-punjab.html">Punjab govt jobs</a><a href="../psssb-typing-test.html">PSSSB typing test</a><a href="../punjab-gk-mock-test.html">Punjab GK mock test</a><a href="../punjabi-qualifying-test.html">Punjabi qualifying test</a><a href="../daily-quiz.html">Daily quiz</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of use</a><a href="../disclaimer.html">Disclaimer</a></nav>
+  <a class="n-logo-s" href="index.html">ਅੱਖਰ ਪ੍ਰੀਖਿਆ ਅੱਪਡੇਟ</a>
+  <nav aria-label="Site"><a href="../index.html">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਿੱਖੋ</a><a href="../govt-jobs-punjab.html">Punjab govt jobs</a><a href="../psssb-typing-test.html">PSSSB typing test</a><a href="../punjab-gk-mock-test.html">Punjab GK mock test</a><a href="../punjabi-qualifying-test.html">Punjabi qualifying test</a><a href="../daily-quiz.html">Daily quiz</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of use</a><a href="../disclaimer.html">Disclaimer</a><a href="../editorial-policy.html">Editorial policy</a></nav>
   <p>ਅੱਖਰ (Akhar) ਇੱਕ ਸੁਤੰਤਰ ਵੈੱਬਸਾਈਟ ਹੈ। ਇਸ ਦਾ PSEB, PSSSB, PPSC, ਸਿੱਖਿਆ ਵਿਭਾਗ, ਪੰਜਾਬ ਪੁਲਿਸ ਜਾਂ ਕਿਸੇ ਵੀ ਭਰਤੀ ਬੋਰਡ ਨਾਲ ਕੋਈ ਸਬੰਧ ਨਹੀਂ। ਹਰ ਖ਼ਬਰ ਉਸ ਦੇ ਸਰੋਤ (ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਜਾਂ ਖ਼ਬਰ ਰਿਪੋਰਟਾਂ) ਪੜ੍ਹ ਕੇ ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਲਿਖੀ ਗਈ ਹੈ; ਅੰਤਮ ਜਾਣਕਾਰੀ ਲਈ ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਹੀ ਮੰਨੋ। ਅਸੀਂ ਕਿਸੇ ਸਿਆਸੀ ਦਲ ਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦੇ।</p>
 </div></footer>"""
 
 
-def head(title, desc, url, ld, og_type='article'):
+ADSENSE = '''<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8838962447426224"
+     crossorigin="anonymous"></script>
+'''
+
+
+def head(title, desc, url, ld, og_type='article', archived=False):
+    robots = '<meta name="robots" content="noindex,follow">\n' if archived else ''
+    ads = '' if archived else ADSENSE
     return f"""<!doctype html>
 <html lang="pa">
 <head>
@@ -158,7 +170,7 @@ def head(title, desc, url, ld, og_type='article'):
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{url}">
+{robots}<link rel="canonical" href="{url}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
@@ -179,19 +191,22 @@ def head(title, desc, url, ld, og_type='article'):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Gurmukhi:wght@400;700;800&family=Noto+Serif:wght@400;700;800&family=Noto+Sans+Gurmukhi:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="news.css">
 <script>try{{var t=(JSON.parse(localStorage.getItem('akhar.v1'))||{{}}).settings;t=t&&t.theme;if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}}catch(e){{}}</script>
-{''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' + chr(10) for x in ld)}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8838962447426224"
-     crossorigin="anonymous"></script>
-</head>
+{''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' + chr(10) for x in ld)}{ads}</head>
 <body>
 """
 
 
 PUBLISHER = {"@type": "Organization", "name": "ਅੱਖਰ Akhar", "url": SITE + "/",
              "logo": {"@type": "ImageObject", "url": SITE + "/icon-512.png"}}
+AUTHOR = {"@type": "Person", "name": "Hanish Kumar", "url": SITE + "/about.html"}
 
 
 def strip_tags(s):
     return re.sub(r'<[^>]+>', '', s)
+
+
+def live(arts):
+    return [x for x in arts if not x['archived']]
 
 
 def newest_date(arts):
@@ -220,14 +235,14 @@ def build_article(a, arts):
         "articleSection": cat_name,
         "image": [SITE + "/icon-512.png"],
         "mainEntityOfPage": url,
-        "author": PUBLISHER,
+        "author": AUTHOR,
         "publisher": PUBLISHER,
     }, {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "ਅੱਖਰ", "item": SITE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ", "item": SITE + "/news/"},
+            {"@type": "ListItem", "position": 2, "name": "ਪ੍ਰੀਖਿਆ ਅੱਪਡੇਟ", "item": SITE + "/news/"},
             {"@type": "ListItem", "position": 3, "name": a['h1'], "item": url},
         ]}]
     if a['faq']:
@@ -235,12 +250,16 @@ def build_article(a, arts):
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip_tags(ans)}}
             for q, ans in a['faq']]})
     known = {x['slug'] for x in arts}
-    out = [head(f"{a['title']} | ਅੱਖਰ", a['description'], url, ld)]
-    out += [strip_html(), masthead(newest_date(arts), compact=True), sections(a['category'])]
+    if a['archived']:
+        ld = ld[:2]  # no FAQ rich results for an out-of-date page
+    out = [head(f"{a['title']} | ਅੱਖਰ", a['description'], url, ld, archived=a['archived'])]
+    out += [strip_html(), masthead(newest_date(live(arts)), compact=True), sections(a['category'])]
     out.append('<main class="n-wrap"><div class="art"><article>')
-    out.append(f'  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">ਅੱਖਰ</a> › <a href="index.html">ਖ਼ਬਰਾਂ</a> › <a href="index.html#{a["category"]}">{esc(cat_name)}</a></nav>')
+    out.append(f'  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">ਅੱਖਰ</a> › <a href="index.html">ਪ੍ਰੀਖਿਆ ਅੱਪਡੇਟ</a> › <a href="index.html#{a["category"]}">{esc(cat_name)}</a></nav>')
     flag = f'<span class="flag">{esc(a["status"])}</span>' if a.get('status') else ''
     out.append(f'  <div>{flag}<a class="kicker" href="index.html#{a["category"]}">{esc(cat_name)}</a></div>')
+    if a['archived']:
+        out.append('  <p class="archived-note">ਇਹ ਪੁਰਾਣੀ ਸੂਚਨਾ ਹੈ ਅਤੇ ਹੁਣ ਅੱਪਡੇਟ ਨਹੀਂ ਕੀਤੀ ਜਾਂਦੀ। ਤਾਜ਼ਾ ਜਾਣਕਾਰੀ ਲਈ ਹੇਠਾਂ ਦਿੱਤੇ ਅਧਿਕਾਰਤ ਲਿੰਕ ਜਾਂ <a href="index.html">ਪ੍ਰੀਖਿਆ ਅੱਪਡੇਟ</a> ਵੇਖੋ।</p>')
     out.append(f'  <h1>{esc(a["h1"])}</h1>')
     out.append(f'  <p class="standfirst">{esc(a["description"])}</p>')
     mod = a.get('modified', a['date'])
@@ -249,7 +268,7 @@ def build_article(a, arts):
     when = (f'<time datetime="{a["date"]}">{pa_date(a["date"])}</time>'
             + (f' · ਅੱਪਡੇਟ <time datetime="{mod}">{pa_date(mod)}</time>' if mod != a['date'] else ''))
     share = 'https://wa.me/?text=' + __import__('urllib.parse').parse.quote(f"{a['h1']} {url}")
-    out.append(f'  <div class="byline"><span><b>{DESK}</b> · {place}{when} · {src}</span>'
+    out.append(f'  <div class="byline"><span><b><a href="{DESK_LINK}">{DESK}</a></b> · {place}{when} · {src}</span>'
                f'<span class="share"><a href="{share}" rel="noopener" target="_blank">WhatsApp</a></span></div>')
     out.append('  <div class="body">')
     out.append(f'  <p class="drop">{a["lede"]}</p>')
@@ -266,15 +285,17 @@ def build_article(a, arts):
         out.append(f'    <li><a href="../{href}"><b>{name}</b></a>: {sub}</li>')
     out.append('  </ul></section>')
     out.append('  <p class="note">ਤਰੀਕਾਂ ਅਤੇ ਸ਼ਰਤਾਂ ਬਦਲ ਸਕਦੀਆਂ ਹਨ। ਅਰਜ਼ੀ ਭਰਨ, ਫ਼ੀਸ ਦੇਣ ਜਾਂ ਪ੍ਰੀਖਿਆ ਲਈ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਜ਼ਰੂਰ ਖੋਲ੍ਹ ਕੇ ਵੇਖੋ। ਕੋਈ ਗਲਤੀ ਦਿਸੇ ਤਾਂ <a href="../contact.html">ਸਾਨੂੰ ਦੱਸੋ</a>।</p>')
-    out.append('<div class="ad-slot" hidden></div>')
+    if not a['archived']:
+        out.append('<div class="ad-slot" hidden></div>')
     out.append('</article>')
     # sidebar: latest + related
-    latest = [x for x in by_recent(arts) if x['type'] == 'news' and x['slug'] != a['slug']][:5]
-    rel = [x for x in arts if x['category'] == a['category'] and x['slug'] != a['slug']]
-    rel += [x for x in arts if x['category'] != a['category'] and x['type'] != a['type'] and x not in rel]
+    pool = live(arts)
+    latest = [x for x in by_recent(pool) if x['type'] == 'news' and x['slug'] != a['slug']][:5]
+    rel = [x for x in pool if x['category'] == a['category'] and x['slug'] != a['slug']]
+    rel += [x for x in pool if x['category'] != a['category'] and x['type'] != a['type'] and x not in rel]
     rel = [x for x in rel if x not in latest][:5]
     out.append('<aside class="side"><div class="sticky">')
-    for title, items in (('ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ', latest), ('ਇਹ ਵੀ ਪੜ੍ਹੋ', rel)):
+    for title, items in (('ਤਾਜ਼ਾ ਅੱਪਡੇਟ', latest), ('ਇਹ ਵੀ ਪੜ੍ਹੋ', rel)):
         if not items:
             continue
         out.append(f'  <section><h2>{title}</h2><ol>')
@@ -284,16 +305,17 @@ def build_article(a, arts):
     out.append('</div></aside>')
     out.append('</div></main>')
     out.append(FOOTER)
-    out.append('<script src="../js/ads.js"></script>\n</body>\n</html>\n')
+    out.append(('' if a['archived'] else '<script src="../js/ads.js"></script>\n') + '</body>\n</html>\n')
     return '\n'.join(out)
 
 
 def build_index(arts):
     url = f"{SITE}/news/"
-    title = 'ਪੰਜਾਬ ਖ਼ਬਰਾਂ ਪੰਜਾਬੀ ਵਿੱਚ: ਅੱਜ ਦੀ ਮੁੱਖ ਖ਼ਬਰ, ਸਿੱਖਿਆ ਅਤੇ ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ | ਅੱਖਰ'
-    desc = 'ਪੰਜਾਬ ਦੀ ਅੱਜ ਦੀ ਮੁੱਖ ਖ਼ਬਰ, PSEB ਡੇਟਸ਼ੀਟ 2027, PSSSB ਨਤੀਜੇ ਅਤੇ ਕਾਊਂਸਲਿੰਗ, ਲੈਕਚਰਾਰ ਭਰਤੀ, PSTET, ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ ਸਕੂਲ ਦਾਖ਼ਲਿਆਂ ਦੀਆਂ ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ ਪੰਜਾਬੀ ਵਿੱਚ, ਅਧਿਕਾਰਤ ਲਿੰਕਾਂ ਸਮੇਤ।'
+    title = 'ਪੰਜਾਬ ਪ੍ਰੀਖਿਆ ਅੱਪਡੇਟ ਪੰਜਾਬੀ ਵਿੱਚ: PSEB, PSSSB, ਅਧਿਆਪਕ ਭਰਤੀ ਅਤੇ ਤਿਆਰੀ ਗਾਈਡ | ਅੱਖਰ'
+    desc = 'PSEB ਪ੍ਰੀਖਿਆਵਾਂ 2027, PSSSB ਭਰਤੀ, ਲੈਕਚਰਾਰ ਭਰਤੀ, PSTET, ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ ਸਕੂਲ ਦਾਖ਼ਲਿਆਂ ਦੀ ਜਾਣਕਾਰੀ ਅਤੇ ਤਿਆਰੀ ਗਾਈਡਾਂ ਪੰਜਾਬੀ ਵਿੱਚ, ਹਰ ਲੇਖ ਵਿੱਚ ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਦੇ ਲਿੰਕ ਸਮੇਤ।'
+    arts = live(arts)
     srt = by_recent(arts)
-    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": 'ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ', "inLanguage": "pa",
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": 'ਪ੍ਰੀਖਿਆ ਅੱਪਡੇਟ', "inLanguage": "pa",
            "url": url, "description": desc, "publisher": PUBLISHER,
            "mainEntity": {"@type": "ItemList", "itemListElement": [
                {"@type": "ListItem", "position": i + 1, "url": f"{SITE}/news/{x['slug']}.html", "name": x['h1']}
@@ -304,13 +326,14 @@ def build_index(arts):
     top = featured(arts) or srt[0]
     latest = [y for y in srt if y['type'] == 'news' and y is not top][:6]
     flag = f'<span class="flag">{esc(top["status"])}</span>' if top.get('status') else ''
+    out.append('<p class="n-about">ਇੱਥੇ ਪੰਜਾਬ ਦੀਆਂ ਭਰਤੀ ਅਤੇ ਬੋਰਡ ਪ੍ਰੀਖਿਆਵਾਂ ਦੇ ਅਹਿਮ ਨੋਟਿਸ ਆਸਾਨ ਪੰਜਾਬੀ ਵਿੱਚ ਸਮਝਾਏ ਜਾਂਦੇ ਹਨ। ਹਰ ਲੇਖ ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਨਾਲ ਮਿਲਾ ਕੇ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਉਸ ਦਾ ਲਿੰਕ ਦਿੰਦਾ ਹੈ। ਪੁਰਾਣੀਆਂ ਸੂਚਨਾਵਾਂ ਹਟਾ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਵੇਰਵਾ: <a href="../editorial-policy.html">ਸੰਪਾਦਕੀ ਨੀਤੀ</a>।</p>')
     out.append('<div class="front">')
     out.append(f'  <article class="lead"><div>{flag}{story_meta(top)}</div>'
                f'<h2 class="hl"><a href="{top["slug"]}.html">{esc(top["h1"])}</a></h2>'
                f'<p class="dek">{top["lede"]}</p>'
                f'<p class="meta">{DESK} · {pa_date(top["date"])}</p>'
-               f'<a class="readmore" href="{top["slug"]}.html">ਪੂਰੀ ਖ਼ਬਰ ਪੜ੍ਹੋ →</a></article>')
-    out.append('  <section class="latest"><h2>ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ</h2><ol>')
+               f'<a class="readmore" href="{top["slug"]}.html">ਪੂਰਾ ਲੇਖ ਪੜ੍ਹੋ →</a></article>')
+    out.append('  <section class="latest"><h2>ਤਾਜ਼ਾ ਅੱਪਡੇਟ</h2><ol>')
     for x in latest:
         out.append(f'    <li><div><h3 class="hl"><a href="{x["slug"]}.html">{esc(x["h1"])}</a></h3><div class="meta">{story_meta(x)}</div></div></li>')
     out.append('  </ol></section>\n</div>')
@@ -333,18 +356,19 @@ def build_index(arts):
 
 
 def featured(arts):
-    ps = [x for x in arts if x['category'] == 'punjab']
+    ps = [x for x in live(arts) if x['category'] == 'punjab']
     return max(ps, key=lambda x: x['date']) if ps else None
 
 
 def update_home(arts):
     path = os.path.join(ROOT, 'index.html')
     page = open(path, encoding='utf-8').read()
+    arts = live(arts)
     top = featured(arts)
     srt = sorted([x for x in arts if x['type'] == 'news' and x is not top],
-                 key=lambda x: x.get('modified', x['date']), reverse=True)[:4]
+                 key=lambda x: x.get('modified', x['date']), reverse=True)[:5]
     out = ['<!-- news:start (written by tools/build-news.py) -->', '  <section class="home-news" aria-labelledby="home-news-h">',
-           '    <div class="hn-head"><h2 id="home-news-h"><a href="news/index.html">ਅੱਖਰ ਖ਼ਬਰਾਂ</a></h2><span class="hn-date">' + pa_day(top['date'] if top else srt[0]['date']) + ', ' + pa_date(top['date'] if top else srt[0]['date']) + '</span><a class="hn-all" href="news/index.html">ਸਾਰੀਆਂ ਖ਼ਬਰਾਂ →</a></div>',
+           '    <div class="hn-head"><h2 id="home-news-h"><a href="news/index.html">ਪ੍ਰੀਖਿਆ ਅੱਪਡੇਟ</a></h2><span class="hn-date">ਆਖਰੀ ਅੱਪਡੇਟ ' + pa_date(newest_date(arts)) + '</span><a class="hn-all" href="news/index.html">ਸਾਰੇ ਅੱਪਡੇਟ →</a></div>',
            '    <div class="hn-body">']
     if top:
         flag = f'<span class="hn-flag">{esc(top["status"])}</span>' if top.get('status') else ''
@@ -364,6 +388,7 @@ def update_sitemap(arts):
     path = os.path.join(ROOT, 'sitemap.xml')
     xml = open(path, encoding='utf-8').read()
     xml = re.sub(r'  <url><loc>https://punjabexamprep\.in/news/[^<]*</loc>.*?</url>\n', '', xml)
+    arts = live(arts)
     newest = max(x.get('modified', x['date']) for x in arts)
     lines = [f'  <url><loc>{SITE}/news/</loc><lastmod>{newest}</lastmod></url>']
     for x in sorted(arts, key=lambda x: x['slug']):
