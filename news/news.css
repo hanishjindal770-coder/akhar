@@ -2,17 +2,17 @@
    Paper white, ink black, one red accent, serif Gurmukhi headlines, hairline rules. */
 :root{
   --paper:#FFFFFF; --ink:#121212; --ink-2:#3A3A3A; --muted:#6B6B6B; --rule:#E2E2E2; --rule-strong:#121212;
-  --red:#C8102E; --red-ink:#FFFFFF; --tint:#F6F5F2; --strip:#121212; --strip-ink:#F2F2F2;
+  --red:#D71920; --red-ink:#FFFFFF; --tint:#F6F5F2; --strip:#0B3D91; --strip-ink:#FFFFFF;
   --serif:'Noto Serif Gurmukhi','Noto Serif',Georgia,serif;
   --sans:'Noto Sans Gurmukhi','Mukta Mahee',system-ui,-apple-system,'Segoe UI',sans-serif;
   --w:1180px;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --paper:#121212; --ink:#EDEDED; --ink-2:#CFCFCF; --muted:#9A9A9A; --rule:#2C2C2C; --rule-strong:#EDEDED;
-  --red:#FF4A5E; --red-ink:#121212; --tint:#1B1B1B; --strip:#000; --strip-ink:#DADADA; color-scheme:dark}}
+  --red:#FF4A5E; --red-ink:#121212; --tint:#1B1B1B; --strip:#0C2C66; --strip-ink:#FFFFFF; color-scheme:dark}}
 :root[data-theme="dark"]{
   --paper:#121212; --ink:#EDEDED; --ink-2:#CFCFCF; --muted:#9A9A9A; --rule:#2C2C2C; --rule-strong:#EDEDED;
-  --red:#FF4A5E; --red-ink:#121212; --tint:#1B1B1B; --strip:#000; --strip-ink:#DADADA; color-scheme:dark}
+  --red:#FF4A5E; --red-ink:#121212; --tint:#1B1B1B; --strip:#0C2C66; --strip-ink:#FFFFFF; color-scheme:dark}
 
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -146,7 +146,7 @@ a{color:inherit}
 /* Footer */
 .n-foot{border-top:3px double var(--rule-strong);margin-top:30px;padding:22px 0 36px;font-size:.85rem;color:var(--muted)}
 .n-foot .n-logo-s{font:800 1.4rem/1 var(--serif);color:var(--ink);text-decoration:none}
-.n-foot nav{margin:12px 0;line-height:2}
+.n-foot nav{display:flex;flex-wrap:wrap;margin:12px 0;line-height:2}
 .n-foot nav a{text-decoration:none;margin-right:14px;white-space:nowrap}
 .n-foot nav a:hover{text-decoration:underline}
 .n-foot p{max-width:820px;margin:0}

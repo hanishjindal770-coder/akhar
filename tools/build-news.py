@@ -40,7 +40,7 @@ CATS = {
 CAT_ORDER = ['psssb', 'pseb', 'teachers', 'admissions', 'police', 'guides']
 
 TOOLS = {
-    'typing': ('index.html#learn', 'ਮੁਫ਼ਤ ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਿੱਖੋ (ਰਾਵੀ ਫੌਂਟ)', 'ਘਰ ਬੈਠੇ ਰਾਵੀ ਅਤੇ INSCRIPT ਕੀਬੋਰਡ ਦੇ 57 ਪਾਠ।'),
+    'typing': ('akhar/#learn', 'ਮੁਫ਼ਤ ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਿੱਖੋ (ਰਾਵੀ ਫੌਂਟ)', 'ਘਰ ਬੈਠੇ ਰਾਵੀ ਅਤੇ INSCRIPT ਕੀਬੋਰਡ ਦੇ 57 ਪਾਠ।'),
     'typingtest': ('punjabi-typing-test-online.html', 'ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਟੈਸਟ ਆਨਲਾਈਨ', 'ਆਪਣੀ ਸਪੀਡ ਅਤੇ ਸ਼ੁੱਧਤਾ ਹੁਣੇ ਚੈੱਕ ਕਰੋ।'),
     'psssbtest': ('psssb-typing-test.html', 'PSSSB ਟਾਈਪਿੰਗ ਮੌਕ ਟੈਸਟ', 'ਪੰਜਾਬੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ, ਅਸਲ ਪ੍ਰੀਖਿਆ ਵਾਂਗ।'),
     'qualifying': ('punjabi-qualifying-test.html', 'ਪੰਜਾਬੀ ਕੁਆਲੀਫਾਇੰਗ ਟੈਸਟ', '50 ਸਵਾਲ, 50% ਨਾਲ ਪਾਸ।'),
@@ -128,7 +128,7 @@ def pa_day(iso):
 
 def strip_html():
     return """<div class="n-strip"><div class="n-wrap">
-  <a class="n-home" href="../index.html">ਅੱਖਰ · Akhar</a><a href="../index.html#learn">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ</a><a href="../psssb-typing-test.html">PSSSB ਟੈਸਟ</a><a href="../punjab-gk-mock-test.html">GK ਮੌਕ ਟੈਸਟ</a><a href="../daily-quiz.html">ਰੋਜ਼ਾਨਾ ਕੁਇਜ਼</a><a href="../govt-jobs-punjab.html">ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ</a>
+  <a class="n-home" href="../index.html">ਅੱਖਰ · Punjab Exam Prep</a><a href="../students/">ਵਿਦਿਆਰਥੀ</a><a href="../akhar/#learn">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ</a><a href="../psssb-typing-test.html">PSSSB ਟੈਸਟ</a><a href="../punjab-gk-mock-test.html">GK ਮੌਕ ਟੈਸਟ</a><a href="../daily-quiz.html">ਰੋਜ਼ਾਨਾ ਕੁਇਜ਼</a><a href="../govt-jobs-punjab.html">ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ</a>
 </div></div>"""
 
 
@@ -150,7 +150,7 @@ def sections(on=None):
 
 FOOTER = """<footer class="n-foot"><div class="n-wrap">
   <a class="n-logo-s" href="index.html">ਅੱਖਰ ਪ੍ਰੀਖਿਆ ਅੱਪਡੇਟ</a>
-  <nav aria-label="Site"><a href="../index.html">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਿੱਖੋ</a><a href="../govt-jobs-punjab.html">Punjab govt jobs</a><a href="../psssb-typing-test.html">PSSSB typing test</a><a href="../punjab-gk-mock-test.html">Punjab GK mock test</a><a href="../punjabi-qualifying-test.html">Punjabi qualifying test</a><a href="../daily-quiz.html">Daily quiz</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of use</a><a href="../disclaimer.html">Disclaimer</a><a href="../editorial-policy.html">Editorial policy</a></nav>
+  <nav aria-label="Site"><a href="../students/">ਵਿਦਿਆਰਥੀ ਕੋਨਾ</a><a href="../akhar/">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਿੱਖੋ</a><a href="../govt-jobs-punjab.html">Punjab govt jobs</a><a href="../psssb-typing-test.html">PSSSB typing test</a><a href="../punjab-gk-mock-test.html">Punjab GK mock test</a><a href="../punjabi-qualifying-test.html">Punjabi qualifying test</a><a href="../daily-quiz.html">Daily quiz</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of use</a><a href="../disclaimer.html">Disclaimer</a><a href="../editorial-policy.html">Editorial policy</a></nav>
   <p>ਅੱਖਰ (Akhar) ਇੱਕ ਸੁਤੰਤਰ ਵੈੱਬਸਾਈਟ ਹੈ। ਇਸ ਦਾ PSEB, PSSSB, PPSC, ਸਿੱਖਿਆ ਵਿਭਾਗ, ਪੰਜਾਬ ਪੁਲਿਸ ਜਾਂ ਕਿਸੇ ਵੀ ਭਰਤੀ ਬੋਰਡ ਨਾਲ ਕੋਈ ਸਬੰਧ ਨਹੀਂ। ਹਰ ਖ਼ਬਰ ਉਸ ਦੇ ਸਰੋਤ (ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਜਾਂ ਖ਼ਬਰ ਰਿਪੋਰਟਾਂ) ਪੜ੍ਹ ਕੇ ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਲਿਖੀ ਗਈ ਹੈ; ਅੰਤਮ ਜਾਣਕਾਰੀ ਲਈ ਅਧਿਕਾਰਤ ਨੋਟਿਸ ਹੀ ਮੰਨੋ। ਅਸੀਂ ਕਿਸੇ ਸਿਆਸੀ ਦਲ ਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦੇ।</p>
 </div></footer>"""
 
@@ -182,7 +182,7 @@ def head(title, desc, url, ld, og_type='article', archived=False):
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-R6NYJXQGZ3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","G-R6NYJXQGZ3")</script>
 <link rel="manifest" href="../manifest.json">
-<meta name="theme-color" content="#121212">
+<meta name="theme-color" content="#0B3D91">
 <link rel="icon" href="../icon-192.png">
 <link rel="apple-touch-icon" href="../icon-192.png">
 <script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("../sw.js").catch(()=>{{}}))</script>

@@ -1,4 +1,8 @@
-# Akhar · ਅੱਖਰ
+# Punjab Exam Prep · ਅੱਖਰ
+
+The site at punjabexamprep.in has a home page (`index.html`), a student section (`/students/`), the Akhar Punjabi typing tutor (`/akhar/`), mock tests, job pages and exam updates (`/news/`). Old tutor links such as `/#learn` are sent to `/akhar/#learn` by a script in `index.html`.
+
+## Akhar typing tutor
 
 A free Punjabi typing tutor for the **Raavi font** and the **Gurmukhi INSCRIPT keyboard**. This is the layout and font used in the typing tests for Punjab govt clerk and typist posts.
 
@@ -38,7 +42,12 @@ To host it for free, turn on GitHub Pages: go to Settings → Pages, choose Depl
 
 ## Files
 
-- `index.html`: the page markup
+- `index.html`: the site home page. The news and students blocks between HTML comment markers are written by the build tools
+- `akhar/index.html`: the typing tutor markup
+- `tools/chrome.py`: the main menu, footer menu and brand for every page. Edit `NAV` or `FOOT` there, run `python3 tools/chrome.py`, then rebuild the students pages
+- `js/search.js` and `js/search-index.js` (generated): the home page search
+- `js/student.js`: copy and print buttons and the exam countdown. The PSEB dates are at the top of the countdown code; update them each year
+- `js/calculators.js`: the percentage and age calculators
 - `styles.css`: the theme, with both light and dark modes
 - `js/data.js`: the keyboard layout, lessons, word bank and exam passages
 - `js/core.js`: shared helpers, key maps, storage, on-screen keyboard and exam scoring
@@ -47,6 +56,12 @@ To host it for free, turn on GitHub Pages: go to Settings → Pages, choose Depl
 - `js/cbt.js`, `js/qbank-punjab-gk.js`, `js/qbank-punjabi-grammar.js` and `js/qbank-computer.js`: the CBT mock test and its question banks. Options are shuffled when a test starts.
 - `js/daily.js` and `daily-quiz.html`: the daily quiz. Each bank registers itself in `window.QBANKS` so one page can load all three.
 - `tools/build-qa.js`: rebuilds the two questions and answers pages from the banks. Run `node tools/build-qa.js` after editing a bank.
+
+## Student section (`/students/`)
+
+Pages live as text sources in `tools/student-src/*.txt`; the format is described at the top of `tools/build-students.py`. Run `python3 tools/build-students.py` to rebuild `students/*.html`, the students block on the home page, the search index and the sitemap entries. Run it after `build-news.py` too, so new articles reach the search index.
+
+These pages carry AdSense (not the calculators) but not the Adsterra popunder, because many readers are school age.
 
 ## Exam updates section (`/news/`)
 
@@ -58,7 +73,7 @@ The section covers Punjab exam and recruitment notices and preparation guides on
 - When a notice goes out of date or another article covers it, add `archived: yes` to its header. The page stays online for old links but gets `noindex`, no ads, an "out of date" banner, and leaves every list and the sitemap.
 - Fold short follow-ups into the main article instead of making a new page.
 
-The pages use their own stylesheet, `news/news.css`, not the tutor's theme.
+The pages use their own stylesheet, `news/news.css`, not the main site theme.
 
 ## Ads
 
