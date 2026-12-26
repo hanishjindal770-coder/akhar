@@ -38,7 +38,7 @@ FOOT = [
         ('punjabi-qualifying-test.html', 'Punjabi qualifying test'), ('computer-digital-literacy-mock-test.html', 'Computer mock test'),
         ('punjab-da-crorepati-quiz.html', 'Crorepati practice')]),
     ('Site', [
-        ('govt-jobs-punjab.html', 'Govt jobs'), ('news/index.html', 'Exam updates'), ('about.html', 'About'),
+        ('students/official-websites-punjab.html', 'Official websites'), ('govt-jobs-punjab.html', 'Govt jobs'), ('news/index.html', 'Exam updates'), ('about.html', 'About'),
         ('contact.html', 'Contact'), ('privacy.html', 'Privacy policy'), ('terms.html', 'Terms of use'),
         ('disclaimer.html', 'Disclaimer'), ('editorial-policy.html', 'Editorial policy')]),
 ]

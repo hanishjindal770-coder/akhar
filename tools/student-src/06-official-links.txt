@@ -1,0 +1,474 @@
+slug: official-websites-punjab
+title: Punjab Official Websites List: PSEB, PSSSB, PPSC, Police, PSPCL ਦੇ ਸਹੀ ਲਿੰਕ
+description: ਪੰਜਾਬ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਅਤੇ ਨੌਕਰੀ ਦੇ ਉਮੀਦਵਾਰਾਂ ਲਈ ਸਾਰੀਆਂ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟਾਂ ਇੱਕੋ ਥਾਂ: PSEB, PSSSB, PPSC, ਪੰਜਾਬ ਪੁਲਿਸ, PSPCL, ERD, ਸਕਾਲਰਸ਼ਿਪ, ਸੇਵਾ ਕੇਂਦਰ ਅਤੇ ਦਾਖ਼ਲੇ।
+h1: ਪੰਜਾਬ ਦੀਆਂ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟਾਂ: ਕਿਸ ਕੰਮ ਲਈ ਕਿਹੜਾ ਲਿੰਕ
+lede: ਨਤੀਜਾ, ਫਾਰਮ ਜਾਂ ਐਡਮਿਟ ਕਾਰਡ ਲੱਭਣ ਵੇਲੇ Google ਉੱਤੇ ਪਹਿਲਾਂ ਅਕਸਰ ਨਿੱਜੀ ਵੈੱਬਸਾਈਟਾਂ ਦਿਸਦੀਆਂ ਹਨ। ਇੱਥੇ ਆਪਣਾ ਕੰਮ ਲੱਭੋ ਅਤੇ ਸਿੱਧਾ ਸਰਕਾਰੀ ਸਾਈਟ ਉੱਤੇ ਜਾਓ।
+date: 2026-12-26
+section: links
+card: ਸਾਰੀਆਂ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟਾਂ
+sub: ਪੜ੍ਹਾਈ, ਨੌਕਰੀ, ਵਜ਼ੀਫ਼ੇ ਅਤੇ ਸਰਟੀਫਿਕੇਟ ਦੇ ਸਰਕਾਰੀ ਲਿੰਕ ਇੱਕੋ ਥਾਂ
+faq: ਕੀ ਹਰ ਸਰਕਾਰੀ ਵੈੱਬਸਾਈਟ .gov.in ਉੱਤੇ ਹੁੰਦੀ ਹੈ? || ਨਹੀਂ। ਬਹੁਤੀਆਂ .gov.in ਜਾਂ .nic.in ਉੱਤੇ ਹਨ, ਪਰ PSEB ਦੀ ਸਾਈਟ pseb.ac.in, PSPCL ਦੀ pspcl.in ਅਤੇ ਰੋਜ਼ਗਾਰ ਪੋਰਟਲ pgrkam.com ਹੈ। ਇਸੇ ਕਰਕੇ ਪੂਰਾ ਪਤਾ ਮਿਲਾਉਣਾ ਜ਼ਰੂਰੀ ਹੈ।
+faq: ਕੀ Punjab Exam Prep ਉੱਤੇ ਫਾਰਮ ਭਰਿਆ ਜਾ ਸਕਦਾ ਹੈ? || ਨਹੀਂ। ਅਸੀਂ ਕੋਈ ਸਰਕਾਰੀ ਫਾਰਮ, ਫ਼ੀਸ ਜਾਂ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਨਹੀਂ ਲੈਂਦੇ। ਅਸੀਂ ਸਿਰਫ਼ ਅਧਿਕਾਰਤ ਸਾਈਟ ਦਾ ਲਿੰਕ ਦਿੰਦੇ ਹਾਂ।
+---
+<h2>ਸਕੂਲ ਅਤੇ ਬੋਰਡ ਪ੍ਰੀਖਿਆ</h2>
+[links]
+https://www.pseb.ac.in/ | PSEB ਬੋਰਡ | ਨਤੀਜਾ, ਡੇਟਸ਼ੀਟ, ਰੋਲ ਨੰਬਰ, ਸਿਲੇਬਸ ਅਤੇ ਨੋਟਿਸ
+https://certificate.pseb.ac.in/ | PSEB ਸਰਟੀਫਿਕੇਟ ਪੋਰਟਲ | ਦੂਜੀ ਕਾਪੀ, ਮਾਈਗ੍ਰੇਸ਼ਨ ਅਤੇ ਵੈਰੀਫਿਕੇਸ਼ਨ
+https://schoolofeminence.pseb.ac.in/ | School of Eminence ਅਤੇ ਮੈਰੀਟੋਰੀਅਸ | ਦਾਖ਼ਲਾ ਪ੍ਰੀਖਿਆ ਦਾ ਫਾਰਮ, ਰੋਲ ਨੰਬਰ, ਨਤੀਜਾ
+https://www.digilocker.gov.in/ | DigiLocker | 8ਵੀਂ, 10ਵੀਂ, 12ਵੀਂ ਦੀ ਡਿਜੀਟਲ ਮਾਰਕਸ਼ੀਟ
+[/links]
+<p>ਪੂਰਾ ਵੇਰਵਾ: <a href="page:pseb-official-website">PSEB ਦੀ ਵੈੱਬਸਾਈਟ ਦੇ ਸਾਰੇ ਕੰਮ ਦੇ ਪੰਨੇ</a> ਅਤੇ <a href="page:pseb-result-official-link">PSEB ਨਤੀਜੇ ਦਾ ਸਹੀ ਲਿੰਕ</a>।</p>
+<h2>ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ</h2>
+[links]
+https://sssb.punjab.gov.in/ | PSSSB | ਕਲਰਕ, JE, ਵਾਰਡਰ, ਇੰਸਪੈਕਟਰ, ਗਰੁੱਪ ਡੀ
+https://ppsc.gov.in/ | PPSC | PCS, ਸੀਨੀਅਰ ਸਹਾਇਕ ਅਤੇ ਹੋਰ ਵੱਡੀਆਂ ਅਸਾਮੀਆਂ
+https://www.punjabpolice.gov.in/ | ਪੰਜਾਬ ਪੁਲਿਸ | ਕਾਂਸਟੇਬਲ ਅਤੇ ਸਬ-ਇੰਸਪੈਕਟਰ ਭਰਤੀ
+https://erd.punjab.gov.in/ | ਸਿੱਖਿਆ ਭਰਤੀ ਡਾਇਰੈਕਟੋਰੇਟ (ERD) | ਮਾਸਟਰ, ਲੈਕਚਰਾਰ ਅਤੇ ਹੋਰ ਅਧਿਆਪਕ ਭਰਤੀਆਂ
+https://www.pspcl.in/ | PSPCL | ਬਿਜਲੀ ਨਿਗਮ ਦੀ ਭਰਤੀ ਅਤੇ ਬਿੱਲ
+https://www.pgrkam.com/ | ਪੰਜਾਬ ਰੋਜ਼ਗਾਰ ਪੋਰਟਲ (PGRKAM) | ਘਰ-ਘਰ ਰੋਜ਼ਗਾਰ ਮਿਸ਼ਨ ਵਿੱਚ ਨਾਂ ਦਰਜ ਕਰਵਾਉਣ ਲਈ
+[/links]
+<p>ਹਰ ਬੋਰਡ ਦੀ ਵੱਖਰੀ ਗਾਈਡ: <a href="page:psssb-official-website">PSSSB</a>, <a href="page:punjab-police-official-website">ਪੰਜਾਬ ਪੁਲਿਸ</a>, <a href="page:ppsc-official-website">PPSC</a>, <a href="page:punjab-teacher-recruitment-official-website">ਅਧਿਆਪਕ ਭਰਤੀ ਅਤੇ PSTET</a>, <a href="page:pspcl-official-website">PSPCL</a>। ਕਿਹੜੀ ਭਰਤੀ ਖੁੱਲ੍ਹੀ ਹੈ, ਇਹ <a href="@/govt-jobs-punjab.html">ਪੰਜਾਬ ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ</a> ਵਿੱਚ ਵੇਖੋ।</p>
+<h2>ਵਜ਼ੀਫ਼ਾ, ਕਾਲਜ ਦਾਖ਼ਲਾ ਅਤੇ ਸਰਟੀਫਿਕੇਟ</h2>
+[links]
+https://scholarships.punjab.gov.in/ | ਡਾ. ਅੰਬੇਡਕਰ ਸਕਾਲਰਸ਼ਿਪ ਪੋਰਟਲ | ਪੰਜਾਬ ਦਾ ਪੋਸਟ-ਮੈਟ੍ਰਿਕ ਵਜ਼ੀਫ਼ਾ
+https://scholarships.gov.in/ | National Scholarship Portal | NMMS ਅਤੇ ਕੇਂਦਰੀ ਸਕੀਮਾਂ
+https://admission.punjab.gov.in/ | ਸਰਕਾਰੀ ਕਾਲਜਾਂ ਦਾ ਦਾਖ਼ਲਾ ਪੋਰਟਲ | UG ਅਤੇ PG ਦਾਖ਼ਲਾ
+https://connect.punjab.gov.in/ | Connect Punjab | ਜਾਤੀ, ਆਮਦਨ ਅਤੇ ਰਿਹਾਇਸ਼ ਸਰਟੀਫਿਕੇਟ ਦੀ ਅਰਜ਼ੀ
+[/links]
+<p>ਵੇਖੋ: <a href="page:punjab-scholarship-official-portal">ਵਜ਼ੀਫ਼ੇ ਦਾ ਸਹੀ ਪੋਰਟਲ</a> ਅਤੇ <a href="page:punjab-certificate-official-portal">ਸਰਟੀਫਿਕੇਟ ਲਈ ਸਹੀ ਪੋਰਟਲ</a>।</p>
+<h2>ਇਹ ਪਤੇ ਕਿਉਂ ਉਲਝਾਉਂਦੇ ਹਨ</h2>
+[table: ਜੋ ਲੋਕ ਲੱਭਦੇ ਹਨ | ਸਹੀ ਪਤਾ | ਕਿੱਥੇ ਉਲਝਦੇ ਹਨ]
+PPSC | ppsc.gov.in | ਪਾਕਿਸਤਾਨ ਵਾਲੇ ਪੰਜਾਬ ਦਾ ਵੀ PPSC ਹੈ (ppsc.gop.pk)
+Punjab Police jobs | punjabpolice.gov.in | ਪਾਕਿਸਤਾਨ ਦੀ ਪੁਲਿਸ ਦਾ ਪਤਾ .gov.pk ਉੱਤੇ ਮੁੱਕਦਾ ਹੈ
+PSSSB apply | sssb.punjab.gov.in, ਫਿਰ eservices.punjab.gov.in | ਨੋਟਿਸ ਇੱਕ ਸਾਈਟ ਉੱਤੇ, ਫਾਰਮ ਦੂਜੀ ਉੱਤੇ
+Punjab scholarship | scholarships.punjab.gov.in ਜਾਂ scholarships.gov.in | ਰਾਜ ਅਤੇ ਕੇਂਦਰ ਦੇ ਪੋਰਟਲ ਵੱਖਰੇ ਹਨ
+[/table]
+<p>ਕਿਸੇ ਹੋਰ ਸਾਈਟ ਉੱਤੇ ਸ਼ੱਕ ਹੋਵੇ ਤਾਂ <a href="page:fake-website-check">ਜਾਅਲੀ ਵੈੱਬਸਾਈਟ ਪਛਾਣਨ ਦੇ 7 ਤਰੀਕੇ</a> ਪੜ੍ਹੋ।</p>
+=====
+slug: pseb-official-website
+title: PSEB Official Website: pseb.ac.in ਦੇ ਸਾਰੇ ਸਹੀ ਲਿੰਕ (Result, Date Sheet, Syllabus)
+description: PSEB ਦੀ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ pseb.ac.in ਹੈ। ਨਤੀਜਾ, ਡੇਟਸ਼ੀਟ, ਸਿਲੇਬਸ, ਮਾਡਲ ਪੇਪਰ, ਪੁਰਾਣੇ ਪੇਪਰ, ਸਰਟੀਫਿਕੇਟ ਅਤੇ ਓਪਨ ਸਕੂਲ ਦੇ ਸਿੱਧੇ ਲਿੰਕ।
+h1: PSEB ਦੀ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ ਅਤੇ ਕੰਮ ਦੇ ਸਿੱਧੇ ਲਿੰਕ
+lede: ਪੰਜਾਬ ਸਕੂਲ ਸਿੱਖਿਆ ਬੋਰਡ ਦੀ ਵੈੱਬਸਾਈਟ pseb.ac.in ਹੈ। ਇਸ ਦਾ ਮੀਨੂ ਲੰਮਾ ਹੈ, ਇਸ ਲਈ ਇੱਥੇ ਹਰ ਕੰਮ ਦਾ ਸਿੱਧਾ ਪੰਨਾ ਦਿੱਤਾ ਹੈ।
+date: 2026-12-26
+section: links
+card: PSEB ਦੀ ਵੈੱਬਸਾਈਟ
+sub: ਨਤੀਜਾ, ਡੇਟਸ਼ੀਟ, ਸਿਲੇਬਸ, ਪੇਪਰ ਅਤੇ ਸਰਟੀਫਿਕੇਟ ਦੇ ਸਿੱਧੇ ਲਿੰਕ
+faq: PSEB ਦੀ ਅਸਲੀ ਵੈੱਬਸਾਈਟ ਕਿਹੜੀ ਹੈ? || pseb.ac.in। ਬੋਰਡ ਦੇ ਬਾਕੀ ਪੋਰਟਲ ਵੀ ਇਸੇ ਪਤੇ ਉੱਤੇ ਮੁੱਕਦੇ ਹਨ, ਜਿਵੇਂ certificate.pseb.ac.in ਅਤੇ schoolofeminence.pseb.ac.in।
+faq: 2027 ਦੀ ਡੇਟਸ਼ੀਟ ਕਿੱਥੇ ਆਵੇਗੀ? || pseb.ac.in ਦੇ Date Sheet ਪੰਨੇ ਉੱਤੇ। ਬੋਰਡ ਨੇ ਸ਼ੁਰੂ ਅਤੇ ਖਤਮ ਹੋਣ ਦੀਆਂ ਮਿਤੀਆਂ ਦੱਸ ਦਿੱਤੀਆਂ ਹਨ ਅਤੇ ਕਿਹਾ ਹੈ ਕਿ ਵਿਸ਼ੇ-ਵਾਰ ਡੇਟਸ਼ੀਟ ਬਾਅਦ ਵਿੱਚ ਆਵੇਗੀ।
+faq: ਕੀ ਪ੍ਰਾਈਵੇਟ ਵੈੱਬਸਾਈਟ ਤੋਂ ਡੇਟਸ਼ੀਟ ਲੈ ਸਕਦੇ ਹਾਂ? || ਪੜ੍ਹਨ ਲਈ ਠੀਕ ਹੈ, ਪਰ ਪੇਪਰ ਦੇਣ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਮਿਤੀ pseb.ac.in ਨਾਲ ਜ਼ਰੂਰ ਮਿਲਾਓ। ਕਈ ਵਾਰ ਸੋਧੀ ਹੋਈ ਡੇਟਸ਼ੀਟ ਆ ਜਾਂਦੀ ਹੈ।
+---
+[links]
+https://www.pseb.ac.in/ | PSEB ਮੁੱਖ ਪੰਨਾ | ਤਾਜ਼ਾ ਨੋਟਿਸ, ਪ੍ਰੈਸ ਨੋਟ ਅਤੇ ਰੋਲ ਨੰਬਰ ਦਾ ਲਿੰਕ
+[/links]
+<h2>ਪ੍ਰੀਖਿਆ ਲਈ</h2>
+[links]
+https://www.pseb.ac.in/Results | ਨਤੀਜਾ (Results) | 8ਵੀਂ, 10ਵੀਂ, 12ਵੀਂ ਅਤੇ ਸਪਲੀਮੈਂਟਰੀ
+https://pseb.ac.in/datesheet | ਡੇਟਸ਼ੀਟ (Date Sheet) | ਨਵੀਆਂ ਅਤੇ ਪੁਰਾਣੀਆਂ ਡੇਟਸ਼ੀਟਾਂ
+https://www.pseb.ac.in/examinationnoticeboard | ਪ੍ਰੀਖਿਆ ਨੋਟਿਸ ਬੋਰਡ | ਫ਼ੀਸ, ਸ਼ਡਿਊਲ ਅਤੇ ਹਦਾਇਤਾਂ
+https://www.pseb.ac.in/onlineforms | ਆਨਲਾਈਨ ਫਾਰਮ | ਕੰਪਾਰਟਮੈਂਟ, ਰੀ-ਅਪੀਅਰ, ਓਪਨ ਸਕੂਲ, ਪੰਜਾਬੀ ਵਾਧੂ ਪ੍ਰੀਖਿਆ
+[/links]
+<h2>ਪੜ੍ਹਾਈ ਲਈ</h2>
+[links]
+https://www.pseb.ac.in/syllabus | ਸਿਲੇਬਸ | ਜਮਾਤ ਅਤੇ ਵਿਸ਼ੇ ਅਨੁਸਾਰ
+https://www.pseb.ac.in/modeltestpaper | ਮਾਡਲ ਟੈਸਟ ਪੇਪਰ | ਬੋਰਡ ਦੇ ਆਪਣੇ ਨਮੂਨੇ ਦੇ ਪੇਪਰ
+https://pseb.ac.in/question-paper-manager | ਪੁਰਾਣੇ ਪ੍ਰਸ਼ਨ ਪੱਤਰ | ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪੇਪਰ
+[/links]
+<h2>ਸਰਟੀਫਿਕੇਟ ਲਈ</h2>
+[links]
+https://www.pseb.ac.in/digilocker | DigiLocker ਦੀਆਂ ਹਦਾਇਤਾਂ | ਮਾਰਕਸ਼ੀਟ ਫ਼ੋਨ ਉੱਤੇ ਲੈਣ ਦਾ ਤਰੀਕਾ
+https://certificate.pseb.ac.in/ | ਸਰਟੀਫਿਕੇਟ ਪੋਰਟਲ | ਪਹਿਲੀ ਜਾਂ ਦੂਜੀ ਕਾਪੀ, ਮਾਈਗ੍ਰੇਸ਼ਨ
+https://certificate.pseb.ac.in/verification | ਵੈਰੀਫਿਕੇਸ਼ਨ | ਵਿਭਾਗਾਂ ਅਤੇ ਕੰਪਨੀਆਂ ਲਈ
+[/links]
+<h2>ਅਸਲੀ ਪਤਾ ਕਿਵੇਂ ਪਛਾਣੀਏ</h2>
+<ul>
+<li>ਪਤੇ ਵਿੱਚ ਪਹਿਲੀ <b>/</b> ਤੋਂ ਠੀਕ ਪਹਿਲਾਂ <b>pseb.ac.in</b> ਹੋਵੇ। ਜਿਵੇਂ <b>certificate.pseb.ac.in</b>/ ਬੋਰਡ ਦਾ ਹੈ।</li>
+<li>pseb ਸ਼ਬਦ ਵਾਲਾ ਹਰ ਪਤਾ ਬੋਰਡ ਦਾ ਨਹੀਂ ਹੁੰਦਾ। ਕਈ ਨਿੱਜੀ ਸਾਈਟਾਂ ਵੀ ਆਪਣੇ ਨਾਂ ਵਿੱਚ pseb ਲਿਖਦੀਆਂ ਹਨ।</li>
+<li>ਬੋਰਡ ਦੀਆਂ PDF ਫ਼ਾਈਲਾਂ <b>static.pseb.ac.in</b> ਤੋਂ ਖੁੱਲ੍ਹਦੀਆਂ ਹਨ। ਇਹ ਵੀ ਬੋਰਡ ਦਾ ਹੀ ਪਤਾ ਹੈ।</li>
+</ul>
+<p class="note">ਜੂਨ 2025 ਵਿੱਚ ਬੋਰਡ ਦੇ ਨਾਂ ਉੱਤੇ 47,600 ਰੁਪਏ ਤਨਖ਼ਾਹ ਵਾਲੀ ਇੱਕ ਜਾਅਲੀ ਭਰਤੀ ਸੋਸ਼ਲ ਮੀਡੀਆ ਉੱਤੇ ਫੈਲੀ ਸੀ। ਬੋਰਡ ਨੇ ਕਿਹਾ ਕਿ ਇਹ ਇਸ਼ਤਿਹਾਰ ਉਸ ਦਾ ਨਹੀਂ ਅਤੇ ਸਾਈਬਰ ਕ੍ਰਾਈਮ ਨੂੰ ਸ਼ਿਕਾਇਤ ਦਿੱਤੀ (<a href="https://www.ptcnews.tv/punjab-2/fake-recruitment-alert-punjab-school-education-board-warns-public-of-fraudulent-hiring-notice-circulating-online-4410536">PTC News</a>)।</p>
+<h2>ਸਾਈਟ ਨਾ ਖੁੱਲ੍ਹੇ ਤਾਂ</h2>
+<ol>
+<li>ਨਤੀਜੇ ਵਾਲੇ ਦਿਨ ਭੀੜ ਹੁੰਦੀ ਹੈ। 15 ਤੋਂ 20 ਮਿੰਟ ਬਾਅਦ ਮੁੜ ਖੋਲ੍ਹੋ।</li>
+<li>ਪਤਾ ਆਪ ਟਾਈਪ ਕਰੋ: <b>pseb.ac.in</b>, ਅਤੇ www ਨਾਲ ਅਤੇ ਬਿਨਾਂ ਦੋਵੇਂ ਤਰ੍ਹਾਂ ਵੇਖੋ।</li>
+<li>ਮਾਰਕਸ਼ੀਟ ਚਾਹੀਦੀ ਹੈ ਤਾਂ <a href="@/news/pseb-digilocker-certificate-download.html">DigiLocker</a> ਵਰਤੋ।</li>
+</ol>
+<p>ਤਿਆਰੀ ਲਈ: <a href="page:pseb-class-10">PSEB 10ਵੀਂ</a>, <a href="page:pseb-class-12">PSEB 12ਵੀਂ</a>, <a href="@/news/pseb-exam-date-2027.html">2027 ਦੀਆਂ ਪ੍ਰੀਖਿਆ ਮਿਤੀਆਂ</a>।</p>
+=====
+slug: pseb-result-official-link
+title: PSEB Result Official Link: 8ਵੀਂ, 10ਵੀਂ, 12ਵੀਂ ਦਾ ਨਤੀਜਾ ਕਿੱਥੇ ਵੇਖੀਏ
+description: PSEB ਦਾ ਨਤੀਜਾ pseb.ac.in ਦੇ Results ਪੰਨੇ ਉੱਤੇ ਆਉਂਦਾ ਹੈ। ਨਤੀਜਾ ਵੇਖਣ ਦੇ ਕਦਮ, DigiLocker ਦਾ ਰਾਹ, ਅਤੇ ਕਿਹੜੀਆਂ ਸਾਈਟਾਂ ਬੋਰਡ ਦੀਆਂ ਨਹੀਂ ਹਨ।
+h1: PSEB ਦਾ ਨਤੀਜਾ: ਸਹੀ ਅਧਿਕਾਰਤ ਲਿੰਕ ਅਤੇ ਵੇਖਣ ਦਾ ਤਰੀਕਾ
+lede: ਨਤੀਜੇ ਵਾਲੇ ਦਿਨ ਦਰਜਨਾਂ ਸਾਈਟਾਂ “Direct Link” ਲਿਖਦੀਆਂ ਹਨ। ਬੋਰਡ ਦਾ ਆਪਣਾ ਪੰਨਾ ਇੱਕ ਹੀ ਹੈ, ਅਤੇ ਮਾਰਕਸ਼ੀਟ DigiLocker ਤੋਂ ਵੀ ਮਿਲ ਜਾਂਦੀ ਹੈ।
+date: 2026-12-26
+section: links
+card: PSEB ਨਤੀਜੇ ਦਾ ਲਿੰਕ
+sub: ਬੋਰਡ ਦਾ Results ਪੰਨਾ, DigiLocker ਅਤੇ ਤੀਜੀ-ਧਿਰ ਸਾਈਟਾਂ ਦਾ ਫ਼ਰਕ
+faq: ਕੀ indiaresults.com PSEB ਦੀ ਵੈੱਬਸਾਈਟ ਹੈ? || ਨਹੀਂ, ਇਹ ਨਿੱਜੀ (ਤੀਜੀ-ਧਿਰ) ਸਾਈਟ ਹੈ ਜਿੱਥੇ ਕਈ ਬੋਰਡਾਂ ਦੇ ਨਤੀਜੇ ਹੁੰਦੇ ਹਨ। ਅੰਕ ਵੇਖ ਲਓ, ਪਰ ਪੱਕੀ ਗੱਲ pseb.ac.in ਜਾਂ DigiLocker ਤੋਂ ਮਿਲਾਓ।
+faq: 2027 ਦਾ ਨਤੀਜਾ ਕਦੋਂ ਆਵੇਗਾ? || ਬੋਰਡ ਨੇ ਅਜੇ ਮਿਤੀ ਨਹੀਂ ਦੱਸੀ। ਲਿਖਤੀ ਪ੍ਰੀਖਿਆਵਾਂ ਮਾਰਚ ਅਤੇ ਅਪ੍ਰੈਲ 2027 ਵਿੱਚ ਹਨ, ਇਸ ਲਈ ਨਤੀਜਾ ਉਸ ਤੋਂ ਬਾਅਦ ਹੀ ਆਵੇਗਾ।
+faq: ਕੀ ਨਤੀਜਾ ਵੇਖਣ ਲਈ ਪੈਸੇ ਲੱਗਦੇ ਹਨ? || ਨਹੀਂ। ਜੋ ਸਾਈਟ ਨਤੀਜਾ ਵਿਖਾਉਣ ਲਈ ਪੈਸੇ, OTP ਜਾਂ ਬੈਂਕ ਦੀ ਜਾਣਕਾਰੀ ਮੰਗੇ, ਉਸ ਨੂੰ ਤੁਰੰਤ ਬੰਦ ਕਰੋ।
+---
+[links]
+https://www.pseb.ac.in/Results | PSEB Results ਪੰਨਾ | ਬੋਰਡ ਦਾ ਆਪਣਾ ਨਤੀਜਾ ਪੰਨਾ
+https://www.digilocker.gov.in/ | DigiLocker | ਭਾਰਤ ਸਰਕਾਰ ਦਾ ਪੋਰਟਲ, ਡਿਜੀਟਲ ਮਾਰਕਸ਼ੀਟ ਲਈ
+[/links]
+<h2>pseb.ac.in ਉੱਤੇ ਨਤੀਜਾ ਵੇਖਣ ਦੇ ਕਦਮ</h2>
+<ol>
+<li>ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ <b>pseb.ac.in</b> ਟਾਈਪ ਕਰੋ ਅਤੇ <b>Results</b> ਖੋਲ੍ਹੋ।</li>
+<li>ਆਪਣੀ ਜਮਾਤ ਅਤੇ ਸਾਲ ਵਾਲਾ ਨਤੀਜਾ ਚੁਣੋ। ਪਿਛਲੇ ਸਾਲ ਦਾ ਲਿੰਕ ਖੋਲ੍ਹ ਲੈਣਾ ਆਮ ਗਲਤੀ ਹੈ।</li>
+<li>ਰੋਲ ਨੰਬਰ ਉਵੇਂ ਹੀ ਭਰੋ ਜਿਵੇਂ ਐਡਮਿਟ ਕਾਰਡ ਉੱਤੇ ਲਿਖਿਆ ਹੈ।</li>
+<li>ਨਾਂ, ਪਿਤਾ ਦਾ ਨਾਂ ਅਤੇ ਹਰ ਵਿਸ਼ੇ ਦੇ ਅੰਕ ਪੜ੍ਹੋ। ਫਿਰ PDF ਸੰਭਾਲੋ ਜਾਂ ਸਕਰੀਨਸ਼ਾਟ ਲਓ।</li>
+</ol>
+<h2>DigiLocker ਤੋਂ</h2>
+<ol>
+<li>DigiLocker ਐਪ ਜਾਂ digilocker.gov.in ਉੱਤੇ ਮੋਬਾਈਲ ਜਾਂ ਆਧਾਰ ਨਾਲ ਸਾਈਨ ਇਨ ਕਰੋ।</li>
+<li>“Punjab School Education Board” ਲੱਭੋ ਅਤੇ ਆਪਣੀ ਮਾਰਕਸ਼ੀਟ ਚੁਣੋ।</li>
+<li>ਰੋਲ ਨੰਬਰ ਅਤੇ ਸਾਲ ਭਰ ਕੇ <b>Get Document</b> ਦਬਾਓ।</li>
+</ol>
+<p>ਇਹ ਖਾਤਾ ਨਤੀਜੇ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਬਣਾ ਲਓ। ਪੂਰੇ ਕਦਮ: <a href="@/news/pseb-digilocker-certificate-download.html">DigiLocker ਗਾਈਡ</a>।</p>
+<h2>ਕਿਹੜੀ ਸਾਈਟ ਕਿਸ ਦੀ ਹੈ</h2>
+[table: ਸਾਈਟ | ਕਿਸ ਦੀ | ਕਦੋਂ ਵਰਤੀਏ]
+pseb.ac.in | ਪੰਜਾਬ ਸਕੂਲ ਸਿੱਖਿਆ ਬੋਰਡ | ਹਮੇਸ਼ਾ ਪਹਿਲਾਂ ਇੱਥੇ ਵੇਖੋ
+digilocker.gov.in | ਭਾਰਤ ਸਰਕਾਰ | ਦਾਖ਼ਲੇ ਲਈ ਡਿਜੀਟਲ ਮਾਰਕਸ਼ੀਟ
+indiaresults.com | ਨਿੱਜੀ ਕੰਪਨੀ | ਬੋਰਡ ਦੀ ਸਾਈਟ ਬੰਦ ਹੋਵੇ ਤਾਂ ਸਿਰਫ਼ ਅੰਕ ਵੇਖਣ ਲਈ
+ਖ਼ਬਰਾਂ ਵਾਲੀਆਂ ਸਾਈਟਾਂ | ਨਿੱਜੀ | ਸਿਰਫ਼ ਖ਼ਬਰ ਲਈ, ਨਤੀਜੇ ਲਈ ਨਹੀਂ
+[/table]
+<p class="note">psebresult.co.in ਅਤੇ pseb.net.in ਦੇ ਪਤੇ ਵੀ 2026 ਵਿੱਚ ਖ਼ਬਰਾਂ ਵਿੱਚ ਛਪੇ ਸਨ। ਸਾਨੂੰ ਬੋਰਡ ਦਾ ਕੋਈ ਨੋਟਿਸ ਨਹੀਂ ਮਿਲਿਆ ਜੋ ਇਨ੍ਹਾਂ ਨੂੰ ਬੋਰਡ ਦੀ ਸਾਈਟ ਕਹੇ, ਇਸ ਲਈ ਅਸੀਂ ਇਨ੍ਹਾਂ ਦਾ ਲਿੰਕ ਨਹੀਂ ਦਿੰਦੇ।</p>
+<h2>ਨਤੀਜਾ ਵੇਖਣ ਤੋਂ ਬਾਅਦ</h2>
+<ul>
+<li>ਅੰਕਾਂ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਕੱਢੋ: <a href="page:percentage-calculator">Percentage calculator</a></li>
+<li>ਅੱਗੇ ਕੀ ਕਰੀਏ: <a href="page:after-10th">10ਵੀਂ ਤੋਂ ਬਾਅਦ</a>, <a href="page:after-12th">12ਵੀਂ ਤੋਂ ਬਾਅਦ</a></li>
+<li>ਰੀ-ਅਪੀਅਰ ਜਾਂ ਕੰਪਾਰਟਮੈਂਟ: <a href="@/news/pseb-private-candidate-form-2027.html">ਫਾਰਮ ਦੀ ਜਾਣਕਾਰੀ</a></li>
+</ul>
+=====
+slug: psssb-official-website
+title: PSSSB Official Website: sssb.punjab.gov.in, Apply Online ਅਤੇ Admit Card ਲਿੰਕ
+description: PSSSB ਦੀ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ sssb.punjab.gov.in ਹੈ ਅਤੇ ਫਾਰਮ eservices.punjab.gov.in ਉੱਤੇ ਭਰੇ ਜਾਂਦੇ ਹਨ। ਇਸ਼ਤਿਹਾਰ, ਐਡਮਿਟ ਕਾਰਡ, ਉੱਤਰ ਕੁੰਜੀ ਅਤੇ ਨਤੀਜਾ ਕਿੱਥੇ ਮਿਲੇਗਾ।
+h1: PSSSB ਦੀ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ: ਨੋਟਿਸ ਕਿੱਥੇ, ਫਾਰਮ ਕਿੱਥੇ
+lede: PSSSB ਦੇ ਉਮੀਦਵਾਰ ਅਕਸਰ ਇਸ ਲਈ ਉਲਝਦੇ ਹਨ ਕਿ ਬੋਰਡ ਦੋ ਵੱਖ-ਵੱਖ ਸਰਕਾਰੀ ਸਾਈਟਾਂ ਵਰਤਦਾ ਹੈ। ਨੋਟਿਸ ਇੱਕ ਉੱਤੇ ਆਉਂਦੇ ਹਨ, ਫਾਰਮ ਦੂਜੀ ਉੱਤੇ ਭਰਿਆ ਜਾਂਦਾ ਹੈ।
+date: 2026-12-26
+section: links
+card: PSSSB ਦੀ ਵੈੱਬਸਾਈਟ
+sub: ਇਸ਼ਤਿਹਾਰ, ਫਾਰਮ, ਐਡਮਿਟ ਕਾਰਡ, ਉੱਤਰ ਕੁੰਜੀ ਅਤੇ ਨਤੀਜਾ
+faq: PSSSB ਦਾ ਫਾਰਮ eservices.punjab.gov.in ਉੱਤੇ ਕਿਉਂ ਖੁੱਲ੍ਹਦਾ ਹੈ? || ਕਿਉਂਕਿ ਬੋਰਡ ਦੀਆਂ ਅਰਜ਼ੀਆਂ ਪੰਜਾਬ ਸਰਕਾਰ ਦੇ eServices ਪੋਰਟਲ ਰਾਹੀਂ ਲਈਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਪਤਾ punjab.gov.in ਉੱਤੇ ਮੁੱਕਦਾ ਹੈ, ਇਸ ਲਈ ਇਹ ਸਰਕਾਰੀ ਹੈ।
+faq: PSSSB ਅਤੇ SSSB ਵਿੱਚ ਕੀ ਫ਼ਰਕ ਹੈ? || ਕੋਈ ਫ਼ਰਕ ਨਹੀਂ। ਦੋਵੇਂ ਅਧੀਨ ਸੇਵਾਵਾਂ ਚੋਣ ਬੋਰਡ, ਪੰਜਾਬ ਦੇ ਨਾਂ ਹਨ। ਵੈੱਬਸਾਈਟ ਦੇ ਪਤੇ ਵਿੱਚ sssb ਹੈ।
+faq: ਐਡਮਿਟ ਕਾਰਡ ਡਾਕ ਰਾਹੀਂ ਆਉਂਦਾ ਹੈ? || ਐਡਮਿਟ ਕਾਰਡ ਦੀ ਜਾਣਕਾਰੀ ਬੋਰਡ ਦੀ ਵੈੱਬਸਾਈਟ ਉੱਤੇ ਆਉਂਦੀ ਹੈ ਅਤੇ ਉੱਥੋਂ ਹੀ ਡਾਊਨਲੋਡ ਹੁੰਦਾ ਹੈ। ਇਸ ਲਈ ਪ੍ਰੀਖਿਆ ਨੇੜੇ ਸਾਈਟ ਵੇਖਦੇ ਰਹੋ।
+---
+[links]
+https://sssb.punjab.gov.in/ | PSSSB ਮੁੱਖ ਵੈੱਬਸਾਈਟ | ਇਸ਼ਤਿਹਾਰ, ਐਡਮਿਟ ਕਾਰਡ, ਉੱਤਰ ਕੁੰਜੀ, ਨਤੀਜੇ ਅਤੇ ਕਾਊਂਸਲਿੰਗ
+https://eservices.punjab.gov.in/ | eServices Punjab | ਫਾਰਮ ਭਰਨ, ਫ਼ੀਸ ਦੇਣ ਅਤੇ ਅਰਜ਼ੀ ਸੋਧਣ ਲਈ
+[/links]
+<h2>ਕਿਹੜਾ ਕੰਮ ਕਿਸ ਸਾਈਟ ਉੱਤੇ</h2>
+[table: ਕੰਮ | ਸਾਈਟ | ਕੀ ਲੱਭੀਏ]
+ਨਵੀਂ ਭਰਤੀ ਦਾ ਇਸ਼ਤਿਹਾਰ | sssb.punjab.gov.in | ਇਸ਼ਤਿਹਾਰ ਨੰਬਰ ਅਤੇ ਸਾਲ
+ਫਾਰਮ ਭਰਨਾ ਅਤੇ ਫ਼ੀਸ | eservices.punjab.gov.in | ਬੋਰਡ ਦੀ ਸਾਈਟ ਵਾਲੇ Apply Link ਤੋਂ ਜਾਓ
+ਅਰਜ਼ੀ ਵਿੱਚ ਸੋਧ | eservices.punjab.gov.in | ਸਿਰਫ਼ ਜਦੋਂ ਬੋਰਡ ਸੋਧ ਦਾ ਨੋਟਿਸ ਕੱਢੇ
+ਐਡਮਿਟ ਕਾਰਡ | sssb.punjab.gov.in | ਆਪਣੇ ਇਸ਼ਤਿਹਾਰ ਨੰਬਰ ਵਾਲਾ ਲਿੰਕ
+ਉੱਤਰ ਕੁੰਜੀ ਅਤੇ ਇਤਰਾਜ਼ | sssb.punjab.gov.in | ਇਤਰਾਜ਼ ਦੀ ਆਖਰੀ ਮਿਤੀ ਪਹਿਲਾਂ ਪੜ੍ਹੋ
+ਨਤੀਜਾ ਅਤੇ ਕਾਊਂਸਲਿੰਗ | sssb.punjab.gov.in | ਨਤੀਜੇ ਦੀ PDF ਅਤੇ ਜਨਤਕ ਨੋਟਿਸ
+[/table]
+<h2>ਸਭ ਤੋਂ ਸੁਰੱਖਿਅਤ ਰਾਹ</h2>
+<ol>
+<li><b>sssb.punjab.gov.in</b> ਖੋਲ੍ਹੋ ਅਤੇ ਆਪਣਾ ਇਸ਼ਤਿਹਾਰ ਨੰਬਰ ਲੱਭੋ, ਜਿਵੇਂ “Advt. No. 07 of 2026”।</li>
+<li>ਪੂਰੀ PDF ਪੜ੍ਹੋ: ਯੋਗਤਾ, ਉਮਰ, ਫ਼ੀਸ ਅਤੇ ਆਖਰੀ ਮਿਤੀ।</li>
+<li>ਉਸੇ ਪੰਨੇ ਤੋਂ Apply ਵਾਲਾ ਲਿੰਕ ਦਬਾਓ। ਪਤੇ ਵਿੱਚ <b>eservices.punjab.gov.in</b> ਦਿਸੇ, ਤਾਂ ਹੀ ਲੌਗਇਨ ਕਰੋ।</li>
+<li>ਫ਼ੀਸ ਭਰ ਕੇ ਰਸੀਦ ਅਤੇ ਅਰਜ਼ੀ ਦੋਵੇਂ PDF ਸੰਭਾਲੋ।</li>
+</ol>
+<p>ਪੂਰੇ ਕਦਮ: <a href="@/news/eservices-punjab-apply-online-guide.html">eServices ਉੱਤੇ ਅਰਜ਼ੀ ਕਿਵੇਂ ਭਰੀਏ</a>। ਗਲਤੀ ਹੋ ਗਈ: <a href="@/news/psssb-correction-portal-guide.html">ਸੋਧ ਪੋਰਟਲ ਗਾਈਡ</a>।</p>
+<h2>ਧਿਆਨ ਰੱਖੋ</h2>
+<ul>
+<li>Google ਉੱਤੇ “PSSSB admit card” ਲਿਖਣ ਨਾਲ ਪਹਿਲਾਂ ਕੋਚਿੰਗ ਅਤੇ ਖ਼ਬਰਾਂ ਵਾਲੀਆਂ ਸਾਈਟਾਂ ਆਉਂਦੀਆਂ ਹਨ। ਉਹ ਜਾਣਕਾਰੀ ਲਈ ਹਨ, ਲੌਗਇਨ ਲਈ ਨਹੀਂ।</li>
+<li>ਪੁਰਾਣੇ ਬੁੱਕਮਾਰਕ ਤੋਂ ਬਚੋ। ਬੋਰਡ ਦੇ ਕੁਝ ਪੁਰਾਣੇ ਪੰਨੇ ਖੋਜ ਵਿੱਚ ਹੁਣ ਵੀ ਦਿਸਦੇ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ 2024 ਤੱਕ ਦੀਆਂ ਭਰਤੀਆਂ ਹਨ।</li>
+<li>ਬੋਰਡ ਨੇ ਨਵੰਬਰ 2026 ਵਿੱਚ ਜਾਅਲੀ ਕਾਲਾਂ ਬਾਰੇ ਚੇਤਾਵਨੀ ਦਿੱਤੀ ਸੀ: <a href="@/news/psssb-fraud-calls-advisory.html">ਪੂਰਾ ਨੋਟਿਸ ਪੰਜਾਬੀ ਵਿੱਚ</a>।</li>
+</ul>
+<p>ਤਿਆਰੀ: <a href="@/psssb-typing-test.html">PSSSB ਟਾਈਪਿੰਗ ਟੈਸਟ</a>, <a href="@/punjab-gk-mock-test.html">ਪੰਜਾਬ GK ਮੌਕ ਟੈਸਟ</a>, <a href="@/psssb-clerk-driver-recruitment-2026.html">PSSSB ਕਲਰਕ ਅਤੇ ਡਰਾਈਵਰ ਭਰਤੀ</a>।</p>
+=====
+slug: punjab-police-official-website
+title: Punjab Police Recruitment Official Website: punjabpolice.gov.in ਦਾ ਸਹੀ ਲਿੰਕ
+description: ਪੰਜਾਬ ਪੁਲਿਸ ਭਰਤੀ ਦੀ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ punjabpolice.gov.in ਹੈ। ਕਾਂਸਟੇਬਲ ਭਰਤੀ ਦਾ ਪੰਨਾ, ਐਡਮਿਟ ਕਾਰਡ, ਨਤੀਜਾ, ਸਾਂਝ ਸੇਵਾਵਾਂ ਅਤੇ ਪਾਕਿਸਤਾਨ ਵਾਲੀ ਸਾਈਟ ਤੋਂ ਫ਼ਰਕ।
+h1: ਪੰਜਾਬ ਪੁਲਿਸ ਭਰਤੀ ਦੀ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ ਕਿਹੜੀ ਹੈ
+lede: ਪੰਜਾਬ (ਭਾਰਤ) ਪੁਲਿਸ ਦੀ ਸਾਈਟ punjabpolice.gov.in ਹੈ। ਖੋਜ ਵਿੱਚ ਪਾਕਿਸਤਾਨ ਦੇ ਪੰਜਾਬ ਦੀਆਂ ਭਰਤੀਆਂ ਵੀ ਆ ਜਾਂਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਪਤੇ ਦਾ ਅੰਤ ਜ਼ਰੂਰ ਵੇਖੋ।
+date: 2026-12-26
+section: links
+card: ਪੰਜਾਬ ਪੁਲਿਸ ਭਰਤੀ
+sub: ਭਰਤੀ ਪੰਨਾ, ਐਡਮਿਟ ਕਾਰਡ, ਅਤੇ .gov.in ਤੇ .gov.pk ਦਾ ਫ਼ਰਕ
+faq: ਕੀ punjabpolice.gov.pk ਉੱਤੇ ਅਪਲਾਈ ਕਰ ਸਕਦੇ ਹਾਂ? || ਨਹੀਂ। .pk ਪਾਕਿਸਤਾਨ ਦਾ ਡੋਮੇਨ ਹੈ ਅਤੇ ਉਹ ਪਾਕਿਸਤਾਨ ਦੇ ਪੰਜਾਬ ਸੂਬੇ ਦੀ ਪੁਲਿਸ ਹੈ। ਸਾਡੇ ਪੰਜਾਬ ਲਈ punjabpolice.gov.in ਹੈ।
+faq: ਫਾਰਮ digialm.com ਉੱਤੇ ਕਿਉਂ ਖੁੱਲ੍ਹਿਆ ਸੀ? || ਭਰਤੀ ਖ਼ਬਰਾਂ ਅਨੁਸਾਰ 2026 ਦਾ ਕਾਂਸਟੇਬਲ ਫਾਰਮ ਪ੍ਰੀਖਿਆ ਕਰਵਾਉਣ ਵਾਲੀ ਕੰਪਨੀ ਦੇ cdn.digialm.com ਪਤੇ ਉੱਤੇ ਸੀ। ਅਜਿਹਾ ਲਿੰਕ ਸਿਰਫ਼ punjabpolice.gov.in ਤੋਂ ਦਬਾ ਕੇ ਖੋਲ੍ਹੋ, ਵਟਸਐਪ ਸੁਨੇਹੇ ਤੋਂ ਨਹੀਂ।
+faq: ਕੀ ਹੁਣ ਕਾਂਸਟੇਬਲ ਦੀਆਂ ਅਰਜ਼ੀਆਂ ਖੁੱਲ੍ਹੀਆਂ ਹਨ? || 2026 ਦੀ ਭਰਤੀ (3,298 ਅਸਾਮੀਆਂ) ਦੀਆਂ ਅਰਜ਼ੀਆਂ 30 ਮਾਰਚ 2026 ਨੂੰ ਬੰਦ ਹੋ ਗਈਆਂ ਸਨ। ਅਗਲੀ ਭਰਤੀ ਦਾ ਨੋਟਿਸ punjabpolice.gov.in ਉੱਤੇ ਆਵੇਗਾ।
+---
+[links]
+https://www.punjabpolice.gov.in/ | ਪੰਜਾਬ ਪੁਲਿਸ ਮੁੱਖ ਵੈੱਬਸਾਈਟ | ਨਵੀਂ ਭਰਤੀ ਦੇ ਨੋਟਿਸ ਇੱਥੇ ਆਉਂਦੇ ਹਨ
+https://www.punjabpolice.gov.in/en/recruitments/punjab-police-recruitment-2026/ | ਪੰਜਾਬ ਪੁਲਿਸ ਭਰਤੀ 2026 | ਕਾਂਸਟੇਬਲ ਭਰਤੀ ਦੇ ਨੋਟਿਸ, ਨਤੀਜੇ ਅਤੇ ਅਗਲੇ ਪੜਾਅ
+https://saanjh.punjabpolice.gov.in/ | ਸਾਂਝ (Saanjh) | ਨਾਗਰਿਕ ਸੇਵਾਵਾਂ ਲਈ, ਭਰਤੀ ਲਈ ਨਹੀਂ
+[/links]
+<h2>ਭਾਰਤ ਵਾਲਾ ਪੰਜਾਬ ਜਾਂ ਪਾਕਿਸਤਾਨ ਵਾਲਾ</h2>
+<p>“Punjab Police jobs 2026” ਲਿਖੋ ਤਾਂ ਦੋਹਾਂ ਪੰਜਾਬਾਂ ਦੀਆਂ ਭਰਤੀਆਂ ਇਕੱਠੀਆਂ ਦਿਸਦੀਆਂ ਹਨ। ਫਾਰਮ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਮਿਲਾਓ:</p>
+[table: ਨਿਸ਼ਾਨੀ | ਪੰਜਾਬ, ਭਾਰਤ | ਪੰਜਾਬ, ਪਾਕਿਸਤਾਨ]
+ਪਤੇ ਦਾ ਅੰਤ | .gov.in | .gov.pk ਜਾਂ .pk
+ਪਛਾਣ ਪੱਤਰ | ਆਧਾਰ | CNIC
+ਫ਼ੀਸ | ₹ (ਭਾਰਤੀ ਰੁਪਏ) | PKR (ਪਾਕਿਸਤਾਨੀ ਰੁਪਏ)
+ਥਾਂਵਾਂ | ਚੰਡੀਗੜ੍ਹ, ਲੁਧਿਆਣਾ, ਅੰਮ੍ਰਿਤਸਰ | ਲਾਹੌਰ, ਮੁਲਤਾਨ, ਫ਼ੈਸਲਾਬਾਦ
+[/table]
+<p>ਖੋਜ ਵਿੱਚ <b>“Punjab Police recruitment gov.in”</b> ਲਿਖੋ ਤਾਂ ਸਹੀ ਨਤੀਜਾ ਜਲਦੀ ਮਿਲਦਾ ਹੈ।</p>
+<h2>ਭਰਤੀ ਦੇ ਹਰ ਪੜਾਅ ਲਈ ਕੀ ਕਰੀਏ</h2>
+<ol>
+<li><b>ਨੋਟਿਸ:</b> ਮੁੱਖ ਸਾਈਟ ਦੇ Recruitment ਭਾਗ ਵਿੱਚ ਸਾਲ ਚੁਣੋ।</li>
+<li><b>ਫਾਰਮ:</b> ਉਸੇ ਪੰਨੇ ਦੇ Apply ਲਿੰਕ ਤੋਂ ਜਾਓ। ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਨੰਬਰ ਅਤੇ ਪਾਸਵਰਡ ਲਿਖ ਕੇ ਰੱਖੋ, ਐਡਮਿਟ ਕਾਰਡ ਲਈ ਵੀ ਇਹੀ ਚਾਹੀਦੇ ਹਨ।</li>
+<li><b>ਐਡਮਿਟ ਕਾਰਡ ਅਤੇ ਨਤੀਜਾ:</b> ਭਰਤੀ ਵਾਲੇ ਪੰਨੇ ਦੇ ਨਵੇਂ ਨੋਟਿਸ ਵੇਖੋ।</li>
+<li><b>ਦਸਤਾਵੇਜ਼ ਪੜਤਾਲ:</b> <a href="@/news/punjab-police-constable-document-verification-guide.html">ਕਿਹੜੇ ਕਾਗ਼ਜ਼ ਤਿਆਰ ਰੱਖੀਏ</a>।</li>
+</ol>
+<p class="note">ਪੁਲਿਸ ਭਰਤੀ ਵਿੱਚ ਕਿਸੇ ਨੂੰ “ਸੈਟਿੰਗ” ਲਈ ਪੈਸੇ ਨਾ ਦਿਓ। ਠੱਗੀ ਹੋਵੇ ਤਾਂ 1930 ਉੱਤੇ ਫ਼ੋਨ ਕਰੋ ਜਾਂ <a href="https://cybercrime.gov.in/">cybercrime.gov.in</a> ਉੱਤੇ ਸ਼ਿਕਾਇਤ ਕਰੋ।</p>
+<p>ਲਿਖਤੀ ਤਿਆਰੀ: <a href="@/punjab-gk-mock-test.html">ਪੰਜਾਬ GK</a>, <a href="@/punjabi-qualifying-test.html">ਪੰਜਾਬੀ ਕੁਆਲੀਫਾਇੰਗ ਟੈਸਟ</a>, <a href="@/computer-digital-literacy-mock-test.html">ਕੰਪਿਊਟਰ ਅਤੇ ਡਿਜੀਟਲ ਸਾਖਰਤਾ</a>।</p>
+=====
+slug: ppsc-official-website
+title: PPSC Official Website (Punjab, India): ppsc.gov.in ਜਾਂ ppsc.gop.pk?
+description: ਪੰਜਾਬ ਲੋਕ ਸੇਵਾ ਕਮਿਸ਼ਨ, ਪਟਿਆਲਾ ਦੀ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ ppsc.gov.in ਹੈ। ppsc.gop.pk ਪਾਕਿਸਤਾਨ ਦੇ ਪੰਜਾਬ ਦਾ ਕਮਿਸ਼ਨ ਹੈ। ਫਾਰਮ, ਐਡਮਿਟ ਕਾਰਡ ਅਤੇ ਨਤੀਜੇ ਦਾ ਸਹੀ ਰਾਹ।
+h1: PPSC ਦੀ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ: ਦੋ ਪੰਜਾਬ, ਦੋ PPSC
+lede: ਦੋ ਵੱਖ-ਵੱਖ ਕਮਿਸ਼ਨਾਂ ਦਾ ਛੋਟਾ ਨਾਂ PPSC ਹੈ। ਪਟਿਆਲਾ ਵਾਲੇ ਕਮਿਸ਼ਨ ਦੀ ਸਾਈਟ ppsc.gov.in ਹੈ, ਅਤੇ PCS ਸਮੇਤ ਸਾਡੇ ਪੰਜਾਬ ਦੀਆਂ ਭਰਤੀਆਂ ਇੱਥੇ ਹੀ ਆਉਂਦੀਆਂ ਹਨ।
+date: 2026-12-26
+section: links
+card: PPSC ਦੀ ਵੈੱਬਸਾਈਟ
+sub: ਪਟਿਆਲਾ ਵਾਲਾ PPSC, ਪਾਕਿਸਤਾਨ ਵਾਲਾ ਨਹੀਂ
+faq: PPSC ਦਾ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ? || ਪੰਜਾਬ ਲੋਕ ਸੇਵਾ ਕਮਿਸ਼ਨ ਦਾ ਦਫ਼ਤਰ ਬਾਰਾਂਦਰੀ ਗਾਰਡਨਜ਼, ਪਟਿਆਲਾ ਵਿੱਚ ਹੈ।
+faq: ਕੀ ਕਲਰਕ ਦੀ ਭਰਤੀ PPSC ਕਰਦਾ ਹੈ? || ਜ਼ਿਆਦਾਤਰ ਕਲਰਕ PSSSB ਭਰਦਾ ਹੈ। PPSC ਆਮ ਤੌਰ 'ਤੇ ਗਰੁੱਪ ਏ ਅਤੇ ਬੀ ਦੀਆਂ ਅਸਾਮੀਆਂ, ਜਿਵੇਂ PCS ਅਤੇ ਸੀਨੀਅਰ ਸਹਾਇਕ, ਭਰਦਾ ਹੈ।
+---
+[links]
+https://ppsc.gov.in/ | PPSC, ਪਟਿਆਲਾ | ਇਸ਼ਤਿਹਾਰ, ਆਨਲਾਈਨ ਫਾਰਮ, ਐਡਮਿਟ ਕਾਰਡ, ਉੱਤਰ ਕੁੰਜੀ ਅਤੇ ਨਤੀਜੇ
+[/links]
+<h2>ਦੋ PPSC ਵਿੱਚ ਫ਼ਰਕ</h2>
+[table: ਗੱਲ | ਪੰਜਾਬ, ਭਾਰਤ | ਪੰਜਾਬ, ਪਾਕਿਸਤਾਨ]
+ਵੈੱਬਸਾਈਟ | ppsc.gov.in | ppsc.gop.pk
+ਮੁੱਖ ਪ੍ਰੀਖਿਆ | PCS (Punjab State Civil Services) | PMS (Provincial Management Service)
+ਮੁੱਖ ਦਫ਼ਤਰ | ਪਟਿਆਲਾ | ਲਾਹੌਰ
+[/table]
+<p>YouTube ਅਤੇ Google ਉੱਤੇ “PPSC past papers” ਲਿਖਣ ਨਾਲ ਬਹੁਤੀ ਸਮੱਗਰੀ ਪਾਕਿਸਤਾਨ ਵਾਲੇ ਕਮਿਸ਼ਨ ਦੀ ਆਉਂਦੀ ਹੈ। ਉਸ ਦਾ ਸਿਲੇਬਸ ਵੱਖਰਾ ਹੈ, ਇਸ ਲਈ ਤਿਆਰੀ ਵਿੱਚ ਨਾ ਵਰਤੋ। <b>“PPSC Patiala”</b> ਜਾਂ <b>“Punjab PCS”</b> ਲਿਖ ਕੇ ਲੱਭੋ।</p>
+<h2>ਫਾਰਮ ਭਰਨ ਦਾ ਸਹੀ ਰਾਹ</h2>
+<ol>
+<li><b>ppsc.gov.in</b> ਆਪ ਟਾਈਪ ਕਰੋ। ਵਟਸਐਪ ਜਾਂ ਟੈਲੀਗ੍ਰਾਮ ਦੇ ਲਿੰਕ ਤੋਂ ਨਾ ਜਾਓ।</li>
+<li>ਆਪਣੀ ਅਸਾਮੀ ਦਾ ਇਸ਼ਤਿਹਾਰ ਖੋਲ੍ਹੋ ਅਤੇ ਉਮਰ, ਯੋਗਤਾ ਤੇ ਪੰਜਾਬੀ ਦੀ ਸ਼ਰਤ ਪੜ੍ਹੋ।</li>
+<li>ਫਾਰਮ ਕਮਿਸ਼ਨ ਦੀ ਸਾਈਟ ਦੇ ਲਿੰਕ ਤੋਂ ਹੀ ਖੋਲ੍ਹੋ।</li>
+<li>ਫਾਰਮ ਅਤੇ ਫ਼ੀਸ ਦੀ ਰਸੀਦ ਦੋਵੇਂ ਸੰਭਾਲੋ।</li>
+</ol>
+<p class="note">ਕਮਿਸ਼ਨ ਨੇ ਆਪ ਵੀ ਨਵੰਬਰ 2025 ਵਿੱਚ ਜਾਅਲੀ ਵੈੱਬਸਾਈਟਾਂ ਅਤੇ ਸੋਸ਼ਲ ਮੀਡੀਆ ਪੰਨਿਆਂ ਬਾਰੇ ਜਨਤਕ ਨੋਟਿਸ ਜਾਰੀ ਕੀਤਾ ਸੀ (<a href="https://x.com/ppscpunjab/status/1988210898633474525">PPSC ਦੀ ਪੋਸਟ</a>)।</p>
+<h2>ਅਗਲਾ ਕਦਮ</h2>
+<ul>
+<li><a href="@/ppsc-senior-assistant-exam-2027.html">PPSC ਸੀਨੀਅਰ ਸਹਾਇਕ ਪ੍ਰੀਖਿਆ 2027</a></li>
+<li><a href="@/news/psssb-vs-ppsc-difference.html">PSSSB ਅਤੇ PPSC ਵਿੱਚ ਫ਼ਰਕ</a></li>
+<li><a href="@/punjab-gk-mock-test.html">ਪੰਜਾਬ GK ਮੌਕ ਟੈਸਟ</a></li>
+</ul>
+=====
+slug: punjab-teacher-recruitment-official-website
+title: Punjab Master Cadre 5051 Official Website: erd.punjab.gov.in ਅਤੇ PSTET ਲਿੰਕ
+description: ਪੰਜਾਬ ਮਾਸਟਰ ਕਾਡਰ 5,051 ਅਸਾਮੀਆਂ ਦੀ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ erd.punjab.gov.in ਹੈ। ਵੇਰਵੇ ਵਾਲਾ ਇਸ਼ਤਿਹਾਰ 31 ਦਸੰਬਰ 2026 ਨੂੰ ਦੱਸਿਆ ਗਿਆ ਹੈ। PSTET ਦੇ ਸਹੀ ਲਿੰਕ ਵੀ ਵੇਖੋ।
+h1: ਅਧਿਆਪਕ ਭਰਤੀ ਅਤੇ PSTET: ਕਿਹੜੀ ਵੈੱਬਸਾਈਟ ਅਧਿਕਾਰਤ ਹੈ
+lede: ਪੰਜਾਬ ਦੇ ਸਰਕਾਰੀ ਸਕੂਲਾਂ ਦੀ ਅਧਿਆਪਕ ਭਰਤੀ erd.punjab.gov.in ਉੱਤੇ ਆਉਂਦੀ ਹੈ। PSTET ਇੱਕ ਵੱਖਰੀ ਯੋਗਤਾ ਪ੍ਰੀਖਿਆ ਹੈ ਜਿਸ ਦੀ ਸਾਈਟ ਵੀ ਵੱਖਰੀ ਹੈ।
+date: 2026-12-26
+section: links
+card: ਅਧਿਆਪਕ ਭਰਤੀ ਅਤੇ PSTET
+sub: ਮਾਸਟਰ ਕਾਡਰ 5,051 ਅਸਾਮੀਆਂ, ERD ਅਤੇ PSTET ਦੇ ਲਿੰਕ
+faq: ਮਾਸਟਰ ਕਾਡਰ 5051 ਦਾ ਫਾਰਮ ਖੁੱਲ੍ਹ ਗਿਆ ਹੈ? || 26 ਦਸੰਬਰ 2026 ਤੱਕ ਨਹੀਂ। ਭਰਤੀ ਖ਼ਬਰਾਂ ਅਨੁਸਾਰ 24 ਦਸੰਬਰ ਨੂੰ ਛੋਟਾ ਨੋਟਿਸ ਆਇਆ ਅਤੇ ਵੇਰਵੇ ਵਾਲਾ ਇਸ਼ਤਿਹਾਰ 31 ਦਸੰਬਰ 2026 ਨੂੰ ਆਉਣਾ ਹੈ। ਉਸ ਤੋਂ ਪਹਿਲਾਂ ਫਾਰਮ ਜਾਂ ਫ਼ੀਸ ਮੰਗਣ ਵਾਲੇ ਲਿੰਕ ਉੱਤੇ ਯਕੀਨ ਨਾ ਕਰੋ।
+faq: ਕੀ PSTET ਪਾਸ ਕਰਨ ਨਾਲ ਨੌਕਰੀ ਮਿਲ ਜਾਂਦੀ ਹੈ? || ਨਹੀਂ। PSTET ਸਿਰਫ਼ ਯੋਗਤਾ ਹੈ। ਨੌਕਰੀ ਲਈ ERD ਦੀ ਭਰਤੀ ਵਿੱਚ ਵੱਖਰਾ ਫਾਰਮ ਭਰਨਾ ਪੈਂਦਾ ਹੈ।
+---
+[links]
+https://erd.punjab.gov.in/ | ਸਿੱਖਿਆ ਭਰਤੀ ਡਾਇਰੈਕਟੋਰੇਟ (ERD) | ਮਾਸਟਰ, ਲੈਕਚਰਾਰ ਅਤੇ ਹੋਰ ਅਧਿਆਪਕ ਭਰਤੀਆਂ
+https://pstet.pseb.ac.in/ | PSTET ਪੋਰਟਲ (PSEB) | ਪਿਛਲੀਆਂ PSTET ਪ੍ਰੀਖਿਆਵਾਂ ਦਾ ਲੌਗਇਨ ਅਤੇ ਨਤੀਜਾ
+[/links]
+<h2>ਮਾਸਟਰ ਕਾਡਰ 2026: ਹੁਣ ਤੱਕ ਕੀ ਪਤਾ ਹੈ</h2>
+[table: ਗੱਲ | ਵੇਰਵਾ]
+ਕੁੱਲ ਅਸਾਮੀਆਂ | 5,051 (ਮਾਸਟਰ ਕਾਡਰ 4,501 ਅਤੇ ਸਪੈਸ਼ਲ ਐਜੂਕੇਟਰ 550)
+ਵੱਡੇ ਵਿਸ਼ੇ | ਸਮਾਜਿਕ ਸਿੱਖਿਆ 1,293, ਸਾਇੰਸ 783, ਗਣਿਤ 721, ਪੰਜਾਬੀ 627, ਅੰਗਰੇਜ਼ੀ 524
+ਹੋਰ ਵਿਸ਼ੇ | ਸਰੀਰਕ ਸਿੱਖਿਆ 364, ਹਿੰਦੀ 153, ਸੰਸਕ੍ਰਿਤ 23, ਹੋਮ ਸਾਇੰਸ 10, ਸੰਗੀਤ 3
+ਵੇਰਵੇ ਵਾਲਾ ਇਸ਼ਤਿਹਾਰ | 31 ਦਸੰਬਰ 2026 (ਦੱਸੀ ਗਈ ਮਿਤੀ)
+ਅਰਜ਼ੀ ਦੀਆਂ ਮਿਤੀਆਂ | ਅਜੇ ਐਲਾਨ ਨਹੀਂ
+[/table]
+<p class="note">ਇਹ ਅੰਕੜੇ ਭਰਤੀ ਖ਼ਬਰਾਂ (<a href="https://allexamreview.com/punjab-master-cadre-recruitment-2026/">1</a>, <a href="https://helloscholar.in/punjab-master-cadre-recruitment-2026/">2</a>) ਤੋਂ ਹਨ। ਅਸੀਂ ਅਧਿਕਾਰਤ PDF ਆਪ ਨਹੀਂ ਖੋਲ੍ਹ ਸਕੇ, ਇਸ ਲਈ ਪੱਕਾ ਵੇਰਵਾ erd.punjab.gov.in ਤੋਂ ਪੜ੍ਹੋ।</p>
+<h2>31 ਦਸੰਬਰ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਤਿਆਰ ਕਰੀਏ</h2>
+<ul>
+<li>ਗ੍ਰੈਜੂਏਸ਼ਨ ਅਤੇ B.Ed ਦੇ ਸਰਟੀਫਿਕੇਟ, ਅਤੇ PSTET ਦਾ ਸਰਟੀਫਿਕੇਟ।</li>
+<li>ਜਾਤੀ ਜਾਂ EWS ਸਰਟੀਫਿਕੇਟ, ਜੇ ਰਾਖਵਾਂਕਰਨ ਲੈਣਾ ਹੈ। ਬਣਵਾਉਣ ਵਿੱਚ ਦਿਨ ਲੱਗਦੇ ਹਨ: <a href="page:punjab-certificate-official-portal">ਕਿੱਥੇ ਅਪਲਾਈ ਕਰੀਏ</a>।</li>
+<li>ਚਾਲੂ ਮੋਬਾਈਲ ਨੰਬਰ ਅਤੇ ਈਮੇਲ, ਫ਼ੋਟੋ ਅਤੇ ਦਸਤਖ਼ਤ ਦੀ ਸਾਫ਼ ਸਕੈਨ।</li>
+<li>ਅਸਲ ਸ਼ਰਤਾਂ ਇਸ਼ਤਿਹਾਰ ਤੈਅ ਕਰੇਗਾ, ਇਸ ਲਈ PDF ਆਉਣ ਤੇ ਸੂਚੀ ਮੁੜ ਮਿਲਾਓ।</li>
+</ul>
+<h2>PSTET ਦੀ ਸਾਈਟ ਬਾਰੇ ਉਲਝਣ</h2>
+<p>PSTET ਲਈ ਹਰ ਵਾਰ ਇੱਕੋ ਪਤਾ ਨਹੀਂ ਰਿਹਾ। ਪੁਰਾਣੀਆਂ ਪ੍ਰੀਖਿਆਵਾਂ <b>pstet.pseb.ac.in</b> ਉੱਤੇ ਹਨ। 15 ਮਾਰਚ 2026 ਵਾਲੀ ਪ੍ਰੀਖਿਆ ਲਈ ਕਈ ਖ਼ਬਰ ਸਾਈਟਾਂ ਨੇ <b>pstet2025.org</b> ਨੂੰ ਅਧਿਕਾਰਤ ਦੱਸਿਆ, ਪਰ ਉਹ ਪਤਾ ਸਰਕਾਰੀ ਡੋਮੇਨ ਉੱਤੇ ਨਹੀਂ ਹੈ ਅਤੇ ਸਾਨੂੰ ਬੋਰਡ ਦਾ ਆਪਣਾ ਨੋਟਿਸ ਨਹੀਂ ਮਿਲਿਆ।</p>
+<ol>
+<li>ਅਗਲੀ PSTET ਲਈ ਪਹਿਲਾਂ <a href="https://www.pseb.ac.in/">pseb.ac.in</a> ਦਾ ਨੋਟਿਸ ਵੇਖੋ।</li>
+<li>ਉਸ ਨੋਟਿਸ ਵਿੱਚ ਜੋ ਪਤਾ ਲਿਖਿਆ ਹੈ, ਸਿਰਫ਼ ਉਸੇ ਉੱਤੇ ਫਾਰਮ ਅਤੇ ਫ਼ੀਸ ਭਰੋ।</li>
+<li>pstet ਨਾਂ ਵਾਲੀਆਂ ਹੋਰ ਸਾਈਟਾਂ ਵੀ ਹਨ ਜੋ ਸਿਰਫ਼ ਖ਼ਬਰਾਂ ਜਾਂ ਕੋਚਿੰਗ ਦੀਆਂ ਹਨ।</li>
+</ol>
+<p>ਹੋਰ ਪੜ੍ਹੋ: <a href="@/news/pstet-certificate-validity-lifetime.html">PSTET ਸਰਟੀਫਿਕੇਟ ਦੀ ਵੈਧਤਾ</a>, <a href="@/punjabi-grammar-mock-test.html">ਪੰਜਾਬੀ ਵਿਆਕਰਣ ਟੈਸਟ</a>।</p>
+=====
+slug: pspcl-official-website
+title: PSPCL Official Website: Clerk 450 Posts Apply Link, Lineman ਅਤੇ Bill Payment
+description: PSPCL ਦੀ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ pspcl.in ਹੈ। ਕਲਰਕ 450 ਅਸਾਮੀਆਂ (CRA 319/2026) ਦੇ ਫਾਰਮ 29 ਦਸੰਬਰ 2026 ਤੋਂ। ਭਰਤੀ, ਬਿਜਲੀ ਬਿੱਲ ਅਤੇ ਸ਼ਿਕਾਇਤ ਦੇ ਸਹੀ ਲਿੰਕ।
+h1: PSPCL ਦੀ ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ: ਭਰਤੀ, ਬਿੱਲ ਅਤੇ ਸ਼ਿਕਾਇਤ
+lede: ਬਿਜਲੀ ਨਿਗਮ ਦੀ ਮੁੱਖ ਸਾਈਟ pspcl.in ਹੈ। 450 ਕਲਰਕਾਂ ਦੇ ਫਾਰਮ 29 ਦਸੰਬਰ 2026 ਤੋਂ ਖੁੱਲ੍ਹਣੇ ਹਨ, ਇਸ ਲਈ ਸਹੀ ਪਤਾ ਹੁਣੇ ਨੋਟ ਕਰ ਲਓ।
+date: 2026-12-26
+section: links
+card: PSPCL: ਭਰਤੀ ਅਤੇ ਬਿੱਲ
+sub: ਕਲਰਕ 450 ਅਸਾਮੀਆਂ, ਲਾਈਨਮੈਨ ਅਤੇ ਬਿਜਲੀ ਬਿੱਲ ਦੇ ਲਿੰਕ
+faq: PSPCL ਕਲਰਕ ਦਾ ਫਾਰਮ ਕਦੋਂ ਤੋਂ ਕਦੋਂ ਤੱਕ ਹੈ? || ਭਰਤੀ ਖ਼ਬਰਾਂ ਅਨੁਸਾਰ 29 ਦਸੰਬਰ 2026 ਤੋਂ 18 ਜਨਵਰੀ 2027 ਤੱਕ, ਅਤੇ ਫ਼ੀਸ 23 ਜਨਵਰੀ 2027 ਤੱਕ। ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਮਿਤੀ pspcl.in ਉੱਤੇ ਮਿਲਾਓ।
+faq: ਬਿਜਲੀ ਬਾਰੇ ਸ਼ਿਕਾਇਤ ਦਾ ਨੰਬਰ ਕੀ ਹੈ? || 1912। ਈਮੇਲ 1912@pspcl.in ਹੈ।
+faq: PSPCL ਅਤੇ PSTCL ਇੱਕੋ ਹਨ? || ਨਹੀਂ। PSPCL ਬਿਜਲੀ ਬਣਾਉਂਦਾ ਅਤੇ ਵੰਡਦਾ ਹੈ, PSTCL ਟਰਾਂਸਮਿਸ਼ਨ ਦਾ ਕੰਮ ਕਰਦਾ ਹੈ। ਦੋਵੇਂ ਵੱਖਰੇ ਨਿਗਮ ਹਨ।
+---
+[links]
+https://www.pspcl.in/ | PSPCL ਮੁੱਖ ਵੈੱਬਸਾਈਟ | ਭਰਤੀ ਦੇ ਇਸ਼ਤਿਹਾਰ ਅਤੇ ਫਾਰਮ ਦਾ ਲਿੰਕ
+https://billpayment.pspcl.in/ | ਬਿਜਲੀ ਬਿੱਲ | ਬਿੱਲ ਵੇਖਣ ਅਤੇ ਭਰਨ ਲਈ
+https://grms.pspcl.in/ | ਸ਼ਿਕਾਇਤ ਪੋਰਟਲ | ਆਨਲਾਈਨ ਸ਼ਿਕਾਇਤ ਦਰਜ ਕਰਨ ਲਈ
+[/links]
+<h2>PSPCL ਕਲਰਕ ਭਰਤੀ 2026 (CRA 319/2026)</h2>
+[table: ਗੱਲ | ਵੇਰਵਾ]
+ਅਸਾਮੀਆਂ | 450 (439 ਨਵੀਆਂ ਅਤੇ 11 ਬੈਕਲਾਗ)
+ਆਨਲਾਈਨ ਫਾਰਮ | 29 ਦਸੰਬਰ 2026 ਤੋਂ 18 ਜਨਵਰੀ 2027
+ਫ਼ੀਸ ਦੀ ਆਖਰੀ ਮਿਤੀ | 23 ਜਨਵਰੀ 2027
+ਯੋਗਤਾ | ਗ੍ਰੈਜੂਏਸ਼ਨ, 120 ਘੰਟੇ ਦਾ ਕੰਪਿਊਟਰ ਕੋਰਸ ਜਾਂ ਬਰਾਬਰ, ਅਤੇ ਮੈਟ੍ਰਿਕ ਤੱਕ ਪੰਜਾਬੀ
+ਉਮਰ | 1 ਜਨਵਰੀ 2026 ਨੂੰ 18 ਤੋਂ 37 ਸਾਲ, ਰਾਖਵੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਨੂੰ ਛੋਟ
+ਫ਼ੀਸ (GST ਸਮੇਤ) | 1,416 ਰੁਪਏ; SC ਅਤੇ ਦਿਵਿਆਂਗ 885 ਰੁਪਏ
+ਟਾਈਪਿੰਗ | ਅੰਗਰੇਜ਼ੀ ਅਤੇ ਪੰਜਾਬੀ 30 ਸ਼ਬਦ ਪ੍ਰਤੀ ਮਿੰਟ, ਪ੍ਰੋਬੇਸ਼ਨ ਦੌਰਾਨ
+[/table]
+<p class="note">ਇਹ ਵੇਰਵਾ 23 ਦਸੰਬਰ 2026 ਦੇ ਇਸ਼ਤਿਹਾਰ ਬਾਰੇ ਭਰਤੀ ਖ਼ਬਰਾਂ (<a href="https://www.freejobalert.com/articles/pspcl-clerk-recruitment-2026-3093526">1</a>, <a href="https://helloscholar.in/pspcl-clerk-recruitment-2026/">2</a>) ਤੋਂ ਹੈ। PDF ਅਸੀਂ ਆਪ ਨਹੀਂ ਖੋਲ੍ਹ ਸਕੇ। ਫਾਰਮ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ <a href="https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf">PSPCL ਦਾ ਇਸ਼ਤਿਹਾਰ (PDF)</a> ਜ਼ਰੂਰ ਪੜ੍ਹੋ।</p>
+<h2>ਫਾਰਮ ਤੱਕ ਕਿਵੇਂ ਪਹੁੰਚੀਏ</h2>
+<ol>
+<li><b>pspcl.in</b> ਖੋਲ੍ਹੋ ਅਤੇ Recruitment ਭਾਗ ਵਿੱਚ ਜਾਓ।</li>
+<li>ਆਪਣਾ <b>CRA ਨੰਬਰ</b> ਲੱਭੋ। PSPCL ਹਰ ਭਰਤੀ ਨੂੰ CRA ਨੰਬਰ ਦਿੰਦਾ ਹੈ; ਕਲਰਕ ਲਈ CRA 319/2026।</li>
+<li>ਇਸ਼ਤਿਹਾਰ ਪੜ੍ਹੋ, ਫਿਰ ਉੱਥੇ ਦਿੱਤੇ Apply ਲਿੰਕ ਤੋਂ ਰਜਿਸਟਰ ਕਰੋ।</li>
+<li>ਫ਼ੀਸ ਭਰਨ ਤੋਂ ਬਾਅਦ ਅਰਜ਼ੀ ਦੀ ਸਥਿਤੀ ਮੁੜ ਵੇਖੋ ਅਤੇ ਪ੍ਰਿੰਟ ਸੰਭਾਲੋ।</li>
+</ol>
+<h2>ਬਿੱਲ ਭਰਨ ਵੇਲੇ ਸਾਵਧਾਨੀ</h2>
+<ul>
+<li>“ਅੱਜ ਰਾਤ ਬਿਜਲੀ ਕੱਟੀ ਜਾਵੇਗੀ” ਵਾਲੇ ਸੁਨੇਹੇ ਦੇ ਲਿੰਕ ਜਾਂ ਨੰਬਰ ਉੱਤੇ ਪੈਸੇ ਨਾ ਭੇਜੋ। ਪਹਿਲਾਂ 1912 ਤੋਂ ਪੁੱਛੋ।</li>
+<li>ਪਤੇ ਦਾ ਅੰਤ <b>pspcl.in</b> ਹੋਵੇ, ਜਿਵੇਂ billpayment.pspcl.in।</li>
+</ul>
+<p>ਹੋਰ: <a href="@/pspcl-lineman-apprentice-2026.html">PSPCL ਲਾਈਨਮੈਨ ਅਪ੍ਰੈਂਟਿਸ (29 ਦਸੰਬਰ ਤੱਕ)</a>, <a href="@/punjabi-typing-test-online.html">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਟੈਸਟ</a>, <a href="page:age-calculator">ਉਮਰ ਕੈਲਕੁਲੇਟਰ</a>।</p>
+=====
+slug: punjab-scholarship-official-portal
+title: Punjab Scholarship Portal Official Link: ਅੰਬੇਡਕਰ ਪੋਰਟਲ ਜਾਂ NSP? ਆਖਰੀ ਮਿਤੀ
+description: ਪੰਜਾਬ SC ਪੋਸਟ-ਮੈਟ੍ਰਿਕ ਵਜ਼ੀਫ਼ੇ ਦਾ ਪੋਰਟਲ scholarships.punjab.gov.in ਹੈ ਅਤੇ 2026-27 ਦੀ ਆਖਰੀ ਮਿਤੀ 31 ਜਨਵਰੀ 2027 ਹੈ। ਕੇਂਦਰੀ ਸਕੀਮਾਂ scholarships.gov.in ਉੱਤੇ ਹਨ।
+h1: ਵਜ਼ੀਫ਼ੇ ਦਾ ਸਹੀ ਪੋਰਟਲ: ਪੰਜਾਬ ਵਾਲਾ ਜਾਂ ਕੇਂਦਰ ਵਾਲਾ
+lede: ਵਜ਼ੀਫ਼ੇ ਦੇ ਦੋ ਸਰਕਾਰੀ ਪੋਰਟਲ ਹਨ ਅਤੇ ਦੋਹਾਂ ਦੇ ਪਤੇ ਮਿਲਦੇ-ਜੁਲਦੇ ਹਨ। ਗਲਤ ਪੋਰਟਲ ਉੱਤੇ ਤੁਹਾਡੀ ਸਕੀਮ ਨਹੀਂ ਦਿਸੇਗੀ, ਇਸ ਲਈ ਪਹਿਲਾਂ ਇਹ ਤੈਅ ਕਰੋ।
+date: 2026-12-26
+section: links
+card: ਵਜ਼ੀਫ਼ੇ ਦਾ ਪੋਰਟਲ
+sub: ਅੰਬੇਡਕਰ ਪੋਰਟਲ ਅਤੇ NSP ਦਾ ਫ਼ਰਕ, ਆਖਰੀ ਮਿਤੀ 31 ਜਨਵਰੀ
+faq: ਪੰਜਾਬ ਪੋਸਟ-ਮੈਟ੍ਰਿਕ ਵਜ਼ੀਫ਼ੇ ਦੀ ਆਖਰੀ ਮਿਤੀ ਕੀ ਹੈ? || ਸਮਾਜਿਕ ਨਿਆਂ ਮੰਤਰੀ ਡਾ. ਬਲਜੀਤ ਕੌਰ ਦੇ ਬਿਆਨ ਅਨੁਸਾਰ 2026-27 ਲਈ 31 ਜਨਵਰੀ 2027।
+faq: ਕੀ ਵਜ਼ੀਫ਼ੇ ਦਾ ਫਾਰਮ ਭਰਨ ਦੀ ਫ਼ੀਸ ਲੱਗਦੀ ਹੈ? || ਪੋਰਟਲ ਉੱਤੇ ਫਾਰਮ ਆਪ ਭਰੋ। ਜੋ ਵਿਅਕਤੀ ਵਜ਼ੀਫ਼ਾ “ਪਾਸ ਕਰਵਾਉਣ” ਲਈ ਪੈਸੇ ਮੰਗੇ, ਉਸ ਤੋਂ ਬਚੋ।
+---
+[links]
+https://scholarships.punjab.gov.in/ | ਡਾ. ਅੰਬੇਡਕਰ ਸਕਾਲਰਸ਼ਿਪ ਪੋਰਟਲ | ਪੰਜਾਬ ਸਰਕਾਰ: SC ਪੋਸਟ-ਮੈਟ੍ਰਿਕ ਸਕੀਮ
+https://scholarships.gov.in/ | National Scholarship Portal (NSP) | ਭਾਰਤ ਸਰਕਾਰ: NMMS ਅਤੇ ਕੇਂਦਰੀ ਸਕੀਮਾਂ
+[/links]
+<h2>ਤੁਹਾਡੇ ਲਈ ਕਿਹੜਾ</h2>
+[table: ਤੁਸੀਂ ਕੌਣ ਹੋ | ਪੋਰਟਲ]
+ਪੰਜਾਬ ਦੇ SC ਵਿਦਿਆਰਥੀ, 11ਵੀਂ ਜਾਂ ਉਸ ਤੋਂ ਉੱਪਰ | scholarships.punjab.gov.in
+NMMS ਲਈ ਚੁਣੇ ਗਏ ਵਿਦਿਆਰਥੀ | scholarships.gov.in
+ਕਾਲਜ ਦੀ ਕੇਂਦਰੀ ਮੈਰਿਟ ਸਕੀਮ | scholarships.gov.in
+ਪੱਕਾ ਨਹੀਂ ਪਤਾ | ਕਾਲਜ ਦੇ ਨੋਡਲ ਅਫ਼ਸਰ ਤੋਂ ਸਕੀਮ ਦਾ ਨਾਂ ਪੁੱਛੋ, ਫਿਰ ਪੋਰਟਲ ਖੋਲ੍ਹੋ
+[/table]
+<h2>ਪੰਜਾਬ ਪੋਸਟ-ਮੈਟ੍ਰਿਕ 2026-27 ਦੀਆਂ ਮਿਤੀਆਂ</h2>
+[table: ਕੰਮ | ਮਿਤੀ]
+ਪੋਰਟਲ ਖੁੱਲ੍ਹਿਆ | 1 ਜੁਲਾਈ 2026
+ਵਿਦਿਆਰਥੀ ਦੀ ਅਰਜ਼ੀ | 31 ਜਨਵਰੀ 2027 ਤੱਕ
+ਅਧੂਰੀ ਅਰਜ਼ੀ ਦੀ ਸੋਧ ਅਤੇ ਕਾਲਜ ਦੀ ਤਸਦੀਕ | 22 ਫ਼ਰਵਰੀ 2027 ਤੱਕ
+ਵਿਭਾਗ ਪੱਧਰ ਦੀ ਤਸਦੀਕ | 10 ਮਾਰਚ 2027 ਤੱਕ
+[/table]
+<p class="note">ਸਰੋਤ: ਮੰਤਰੀ ਦਾ 7 ਦਸੰਬਰ ਦਾ ਬਿਆਨ (<a href="https://brightpunjabexpress.com/no-eligible-sc-student-should-be-deprived-of-higher-education-opportunity-last-date-to-apply-for-post-matric-scholarship-is-january-31-2027-dr-baljit-kaur/">Bright Punjab Express</a>, <a href="https://patialapolitics.com/79688/">Patiala Politics</a>)। ਪਹਿਲਾਂ 15 ਨਵੰਬਰ 2026 ਦੀ ਮਿਤੀ ਦੱਸੀ ਗਈ ਸੀ, ਇਸ ਲਈ ਕਈ ਸਾਈਟਾਂ ਉੱਤੇ ਪੁਰਾਣੀ ਮਿਤੀ ਹੀ ਲਿਖੀ ਹੈ।</p>
+<h2>ਫਾਰਮ ਭਰਨ ਦੇ ਕਦਮ</h2>
+<ol>
+<li>ਪੋਰਟਲ ਉੱਤੇ <b>Student</b> ਵਾਲੇ ਭਾਗ ਵਿੱਚ ਨਵੀਂ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਜਾਂ ਲੌਗਇਨ ਕਰੋ।</li>
+<li>ਨਾਂ, ਜਨਮ ਮਿਤੀ ਅਤੇ ਬੈਂਕ ਖਾਤਾ ਆਧਾਰ ਅਨੁਸਾਰ ਭਰੋ।</li>
+<li>ਆਪਣੀ ਸੰਸਥਾ ਅਤੇ ਕੋਰਸ ਧਿਆਨ ਨਾਲ ਚੁਣੋ। ਗਲਤ ਕਾਲਜ ਚੁਣਨ ਨਾਲ ਤਸਦੀਕ ਰੁਕ ਜਾਂਦੀ ਹੈ।</li>
+<li>ਫਾਰਮ ਜਮ੍ਹਾਂ ਕਰੋ, ਪ੍ਰਿੰਟ ਲਓ ਅਤੇ ਕਾਲਜ ਤੋਂ ਤਸਦੀਕ ਬਾਰੇ ਪੁੱਛੋ।</li>
+</ol>
+<p>ਯੋਗਤਾ, ਆਮਦਨ ਦੀ ਹੱਦ ਅਤੇ ਕਾਗ਼ਜ਼ਾਂ ਦੀ ਸੂਚੀ: <a href="page:punjab-scholarships">ਪੰਜਾਬ ਦੇ ਵਜ਼ੀਫ਼ੇ 2026-27</a>। ਆਮਦਨ ਜਾਂ ਜਾਤੀ ਸਰਟੀਫਿਕੇਟ ਨਹੀਂ ਹੈ? <a href="page:punjab-certificate-official-portal">ਇੱਥੋਂ ਬਣਵਾਓ</a>।</p>
+=====
+slug: punjab-certificate-official-portal
+title: Caste, Income, Residence Certificate Punjab: ਅਪਲਾਈ ਕਰਨ ਦਾ ਸਰਕਾਰੀ ਪੋਰਟਲ
+description: ਪੰਜਾਬ ਵਿੱਚ ਜਾਤੀ, ਆਮਦਨ ਅਤੇ ਰਿਹਾਇਸ਼ ਸਰਟੀਫਿਕੇਟ connect.punjab.gov.in, ਸੇਵਾ ਕੇਂਦਰ ਜਾਂ 1076 ਰਾਹੀਂ ਬਣਦੇ ਹਨ। ਫ਼ੀਸ, ਦਿਨ, ਦਸਤਾਵੇਜ਼ ਅਤੇ ਸਹੀ ਲਿੰਕ।
+h1: ਜਾਤੀ, ਆਮਦਨ ਅਤੇ ਰਿਹਾਇਸ਼ ਸਰਟੀਫਿਕੇਟ: ਕਿਹੜੇ ਸਰਕਾਰੀ ਪੋਰਟਲ ਤੋਂ
+lede: ਭਰਤੀ, ਦਾਖ਼ਲੇ ਅਤੇ ਵਜ਼ੀਫ਼ੇ ਲਈ ਇਹ ਤਿੰਨ ਸਰਟੀਫਿਕੇਟ ਸਭ ਤੋਂ ਵੱਧ ਮੰਗੇ ਜਾਂਦੇ ਹਨ। ਪੰਜਾਬ ਸਰਕਾਰ ਦੇ ਮਿਲਦੇ-ਜੁਲਦੇ ਕਈ ਪੋਰਟਲ ਹਨ, ਇਸ ਲਈ ਇੱਥੇ ਵੇਖੋ ਕਿ ਅਰਜ਼ੀ ਕਿੱਥੇ ਦੇਣੀ ਹੈ।
+date: 2026-12-26
+section: links
+card: ਜਾਤੀ, ਆਮਦਨ, ਰਿਹਾਇਸ਼ ਸਰਟੀਫਿਕੇਟ
+sub: ਸਰਕਾਰੀ ਪੋਰਟਲ, ਫ਼ੀਸ, ਦਿਨ ਅਤੇ ਕਾਗ਼ਜ਼
+faq: ਘਰ ਬੈਠੇ ਸਰਟੀਫਿਕੇਟ ਬਣ ਸਕਦਾ ਹੈ? || ਹਾਂ। connect.punjab.gov.in ਉੱਤੇ ਆਨਲਾਈਨ ਅਪਲਾਈ ਕਰੋ, ਜਾਂ 1076 ਉੱਤੇ ਫ਼ੋਨ ਕਰਕੇ ਘਰ ਆ ਕੇ ਸੇਵਾ ਦੇਣ ਵਾਲੀ ਸਹੂਲਤ ਬੁੱਕ ਕਰੋ।
+faq: ਕੀ ਫਾਰਮ ਖ਼ਰੀਦਣਾ ਪੈਂਦਾ ਹੈ? || ਪੰਜਾਬ ਸਰਕਾਰ ਦੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਰਿਹਾਇਸ਼ ਅਤੇ ਆਮਦਨ ਸਰਟੀਫਿਕੇਟ ਲਈ ਕਿਸੇ ਵੱਖਰੇ ਫਾਰਮ ਦੀ ਲੋੜ ਨਹੀਂ।
+---
+[links]
+https://connect.punjab.gov.in/ | Connect Punjab | ਸਰਟੀਫਿਕੇਟ ਲਈ ਆਨਲਾਈਨ ਅਰਜ਼ੀ ਇੱਥੇ
+https://esewa.punjab.gov.in/ | E-Sewa Punjab | ਸੇਵਾ ਕੇਂਦਰ ਦੀ ਅਰਜ਼ੀ ਦੀ ਸਥਿਤੀ, ਸਰਟੀਫਿਕੇਟ ਡਾਊਨਲੋਡ ਅਤੇ ਪੜਤਾਲ
+[/links]
+<h2>ਫ਼ੀਸ ਅਤੇ ਦਿਨ</h2>
+[table: ਸਰਟੀਫਿਕੇਟ | ਫ਼ੀਸ | ਆਨਲਾਈਨ (Connect) | ਸੇਵਾ ਕੇਂਦਰ ਜਾਂ 1076]
+ਰਿਹਾਇਸ਼ (Residence) | 10 ਰੁਪਏ ਸਰਕਾਰੀ + 75 ਰੁਪਏ ਸੁਵਿਧਾ | 15 ਦਿਨ | 17 ਦਿਨ
+ਆਮਦਨ (Income) | 75 ਰੁਪਏ ਸੁਵਿਧਾ | 15 ਦਿਨ | 17 ਦਿਨ
+SC ਜਾਤੀ | 65 ਰੁਪਏ ਸੁਵਿਧਾ | 17 ਦਿਨ | 19 ਦਿਨ
+ਜਨਰਲ ਜਾਤੀ | 65 ਰੁਪਏ ਸੁਵਿਧਾ | 17 ਦਿਨ | 19 ਦਿਨ
+[/table]
+<p class="note">ਸਰੋਤ: punjab.gov.in ਦੀਆਂ PDF: <a href="https://punjab.gov.in/wp-content/uploads/2025/11/Punjab-Residence-Certificate.pdf">ਰਿਹਾਇਸ਼</a>, <a href="https://punjab.gov.in/wp-content/uploads/2025/09/Income-Certificate.pdf">ਆਮਦਨ</a>, <a href="https://punjab.gov.in/wp-content/uploads/2025/09/Caste-certificaate-SC.pdf">SC</a>, <a href="https://punjab.gov.in/wp-content/uploads/2025/09/General-Caste-Certificate.pdf">ਜਨਰਲ</a>। 1076 ਵਾਲੀ ਘਰ ਸੇਵਾ ਦਾ ਵੱਖਰਾ ਖ਼ਰਚਾ ਬੁਕਿੰਗ ਵੇਲੇ ਪੁੱਛ ਲਓ।</p>
+<h2>ਕਿਹੜੇ ਕਾਗ਼ਜ਼ ਲੱਗਦੇ ਹਨ</h2>
+<ul>
+<li><b>ਪਛਾਣ ਦਾ ਸਬੂਤ:</b> ਆਧਾਰ, ਵੋਟਰ ਕਾਰਡ, ਪਾਸਪੋਰਟ, ਡਰਾਈਵਿੰਗ ਲਾਇਸੈਂਸ ਜਾਂ PAN।</li>
+<li><b>ਪਤੇ ਦਾ ਸਬੂਤ:</b> ਆਧਾਰ, ਵੋਟਰ ਕਾਰਡ, ਪਾਸਪੋਰਟ ਜਾਂ ਸਰਕਾਰੀ ਪਤਾ ਸਰਟੀਫਿਕੇਟ।</li>
+<li><b>ਜਾਤੀ ਲਈ:</b> ਜਨਮ ਮਿਤੀ ਦਾ ਸਬੂਤ। SC ਲਈ ਪਿਤਾ, ਭਰਾ ਜਾਂ ਭੈਣ ਦਾ ਜਾਤੀ ਸਰਟੀਫਿਕੇਟ ਹੋਵੇ ਤਾਂ ਨਾਲ ਲਾਓ।</li>
+<li><b>ਆਮਦਨ ਲਈ:</b> ਫ਼ੋਟੋ, ਅਤੇ ਜੇ ਹੋਵੇ ਤਾਂ ITR, ਫ਼ਰਦ ਜਾਂ J-ਫਾਰਮ।</li>
+</ul>
+<h2>ਪੰਜਾਬ ਸਰਕਾਰ ਦੇ ਮਿਲਦੇ-ਜੁਲਦੇ ਪੋਰਟਲ</h2>
+[table: ਪੋਰਟਲ | ਕਿਸ ਕੰਮ ਲਈ]
+connect.punjab.gov.in | ਨਾਗਰਿਕ ਸੇਵਾਵਾਂ ਅਤੇ ਸਰਟੀਫਿਕੇਟ ਦੀ ਆਨਲਾਈਨ ਅਰਜ਼ੀ
+esewa.punjab.gov.in | ਸੇਵਾ ਕੇਂਦਰਾਂ ਦਾ ਪੋਰਟਲ: ਸਥਿਤੀ, ਡਾਊਨਲੋਡ, ਪੜਤਾਲ
+eservices.punjab.gov.in | PSSSB ਵਰਗੀਆਂ ਭਰਤੀਆਂ ਦੇ ਫਾਰਮ ਅਤੇ ਕੁਝ ਈ-ਸਰਟੀਫਿਕੇਟ
+digi.punjab.gov.in | ਨਵਾਂ DiGi Punjab ਪੋਰਟਲ, ਅਰਜ਼ੀ ਦੀ ਸਥਿਤੀ ਵੇਖਣ ਦਾ ਪੰਨਾ ਵੀ ਹੈ
+[/table]
+<p>ਚਾਰੇ ਪਤੇ <b>punjab.gov.in</b> ਉੱਤੇ ਮੁੱਕਦੇ ਹਨ, ਇਸ ਲਈ ਚਾਰੇ ਸਰਕਾਰੀ ਹਨ। ਸਥਿਤੀ ਉਸੇ ਪੋਰਟਲ ਉੱਤੇ ਪਹਿਲਾਂ ਵੇਖੋ ਜਿੱਥੇ ਅਰਜ਼ੀ ਦਿੱਤੀ ਸੀ।</p>
+<h2>ਭਰਤੀ ਵਾਲਿਆਂ ਲਈ ਸਲਾਹ</h2>
+<ul>
+<li>ਫਾਰਮ ਦੀ ਆਖਰੀ ਮਿਤੀ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਮਹੀਨਾ ਪਹਿਲਾਂ ਅਪਲਾਈ ਕਰੋ।</li>
+<li>ਇਸ਼ਤਿਹਾਰ ਵਿੱਚ ਵੇਖੋ ਕਿ ਸਰਟੀਫਿਕੇਟ ਕਿਸ ਮਿਤੀ ਤੋਂ ਬਾਅਦ ਦਾ ਮੰਗਿਆ ਹੈ।</li>
+<li>ਨਾਂ ਦੀ ਸਪੈਲਿੰਗ ਦਸਵੀਂ ਦੇ ਸਰਟੀਫਿਕੇਟ ਵਰਗੀ ਹੋਵੇ।</li>
+</ul>
+<p>ਪੂਰੀ ਸੂਚੀ: <a href="@/news/punjab-govt-job-documents-list.html">ਸਰਕਾਰੀ ਨੌਕਰੀ ਲਈ ਦਸਤਾਵੇਜ਼</a>।</p>
+=====
+slug: fake-website-check
+title: Fake Government Website ਕਿਵੇਂ ਪਛਾਣੀਏ: ਫਾਰਮ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ 7 ਜਾਂਚਾਂ
+description: ਜਾਅਲੀ ਸਰਕਾਰੀ ਵੈੱਬਸਾਈਟ ਅਤੇ ਜਾਅਲੀ ਭਰਤੀ ਪਛਾਣਨ ਦੇ 7 ਤਰੀਕੇ: ਡੋਮੇਨ ਪੜ੍ਹਨਾ, ਇਸ਼ਤਿਹਾਰ ਨੰਬਰ ਮਿਲਾਉਣਾ, ਫ਼ੀਸ ਦੀ ਜਾਂਚ, ਅਤੇ ਠੱਗੀ ਹੋਣ ਤੇ 1930 ਉੱਤੇ ਸ਼ਿਕਾਇਤ।
+h1: ਜਾਅਲੀ ਸਰਕਾਰੀ ਵੈੱਬਸਾਈਟ ਪਛਾਣਨ ਦੇ 7 ਤਰੀਕੇ
+lede: ਠੱਗ ਅਸਲੀ ਸਾਈਟ ਵਰਗਾ ਪੰਨਾ ਬਣਾ ਕੇ ਫ਼ੀਸ ਅਤੇ ਆਧਾਰ ਦੀ ਜਾਣਕਾਰੀ ਲੈ ਲੈਂਦੇ ਹਨ। ਫਾਰਮ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਦੋ ਮਿੰਟ ਲਾ ਕੇ ਇਹ ਸੱਤ ਗੱਲਾਂ ਵੇਖੋ।
+date: 2026-12-26
+section: links
+card: ਜਾਅਲੀ ਵੈੱਬਸਾਈਟ ਪਛਾਣੋ
+sub: ਫਾਰਮ ਅਤੇ ਫ਼ੀਸ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ 7 ਜਾਂਚਾਂ, ਅਤੇ 1930 ਹੈਲਪਲਾਈਨ
+faq: ਕੀ ਤਾਲੇ (https) ਦਾ ਨਿਸ਼ਾਨ ਹੋਣ ਨਾਲ ਸਾਈਟ ਅਸਲੀ ਹੁੰਦੀ ਹੈ? || ਨਹੀਂ। https ਦਾ ਮਤਲਬ ਸਿਰਫ਼ ਇਹ ਹੈ ਕਿ ਸੰਪਰਕ ਇਨਕ੍ਰਿਪਟਡ ਹੈ। ਜਾਅਲੀ ਸਾਈਟਾਂ ਉੱਤੇ ਵੀ ਤਾਲਾ ਹੋ ਸਕਦਾ ਹੈ।
+faq: ਪੈਸੇ ਚਲੇ ਗਏ ਤਾਂ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਕਰੀਏ? || ਤੁਰੰਤ 1930 ਉੱਤੇ ਫ਼ੋਨ ਕਰੋ ਅਤੇ ਆਪਣੇ ਬੈਂਕ ਨੂੰ ਦੱਸੋ। ਫਿਰ cybercrime.gov.in ਉੱਤੇ ਸ਼ਿਕਾਇਤ ਦਰਜ ਕਰੋ।
+faq: ਕੀ ਸਾਰੀਆਂ ਨਿੱਜੀ ਨੌਕਰੀ ਸਾਈਟਾਂ ਜਾਅਲੀ ਹਨ? || ਨਹੀਂ। ਖ਼ਬਰ ਪੜ੍ਹਨ ਲਈ ਉਹ ਠੀਕ ਹਨ। ਪਰ ਫਾਰਮ, ਫ਼ੀਸ, ਪਾਸਵਰਡ ਅਤੇ OTP ਸਿਰਫ਼ ਅਧਿਕਾਰਤ ਸਾਈਟ ਉੱਤੇ ਭਰੋ।
+---
+<h2>1. ਪਤਾ ਸੱਜੇ ਤੋਂ ਖੱਬੇ ਪੜ੍ਹੋ</h2>
+<p>ਪਹਿਲੀ <b>/</b> ਤੋਂ ਠੀਕ ਪਹਿਲਾਂ ਵਾਲਾ ਹਿੱਸਾ ਦੱਸਦਾ ਹੈ ਕਿ ਸਾਈਟ ਕਿਸ ਦੀ ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਕੁਝ ਵੀ ਲਿਖਿਆ ਜਾ ਸਕਦਾ ਹੈ।</p>
+[table: ਪਤਾ | ਨਤੀਜਾ | ਕਿਉਂ]
+sssb.punjab.gov.in/... | ਅਸਲੀ | punjab.gov.in ਉੱਤੇ ਮੁੱਕਦਾ ਹੈ
+sssb.punjab.gov.in.example.com/... | ਜਾਅਲੀ | ਅਸਲ ਮਾਲਕ example.com ਹੈ
+sssb-punjab-gov.example/... | ਜਾਅਲੀ | ਬਿੰਦੀ ਦੀ ਥਾਂ ਡੈਸ਼, ਅੰਤ ਵਿੱਚ .gov.in ਨਹੀਂ
+[/table]
+<p>ਉੱਪਰਲੇ ਜਾਅਲੀ ਪਤੇ ਸਿਰਫ਼ ਸਮਝਾਉਣ ਲਈ ਬਣਾਏ ਨਮੂਨੇ ਹਨ।</p>
+<h2>2. .gov.in ਅਤੇ .nic.in ਵੇਖੋ, ਪਰ ਅਪਵਾਦ ਵੀ ਜਾਣੋ</h2>
+<p>ਇਹ ਡੋਮੇਨ ਸਰਕਾਰੀ ਅਦਾਰਿਆਂ ਲਈ ਰਾਖਵੇਂ ਹਨ। ਪਰ pseb.ac.in, pspcl.in ਅਤੇ pgrkam.com ਵੀ ਅਧਿਕਾਰਤ ਹਨ। ਇਸ ਲਈ <a href="page:official-websites-punjab">ਅਧਿਕਾਰਤ ਸਾਈਟਾਂ ਦੀ ਸੂਚੀ</a> ਨਾਲ ਮਿਲਾਓ।</p>
+<h2>3. ਦੇਸ਼ ਵੇਖੋ</h2>
+<p>.pk ਉੱਤੇ ਮੁੱਕਦਾ ਪਤਾ ਪਾਕਿਸਤਾਨ ਦਾ ਹੈ। ਉਹ ਜਾਅਲੀ ਨਹੀਂ, ਪਰ ਸਾਡੇ ਪੰਜਾਬ ਦੀ ਭਰਤੀ ਨਹੀਂ। ਇਹ ਉਲਝਣ <a href="page:ppsc-official-website">PPSC</a> ਅਤੇ <a href="page:punjab-police-official-website">ਪੰਜਾਬ ਪੁਲਿਸ</a> ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ।</p>
+<h2>4. ਇਸ਼ਤਿਹਾਰ ਨੰਬਰ ਮਿਲਾਓ</h2>
+<p>ਅਸਲ ਭਰਤੀ ਦਾ ਨੰਬਰ ਹੁੰਦਾ ਹੈ, ਜਿਵੇਂ PSSSB ਦਾ “Advt. No.” ਜਾਂ PSPCL ਦਾ “CRA”। ਬੋਰਡ ਦੀ ਆਪਣੀ ਸਾਈਟ ਉੱਤੇ ਉਹੀ ਨੰਬਰ ਲੱਭੋ। ਉੱਥੇ ਨਹੀਂ ਹੈ ਤਾਂ ਫਾਰਮ ਨਾ ਭਰੋ।</p>
+<h2>5. ਫ਼ੀਸ ਕਿੱਥੇ ਜਾ ਰਹੀ ਹੈ</h2>
+<p>ਬੋਰਡ ਕਦੇ ਕਿਸੇ ਦੇ ਨਿੱਜੀ UPI ਨੰਬਰ ਜਾਂ QR ਕੋਡ ਉੱਤੇ ਫ਼ੀਸ ਨਹੀਂ ਮੰਗਦਾ। ਭੁਗਤਾਨ ਅਰਜ਼ੀ ਦੇ ਅੰਦਰੋਂ ਹੁੰਦਾ ਹੈ ਅਤੇ ਰਸੀਦ ਮਿਲਦੀ ਹੈ।</p>
+<h2>6. ਵਾਅਦਾ ਅਤੇ ਕਾਹਲੀ</h2>
+<p>“ਬਿਨਾਂ ਪ੍ਰੀਖਿਆ ਸਿੱਧੀ ਭਰਤੀ”, “ਅੱਜ ਆਖਰੀ ਮੌਕਾ”, “ਪੱਕੀ ਨੌਕਰੀ” ਠੱਗੀ ਦੀਆਂ ਆਮ ਨਿਸ਼ਾਨੀਆਂ ਹਨ। ਜੂਨ 2025 ਵਿੱਚ <a href="https://www.ptcnews.tv/punjab-2/fake-recruitment-alert-punjab-school-education-board-warns-public-of-fraudulent-hiring-notice-circulating-online-4410536">PSEB ਦੇ ਨਾਂ ਉੱਤੇ ਅਜਿਹੀ ਹੀ ਜਾਅਲੀ “ਸਿੱਧੀ ਭਰਤੀ”</a> ਫੈਲੀ ਸੀ।</p>
+<h2>7. ਲਿੰਕ ਕਿੱਥੋਂ ਆਇਆ</h2>
+<p>ਵਟਸਐਪ, ਟੈਲੀਗ੍ਰਾਮ ਜਾਂ SMS ਵਾਲਾ ਲਿੰਕ ਦਬਾਉਣ ਦੀ ਥਾਂ ਪਤਾ ਆਪ ਟਾਈਪ ਕਰੋ। Google ਵਿੱਚ “Sponsored” ਲਿਖੇ ਨਤੀਜੇ ਇਸ਼ਤਿਹਾਰ ਹੁੰਦੇ ਹਨ, ਉਨ੍ਹਾਂ ਉੱਤੇ ਵੀ ਪਤਾ ਪੜ੍ਹੋ।</p>
+<h2>ਠੱਗੀ ਹੋ ਗਈ ਹੈ ਤਾਂ</h2>
+[links]
+https://cybercrime.gov.in/ | ਰਾਸ਼ਟਰੀ ਸਾਈਬਰ ਕ੍ਰਾਈਮ ਪੋਰਟਲ | ਆਨਲਾਈਨ ਸ਼ਿਕਾਇਤ ਅਤੇ ਸ਼ੱਕੀ ਵੈੱਬਸਾਈਟ ਦੀ ਰਿਪੋਰਟ
+[/links]
+<ol>
+<li>ਤੁਰੰਤ <b>1930</b> ਉੱਤੇ ਫ਼ੋਨ ਕਰੋ। ਜਿੰਨੀ ਜਲਦੀ ਦੱਸੋਗੇ, ਪੈਸੇ ਰੁਕਣ ਦੀ ਸੰਭਾਵਨਾ ਓਨੀ ਵੱਧ।</li>
+<li>ਬੈਂਕ ਨੂੰ ਕਹਿ ਕੇ ਕਾਰਡ ਜਾਂ UPI ਬੰਦ ਕਰਵਾਓ।</li>
+<li>ਸਕਰੀਨਸ਼ਾਟ, ਪਤਾ, ਫ਼ੋਨ ਨੰਬਰ ਅਤੇ ਟ੍ਰਾਂਜ਼ੈਕਸ਼ਨ ਨੰਬਰ ਸੰਭਾਲੋ।</li>
+<li>ਜਿਹੜਾ ਪਾਸਵਰਡ ਉੱਥੇ ਭਰਿਆ ਸੀ, ਹਰ ਥਾਂ ਬਦਲੋ।</li>
+</ol>
+<p class="note">ਸਰੋਤ: ਗ੍ਰਹਿ ਮੰਤਰਾਲੇ ਦੀ ਸਲਾਹ (<a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2122832">PIB, 19 ਅਪ੍ਰੈਲ 2025</a>)। PSSSB ਦੀ ਆਪਣੀ ਚੇਤਾਵਨੀ: <a href="@/news/psssb-fraud-calls-advisory.html">ਜਾਅਲੀ ਕਾਲਾਂ ਤੋਂ ਬਚੋ</a>।</p>

@@ -550,6 +550,13 @@ body.exam-lock{overflow:hidden}
 .s-cards a:hover{border-color:var(--accent)}
 .s-cards b{color:var(--accent);font-size:1.05rem;line-height:1.35}
 .s-cards span{color:var(--muted);font-size:.9rem;line-height:1.45}
+/* official website buttons (students/official links guides) */
+.s-links{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:10px;margin:12px 0}
+.s-links a{display:flex;flex-direction:column;gap:3px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:12px 15px;color:var(--ink);text-decoration:none}
+.s-links a:hover{border-color:var(--accent);background:var(--accent-soft)}
+.s-links b{font-size:1.05rem;line-height:1.35}
+.s-links .s-host{color:var(--accent);font-weight:700;font-size:.95rem;text-decoration:underline;overflow-wrap:anywhere}
+.s-links span{color:var(--muted);font-size:.9rem;line-height:1.45}
 .crumbs{font-size:.88rem;color:var(--muted)}
 .s-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.9rem}
 .s-meta .muted{margin-right:auto}
