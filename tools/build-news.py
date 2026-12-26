@@ -191,8 +191,7 @@ def head(title, desc, url, ld, og_type='article', archived=False):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Gurmukhi:wght@400;700;800&family=Noto+Serif:wght@400;700;800&family=Noto+Sans+Gurmukhi:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="news.css">
 <script>try{{var t=(JSON.parse(localStorage.getItem('akhar.v1'))||{{}}).settings;t=t&&t.theme;if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}}catch(e){{}}</script>
-{''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' + chr(10) for x in ld)}{ads}<script data-cfasync="false" src="https://abscloud.org/1/6210065b5a3cfe25537cf8b257befa41"></script>
-</head>
+{''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' + chr(10) for x in ld)}{ads}</head>
 <body>
 """
 
