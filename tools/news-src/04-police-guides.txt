@@ -162,7 +162,7 @@ faq: 30 WPM ਤੱਕ ਪਹੁੰਚਣ ਵਿੱਚ ਕਿੰਨਾ ਸਮਾ�
 <tr><td>5-6</td><td>ਸ਼ਬਦ ਅਤੇ ਵਾਕ। ਟੀਚਾ 20 ਤੋਂ 25 WPM।</td></tr>
 <tr><td>7-8</td><td>ਪੂਰੇ ਪੈਰੇ, 10 ਮਿੰਟ ਦੇ ਟੈਸਟ। ਟੀਚਾ 30+ WPM ਅਤੇ 92%+ ਸ਼ੁੱਧਤਾ।</td></tr>
 </table></div>
-<p>ਸਾਰੇ ਪਾਠ ਮੁਫ਼ਤ ਹਨ: <a href="@/index.html#learn">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਿੱਖੋ</a>। ਹੋਰ ਨੁਕਤੇ: <a href="news:punjabi-typing-speed-badhaun-de-tarike">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਪੀਡ ਵਧਾਉਣ ਦੇ ਤਰੀਕੇ</a> ਅਤੇ <a href="news:raavi-font-typing-kive-sikhiye">ਰਾਵੀ ਫੌਂਟ ਵਿੱਚ ਟਾਈਪਿੰਗ</a>।</p>
+<p>ਸਾਰੇ ਪਾਠ ਮੁਫ਼ਤ ਹਨ: <a href="@/akhar/#learn">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਿੱਖੋ</a>। ਹੋਰ ਨੁਕਤੇ: <a href="news:punjabi-typing-speed-badhaun-de-tarike">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਸਪੀਡ ਵਧਾਉਣ ਦੇ ਤਰੀਕੇ</a> ਅਤੇ <a href="news:raavi-font-typing-kive-sikhiye">ਰਾਵੀ ਫੌਂਟ ਵਿੱਚ ਟਾਈਪਿੰਗ</a>।</p>
 
 <h2>ਅਧਿਕਾਰਤ ਲਿੰਕ</h2>
 <ul>
@@ -205,7 +205,7 @@ faq: ਕੀ ਬਿਨਾਂ ਕੁਝ ਇੰਸਟਾਲ ਕੀਤੇ ਅਭਿ�
 <li>ਪੈਰ ਬਿੰਦੀ ਅਤੇ ਪੈਰੀਂ ਰਾਰਾ, ਫਿਰ ਅੰਕ।</li>
 <li>ਸ਼ਬਦ, ਵਾਕ ਅਤੇ ਪ੍ਰੀਖਿਆ ਵਾਲੇ ਪੈਰੇ।</li>
 </ol>
-<p>ਅੱਖਰ ਦੇ 57 ਮੁਫ਼ਤ ਪਾਠ ਬਿਲਕੁਲ ਇਸੇ ਕ੍ਰਮ ਵਿੱਚ ਹਨ ਅਤੇ ਸਕਰੀਨ ਉੱਤੇ ਕੀਬੋਰਡ ਦੱਸਦਾ ਹੈ ਕਿ ਕਿਹੜੀ ਉਂਗਲ ਵਰਤਣੀ ਹੈ: <a href="@/index.html#learn">ਪਾਠ ਸ਼ੁਰੂ ਕਰੋ</a>। ਪੂਰੀ ਗਾਈਡ (ਅੰਗਰੇਜ਼ੀ): <a href="@/raavi-typing-guide.html">Raavi typing guide</a>।</p>
+<p>ਅੱਖਰ ਦੇ 57 ਮੁਫ਼ਤ ਪਾਠ ਬਿਲਕੁਲ ਇਸੇ ਕ੍ਰਮ ਵਿੱਚ ਹਨ ਅਤੇ ਸਕਰੀਨ ਉੱਤੇ ਕੀਬੋਰਡ ਦੱਸਦਾ ਹੈ ਕਿ ਕਿਹੜੀ ਉਂਗਲ ਵਰਤਣੀ ਹੈ: <a href="@/akhar/#learn">ਪਾਠ ਸ਼ੁਰੂ ਕਰੋ</a>। ਪੂਰੀ ਗਾਈਡ (ਅੰਗਰੇਜ਼ੀ): <a href="@/raavi-typing-guide.html">Raavi typing guide</a>।</p>
 
 <h2>ਅਧਿਕਾਰਤ ਲਿੰਕ</h2>
 <ul>
@@ -239,7 +239,7 @@ faq: ਸਪੀਡ ਪਹਿਲਾਂ ਜਾਂ ਸ਼ੁੱਧਤਾ? || ਸ਼�
 
 <h2>ਮੁਫ਼ਤ ਸਾਧਨ</h2>
 <ul>
-<li><a href="@/index.html#practice">ਪ੍ਰੈਕਟਿਸ ਮੋਡ</a>: 12 ਪ੍ਰੀਖਿਆ ਵਰਗੇ ਪੈਰੇ ਅਤੇ ਕਮਜ਼ੋਰ ਕੁੰਜੀਆਂ ਦਾ ਡ੍ਰਿਲ।</li>
+<li><a href="@/akhar/#practice">ਪ੍ਰੈਕਟਿਸ ਮੋਡ</a>: 12 ਪ੍ਰੀਖਿਆ ਵਰਗੇ ਪੈਰੇ ਅਤੇ ਕਮਜ਼ੋਰ ਕੁੰਜੀਆਂ ਦਾ ਡ੍ਰਿਲ।</li>
 <li><a href="@/punjabi-typing-test-online.html">ਪੰਜਾਬੀ ਟਾਈਪਿੰਗ ਟੈਸਟ ਆਨਲਾਈਨ</a>: 2, 5, 10 ਜਾਂ 15 ਮਿੰਟ।</li>
 <li><a href="@/psssb-typing-test.html">PSSSB ਮੌਕ ਟੈਸਟ</a>: ਅਸਲ ਪ੍ਰੀਖਿਆ ਵਾਂਗ ਪੰਜਾਬੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ।</li>
 </ul>

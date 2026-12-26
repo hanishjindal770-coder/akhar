@@ -8,7 +8,7 @@ function go(v, push = true) {
   if (current === 'drill' && v !== 'drill') stopDrillTimer();
   current = v;
   VIEWS.forEach(n => { const s = $('#v-' + n); if (s) s.hidden = n !== v; });
-  $$('.nav a').forEach(a => a.classList.toggle('on', a.dataset.v === v || (v === 'drill' && a.dataset.v === (D && D.kind === 'lesson' ? 'learn' : 'practice'))));
+  $$('.appnav a').forEach(a => a.classList.toggle('on', a.dataset.v === v || (v === 'drill' && a.dataset.v === (D && D.kind === 'lesson' ? 'learn' : 'practice'))));
   if (push && v !== 'drill') { try { history.replaceState(null, '', '#' + v); } catch (e) {} }
   if (v === 'home') renderHome();
   if (v === 'learn') renderLessons();
