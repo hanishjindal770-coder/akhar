@@ -63,6 +63,10 @@ Pages live as text sources in `tools/student-src/*.txt`; the format is described
 
 These pages carry AdSense (not the calculators).
 
+### Official website guides
+
+`tools/student-src/06-official-links.txt` holds the guides that send readers to the correct government website (section `links`). Put links to official sites in a `[links]` block, one `url | name | what it is for` per line; it shows the domain on each button. Only list an address there when the board itself or a government site uses it, and say so in the text when that could not be confirmed. The PSPCL clerk, Master Cadre and scholarship dates in these guides go out of date in early 2027.
+
 ## Exam updates section (`/news/`)
 
 Articles live as plain-text sources in `tools/news-src/*.txt` (one article per block, separated by `=====`). Run `python3 tools/build-news.py` to regenerate `news/*.html`, `news/index.html`, the `/news/` entries in `sitemap.xml` and the "ਪ੍ਰੀਖਿਆ ਅੱਪਡੇਟ" block on the home page (between the `<!-- news:start -->` and `<!-- news:end -->` markers in `index.html`). Each article needs an official source link and a checked date; mark anything not confirmed from an official notice with `class="unv"`.

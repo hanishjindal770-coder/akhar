@@ -6,7 +6,7 @@ a header block of 'key: value' lines, a line '---', then the body HTML.
 
 Header keys:
   slug, title (SEO title), description, h1, lede, date (YYYY-MM-DD, last checked),
-  section (classes | essays | punjabi | formulas | career | tools), card (short name for lists), sub (one line for lists),
+  section (links | classes | essays | punjabi | formulas | career | tools), card (short name for lists), sub (one line for lists),
   faq (repeatable: 'question || answer'), lang (pa | en, default pa),
   script (optional: a file in js/), ads (optional: 'no' for calculators)
 Body shorthand:
@@ -14,6 +14,7 @@ Body shorthand:
   [table: Head | Head] ... one 'cell | cell' row per line ... [/table]
       ('[table: # | Head]' numbers the rows)
   [copy: Title] ... plain text ... [/copy]   a sample with a Copy button
+  [links] ... one 'url | name | what it is for' per line ... [/links]   large buttons to official websites
   [cards: section]   the list of pages in a section
 
 Run: python3 tools/build-students.py
@@ -28,6 +29,7 @@ SRC = os.path.join(ROOT, 'tools', 'student-src')
 OUT = os.path.join(ROOT, 'students')
 SITE = 'https://punjabexamprep.in'
 SECTIONS = [
+    ('links', 'ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟਾਂ', 'The correct government website for results, forms and jobs'),
     ('classes', 'ਆਪਣੀ ਜਮਾਤ ਚੁਣੋ', 'PSEB class 8, 10 and 12: dates, marks and official papers'),
     ('essays', 'ਪੰਜਾਬੀ ਲੇਖ', 'Punjabi essays for class 6 to 12'),
     ('punjabi', 'ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਅਤੇ ਲਿਖਣ ਕਲਾ', 'Letters, muhavare, akhaan and word lists'),
@@ -91,6 +93,20 @@ def table(m):
             + '</tr></thead><tbody>\n' + '\n'.join(rows) + '\n</tbody></table></div>')
 
 
+def official_links(m):
+    out = []
+    for line in [x for x in m.group(1).splitlines() if x.strip()]:
+        parts = [c.strip() for c in line.split('|')]
+        if len(parts) != 3 or not parts[0].startswith('https://'):
+            sys.exit(f'bad official link row: {line}')
+        host = urllib.parse.urlsplit(parts[0]).hostname.removeprefix('www.')
+        out.append(f'<a href="{esc(parts[0])}" rel="noopener"><b>{parts[1]}</b><span class="s-host" lang="en">{host}</span><span>{parts[2]}</span></a>')
+    return '<div class="s-links">' + ''.join(out) + '</div>'
+
+
+LINKS_NOTE = '<p class="note">Punjab Exam Prep ਨਿੱਜੀ ਵੈੱਬਸਾਈਟ ਹੈ, ਸਰਕਾਰੀ ਨਹੀਂ। ਅਸੀਂ ਫਾਰਮ ਜਾਂ ਫ਼ੀਸ ਨਹੀਂ ਲੈਂਦੇ। ਹੇਠਲੇ ਬਟਨ ਸਿੱਧੇ ਅਧਿਕਾਰਤ ਸਾਈਟ ਖੋਲ੍ਹਦੇ ਹਨ।</p>'
+
+
 def render(body, pages):
     known = {p['slug'] for p in pages}
 
@@ -99,6 +115,7 @@ def render(body, pages):
             sys.exit(f'broken page link: {m.group(1)}')
         return f'href="{m.group(1)}.html"'
     body = re.sub(r'\[table: (.*?)\]\n(.*?)\[/table\]', table, body, flags=re.S)
+    body = re.sub(r'\[links\]\n(.*?)\[/links\]', official_links, body, flags=re.S)
     body = re.sub(r'\[copy: (.*?)\]\n(.*?)\n\[/copy\]', lambda m:
                   f'<section class="s-copy"><div class="s-copyhead"><h2>{m.group(1)}</h2><button type="button" class="ghost" data-copy>Copy</button></div><div class="s-sample">{m.group(2)}</div></section>', body, flags=re.S)
     body = re.sub(r'\[cards: (\w+)\]', lambda m: cards(pages, m.group(1)), body)
@@ -187,7 +204,7 @@ def build_page(p, pages):
            f'  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">Students</a> › {esc(p["card"])}</nav>',
            f'  <h1>{p["h1"]}</h1>',
            f'  <div class="s-meta no-print"><span class="muted">Updated {nice(p["date"])}</span><a class="ghost" href="{share}" rel="noopener" target="_blank">WhatsApp</a><button type="button" class="ghost" data-print>Print / PDF</button></div>',
-           f'  <p class="lede">{p["lede"]}</p>', render(p['body'], pages)]
+           f'  <p class="lede">{p["lede"]}</p>' + (LINKS_NOTE if p['section'] == 'links' else ''), render(p['body'], pages)]
     if p['faq']:
         out.append('  <h2>' + ('ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ' if p['lang'] == 'pa' else 'Common questions') + '</h2>')
         out += [f'  <h3>{esc(q)}</h3><p>{render(a, pages)}</p>' for q, a in p['faq']]
@@ -211,7 +228,7 @@ def build_index(pages):
            "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'{SITE}/students/{p["slug"]}.html', "name": p['card']} for i, p in enumerate(pages)]}},
           crumbs_ld([('Home', SITE + '/'), ('Students', url)])]
     return '\n'.join([head(title, desc, url, 'en-IN', ld), top('students/'), '<main class="wrap s-hub">',
-        '<div><h1><span lang="pa">ਵਿਦਿਆਰਥੀ ਕੋਨਾ</span>: study material for Punjab students</h1><p class="lede">Board exam dates, ready-to-learn Punjabi essays and letters, grammar lists, formula sheets and calculators. Everything is free, needs no login and can be printed or saved as PDF.</p></div>',
+        '<div><h1><span lang="pa">ਵਿਦਿਆਰਥੀ ਕੋਨਾ</span>: study material for Punjab students</h1><p class="lede">Board exam dates, ready-to-learn Punjabi essays and letters, grammar lists, formula sheets, official website links and calculators. Everything is free, needs no login and can be printed or saved as PDF.</p></div>',
         section_blocks(pages), '<div class="ad-slot" hidden></div>', '</main>', foot(['ads.js'])])
 
 
