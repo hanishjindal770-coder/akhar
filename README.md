@@ -61,7 +61,7 @@ To host it for free, turn on GitHub Pages: go to Settings → Pages, choose Depl
 
 Pages live as text sources in `tools/student-src/*.txt`; the format is described at the top of `tools/build-students.py`. Run `python3 tools/build-students.py` to rebuild `students/*.html`, the students block on the home page, the search index and the sitemap entries. Run it after `build-news.py` too, so new articles reach the search index.
 
-These pages carry AdSense (not the calculators) but not the Adsterra popunder, because many readers are school age.
+These pages carry AdSense (not the calculators).
 
 ## Exam updates section (`/news/`)
 
